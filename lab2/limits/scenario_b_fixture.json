@@ -1,0 +1,11 @@
+{
+  "working_context_limit": 40000,
+  "max_total_tokens": 2500000,
+  "max_model_calls": 70,
+  "max_search_calls": 8,
+  "max_http_requests": 8,
+  "http_timeout_s": 5,
+  "backoff_base_s": 0.5,
+  "min_evidence": 8,
+  "min_sources_read": 5
+}

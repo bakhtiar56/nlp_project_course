@@ -1,0 +1,140 @@
+{
+  "document_id": "doc-97efd4def5",
+  "path": "data/storage/osprey_columnar_format.md",
+  "folder": "storage",
+  "title": "Osprey columnar file format",
+  "description": "Notes describing the Osprey columnar storage format, covering its write path, read path, compaction, configuration, monitoring, failure handling, and operational notes.",
+  "summary": "These notes describe Osprey, a columnar file format and how it stores data on disk. The document covers background compaction, write-ahead logging, tombstones, sparse indexes, bloom filters, copy-on-write trees, read/write amplification, bulk loading, manifest files, page caches, checksums, and known limitations such as non-appendable files and dictionary encoding limits.",
+  "keywords": [
+    "osprey",
+    "columnar",
+    "storage",
+    "compaction",
+    "bloom filter",
+    "sparse index",
+    "write amplification",
+    "read amplification"
+  ],
+  "content_hash": "sha256:97efd4def5d13d126e101a26c9aae556a765ecbaf526f041e02efe4f820b27a5",
+  "n_lines": 57,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-97efd4def5#s01",
+      "title": "Osprey columnar file format",
+      "start_line": 1,
+      "end_line": 4,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Title and introduction describing Osprey and how it stores data on disk.",
+      "fragment_ids": [
+        "doc-97efd4def5#f001"
+      ]
+    },
+    {
+      "section_id": "doc-97efd4def5#s02",
+      "title": "Overview",
+      "start_line": 5,
+      "end_line": 12,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Background compaction merges overlapping files, discards shadowed versions and drops tombstones older than the grace period. Covers write path, tombstones, sparse indexes, bloom filters, copy-on-write trees, read amplification, bulk loading, B-tree splits, page caches, and flush thresholds.",
+      "fragment_ids": [
+        "doc-97efd4def5#f002"
+      ]
+    },
+    {
+      "section_id": "doc-97efd4def5#s03",
+      "title": "Write path",
+      "start_line": 13,
+      "end_line": 20,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Describes the write path including sparse indexes, bloom filters, checksums, copy-on-write trees, page caches, read amplification, range scans, bulk loading, level size multiplier, and write-ahead logging.",
+      "fragment_ids": [
+        "doc-97efd4def5#f003"
+      ]
+    },
+    {
+      "section_id": "doc-97efd4def5#s04",
+      "title": "Read path",
+      "start_line": 21,
+      "end_line": 27,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Covers in-memory table flushing, sparse indexes, bloom filters, write amplification, compaction, page caches, range scans, bulk loading, and the known limitation that Osprey files cannot be appended to.",
+      "fragment_ids": [
+        "doc-97efd4def5#f004"
+      ]
+    },
+    {
+      "section_id": "doc-97efd4def5#s05",
+      "title": "Compaction",
+      "start_line": 28,
+      "end_line": 33,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Describes the manifest file, atomic rewrites after compaction, write-ahead logging, page caches, read amplification, flush thresholds, level size multiplier, and compaction counters.",
+      "fragment_ids": [
+        "doc-97efd4def5#f005"
+      ]
+    },
+    {
+      "section_id": "doc-97efd4def5#s06",
+      "title": "Configuration",
+      "start_line": 34,
+      "end_line": 39,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Covers compaction counters, manifest files, compaction behavior, range scans, write-ahead logging, page caches, and the dictionary encoding limitation for columns with more than 65,536 distinct values.",
+      "fragment_ids": [
+        "doc-97efd4def5#f006"
+      ]
+    },
+    {
+      "section_id": "doc-97efd4def5#s07",
+      "title": "Monitoring",
+      "start_line": 40,
+      "end_line": 45,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Covers write amplification, B-tree splits, sparse indexes, bloom filters, page caches, compaction, level size multiplier, bulk loading, tombstones, manifest files, and compaction counters.",
+      "fragment_ids": [
+        "doc-97efd4def5#f007"
+      ]
+    },
+    {
+      "section_id": "doc-97efd4def5#s08",
+      "title": "Failure handling",
+      "start_line": 46,
+      "end_line": 51,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Covers per-block checksums, compaction counters, bulk loading, level size multiplier, page caches, copy-on-write trees, and snapshot fragmentation.",
+      "fragment_ids": [
+        "doc-97efd4def5#f008"
+      ]
+    },
+    {
+      "section_id": "doc-97efd4def5#s09",
+      "title": "Operational notes",
+      "start_line": 52,
+      "end_line": 57,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Covers sparse indexes, bloom filters, level size multiplier, range scans, bulk loading, checksums, page caches, compaction, copy-on-write trees, and write-ahead logging.",
+      "fragment_ids": [
+        "doc-97efd4def5#f009"
+      ]
+    }
+  ],
+  "n_fragments": 9,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 9,
+    "sections_chosen": 9
+  },
+  "built_at": "2026-12-02T15:15:25+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

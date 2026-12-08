@@ -1,0 +1,251 @@
+{
+  ok: true
+  tool: search_document
+  query: approach
+  scope: data/search/search_systems_handbook.md
+  total_hits: 1080
+  offset: 0
+  hits: [40 items]
+    [0]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 1
+      line: 9
+      snippet: This section examines how the inverted index handles skip pointers for fast conjunctive intersection. In the Kestrel deployment the team documented the approach in design note DN-001-1, which describes the trade-off between compression rati
+    [1]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 1
+      line: 19
+      snippet: Approach in practice: block-max indexes that bound per-block scores is enabled by default for new indexes, while block-max indexes that bound per-block scores remains opt-in because its benefit on Tundra-Legal was inconsistent.
+    [2]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 2
+      line: 26
+      snippet: This section examines how the inverted index handles block-max indexes that bound per-block scores. In the Osprey deployment the team documented the approach in design note DN-002-2, which describes the trade-off between compression ratio a
+    [3]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 2
+      line: 36
+      snippet: Approach in practice: posting lists with delta and variable-byte encoding is enabled by default for new indexes, while tiered indexes that keep high-impact postings in memory remains opt-in because its benefit on Tundra-Legal was inconsiste
+    [4]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 3
+      line: 45
+      snippet: This section examines how the inverted index handles block-max indexes that bound per-block scores. In the Heron deployment the team documented the approach in design note DN-003-3, which describes the trade-off between compression ratio an
+    [5]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 3
+      line: 55
+      snippet: Approach in practice: tiered indexes that keep high-impact postings in memory is enabled by default for new indexes, while posting lists with delta and variable-byte encoding remains opt-in because its benefit on Saffron-News was limited to
+    [6]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 4
+      line: 64
+      snippet: This section examines how the inverted index handles tiered indexes that keep high-impact postings in memory. In the Marten deployment the team documented the approach in design note DN-004-4, which describes the trade-off between compressi
+    [7]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 4
+      line: 74
+      snippet: Approach in practice: skip pointers for fast conjunctive intersection is enabled by default for new indexes, while posting lists with delta and variable-byte encoding remains opt-in because its benefit on Basalt-Web was offset by higher lat
+    [8]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 5
+      line: 83
+      snippet: This section examines how the inverted index handles tiered indexes that keep high-impact postings in memory. In the Marten deployment the team documented the approach in design note DN-005-5, which describes the trade-off between compressi
+    [9]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 5
+      line: 91
+      snippet: Approach in practice: tiered indexes that keep high-impact postings in memory is enabled by default for new indexes, while posting lists with delta and variable-byte encoding remains opt-in because its benefit on Lumen-40M was offset by hig
+    [10]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 6
+      line: 98
+      snippet: This section examines how the inverted index handles block-max indexes that bound per-block scores. In the Osprey deployment the team documented the approach in design note DN-006-6, which describes the trade-off between compression ratio a
+    [11]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 6
+      line: 106
+      snippet: Approach in practice: tiered indexes that keep high-impact postings in memory is enabled by default for new indexes, while skip pointers for fast conjunctive intersection remains opt-in because its benefit on Harbor-Code was small.
+    [12]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 7
+      line: 113
+      snippet: This section examines how the inverted index handles posting lists with delta and variable-byte encoding. In the Marten deployment the team documented the approach in design note DN-007-7, which describes the trade-off between compression r
+    [13]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 7
+      line: 121
+      snippet: Approach in practice: posting lists with delta and variable-byte encoding is enabled by default for new indexes, while tiered indexes that keep high-impact postings in memory remains opt-in because its benefit on Basalt-Web was inconsistent
+    [14]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 8
+      line: 130
+      snippet: This section examines how the inverted index handles block-max indexes that bound per-block scores. In the Heron deployment the team documented the approach in design note DN-008-8, which describes the trade-off between compression ratio an
+    [15]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 8
+      line: 140
+      snippet: Approach in practice: skip pointers for fast conjunctive intersection is enabled by default for new indexes, while block-max indexes that bound per-block scores remains opt-in because its benefit on Quill-Support was limited to long queries
+    [16]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 9
+      line: 147
+      snippet: This section examines how the inverted index handles posting lists with delta and variable-byte encoding. In the Osprey deployment the team documented the approach in design note DN-009-9, which describes the trade-off between compression r
+    [17]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 9
+      line: 157
+      snippet: Approach in practice: block-max indexes that bound per-block scores is enabled by default for new indexes, while posting lists with delta and variable-byte encoding remains opt-in because its benefit on Lumen-40M was limited to long queries
+    [18]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 10
+      line: 166
+      snippet: This section examines how the inverted index handles tiered indexes that keep high-impact postings in memory. In the Marten deployment the team documented the approach in design note DN-010-10, which describes the trade-off between compress
+    [19]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 10
+      line: 176
+      snippet: Approach in practice: block-max indexes that bound per-block scores is enabled by default for new indexes, while skip pointers for fast conjunctive intersection remains opt-in because its benefit on Quill-Support was small.
+    [20]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 11
+      line: 183
+      snippet: This section examines how the inverted index handles posting lists with delta and variable-byte encoding. In the Kestrel deployment the team documented the approach in design note DN-011-11, which describes the trade-off between compression
+    [21]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 11
+      line: 191
+      snippet: Approach in practice: posting lists with delta and variable-byte encoding is enabled by default for new indexes, while tiered indexes that keep high-impact postings in memory remains opt-in because its benefit on Basalt-Web was inconsistent
+    [22]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 12
+      line: 200
+      snippet: This section examines how the inverted index handles block-max indexes that bound per-block scores. In the Osprey deployment the team documented the approach in design note DN-012-12, which describes the trade-off between compression ratio 
+    [23]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 12
+      line: 208
+      snippet: Approach in practice: posting lists with delta and variable-byte encoding is enabled by default for new indexes, while skip pointers for fast conjunctive intersection remains opt-in because its benefit on Harbor-Code was inconsistent.
+    [24]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 13
+      line: 217
+      snippet: This section examines how the inverted index handles skip pointers for fast conjunctive intersection. In the Osprey deployment the team documented the approach in design note DN-013-13, which describes the trade-off between compression rati
+    [25]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 13
+      line: 227
+      snippet: Approach in practice: block-max indexes that bound per-block scores is enabled by default for new indexes, while skip pointers for fast conjunctive intersection remains opt-in because its benefit on Harbor-Code was small.
+    [26]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 14
+      line: 234
+      snippet: This section examines how the inverted index handles block-max indexes that bound per-block scores. In the Marten deployment the team documented the approach in design note DN-014-14, which describes the trade-off between compression ratio 
+    [27]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 14
+      line: 242
+      snippet: Approach in practice: skip pointers for fast conjunctive intersection is enabled by default for new indexes, while block-max indexes that bound per-block scores remains opt-in because its benefit on Basalt-Web was limited to long queries.
+    [28]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 15
+      line: 251
+      snippet: This section examines how the inverted index handles tiered indexes that keep high-impact postings in memory. In the Heron deployment the team documented the approach in design note DN-015-15, which describes the trade-off between compressi
+    [29]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 15
+      line: 261
+      snippet: Approach in practice: posting lists with delta and variable-byte encoding is enabled by default for new indexes, while tiered indexes that keep high-impact postings in memory remains opt-in because its benefit on Basalt-Web was limited to l
+    [30]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 16
+      line: 268
+      snippet: This section examines how the inverted index handles posting lists with delta and variable-byte encoding. In the Heron deployment the team documented the approach in design note DN-016-16, which describes the trade-off between compression r
+    [31]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 16
+      line: 276
+      snippet: Approach in practice: block-max indexes that bound per-block scores is enabled by default for new indexes, while block-max indexes that bound per-block scores remains opt-in because its benefit on Harbor-Code was offset by higher latency.
+    [32]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 17
+      line: 285
+      snippet: This section examines how the inverted index handles block-max indexes that bound per-block scores. In the Osprey deployment the team documented the approach in design note DN-017-17, which describes the trade-off between compression ratio 
+    [33]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 17
+      line: 295
+      snippet: Approach in practice: posting lists with delta and variable-byte encoding is enabled by default for new indexes, while block-max indexes that bound per-block scores remains opt-in because its benefit on Harbor-Code was offset by higher late
+    [34]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 18
+      line: 304
+      snippet: This section examines how the inverted index handles block-max indexes that bound per-block scores. In the Osprey deployment the team documented the approach in design note DN-018-18, which describes the trade-off between compression ratio 
+    [35]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 18
+      line: 312
+      snippet: Approach in practice: posting lists with delta and variable-byte encoding is enabled by default for new indexes, while block-max indexes that bound per-block scores remains opt-in because its benefit on Basalt-Web was small.
+    [36]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 19
+      line: 319
+      snippet: This section examines how the inverted index handles block-max indexes that bound per-block scores. In the Osprey deployment the team documented the approach in design note DN-019-19, which describes the trade-off between compression ratio 
+    [37]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 19
+      line: 327
+      snippet: Approach in practice: skip pointers for fast conjunctive intersection is enabled by default for new indexes, while posting lists with delta and variable-byte encoding remains opt-in because its benefit on Lumen-40M was limited to long queri
+    [38]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 20
+      line: 334
+      snippet: This section examines how the inverted index handles tiered indexes that keep high-impact postings in memory. In the Marten deployment the team documented the approach in design note DN-020-20, which describes the trade-off between compress
+    [39]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 20
+      line: 344
+      snippet: Approach in practice: block-max indexes that bound per-block scores is enabled by default for new indexes, while tiered indexes that keep high-impact postings in memory remains opt-in because its benefit on Quill-Support was small.
+  more: 1040
+  hits_per_document:
+    data/search/search_systems_handbook.md: 1080

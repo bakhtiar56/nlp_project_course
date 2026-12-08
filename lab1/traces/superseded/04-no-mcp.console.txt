@@ -1,0 +1,24 @@
+File organizer ready (model nvidia/nemotron-3.5-super-vl-120b-a12b). MCP: UNAVAILABLE - FileNotFoundError: [WinError 2] The system cannot find the file specified
+Commands: /exit | /quit  leave;  /history  message summary;  /graph  print the agent graph;
+          /limit N  set max graph steps (recursion_limit);  /catalog  catalog summary;  /help
+
+you> !note Scenario: MCP server unavailable at startup
+
+you> Can you put data/courses/transformers_attention.md in Elastic?
+  -> catalog_get({"document_id_or_path": "data/courses/transformers_attention.md"})
+  -> load_skill({"name": "index_excerpts"})
+     <- catalog_get: {"ok": true, "tool": "catalog_get", "document": {"document_id": "e7e03e1b-4a37-455d-a07d-55c9ba27948c", "original_path": "input/transformers... [+661 chars]
+     <- load_skill: {"ok": true, "tool": "load_skill", "name": "index_excerpts", "description": "Select useful excerpts from organized documents, attach metadat... [+3000 chars]
+
+assistant> The document `data/courses/transformers_attention.md` is already indexed in Elasticsearch:
+
+- **Title:** Course notes: Transformers and self-attention
+- **Category:** courses
+- **Excerpts indexed:** 2
+- **Status:** indexed, sync ok
+- **Last indexed:** 2026-11-29T18:03:00+00:00
+
+No action needed — it's already in Elasticsearch. Would you like me to re-index it (e.g., if the content changed), or search for something within it?
+
+you> /exit
+Bye. Trace: D:\fall26\nlp\lab1\traces\04-no-mcp-20261129-210541.md

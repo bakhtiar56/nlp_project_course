@@ -1,0 +1,60 @@
+{
+  ok: true
+  tool: read_artifact
+  artifact_id: art-658d0a6ac2834c96
+  total_lines: 62
+  start_line: 1
+  end_line: 50
+  text: |
+    1| {
+    2|   ok: true
+    3|   tool: doc_outline
+    4|   path: data/search/retrieval_claims_memo.md
+    5|   document_id: 04467d63-fc16-4c06-90f0-13fd6da5c6e1
+    6|   content_hash: sha256:a4718a5e344cd73c5fdf366cd5576d5bff1527c6e6fbebbd4ccbfdb32de0d061
+    7|   size_bytes: 77654
+    8|   line_count: 883
+    9|   page_count: 48
+    10|   has_page_markers: true
+    11|   headings_total: 49
+    12|   headings: [49 items]
+    13|     - {"line": 1, "page": null, "heading": "Retrieval Claims Replication Memo"}
+    14|     - {"line": 5, "page": 1, "heading": "Memo section 1: Hybrid retrieval"}
+    15|     - {"line": 23, "page": 2, "heading": "Memo section 2: Learned sparse retrieval"}
+    16|     - {"line": 43, "page": 3, "heading": "Memo section 3: Approximate nearest neighbour search"}
+    17|     - {"line": 63, "page": 4, "heading": "Memo section 4: Caching"}
+    18|     - {"line": 83, "page": 5, "heading": "Memo section 5: Hybrid retrieval"}
+    19|     - {"line": 103, "page": 6, "heading": "Memo section 6: Learned sparse retrieval"}
+    20|     - {"line": 121, "page": 7, "heading": "Memo section 7: Approximate nearest neighbour search"}
+    21|     - {"line": 139, "page": 8, "heading": "Memo section 8: Caching"}
+    22|     - {"line": 159, "page": 9, "heading": "Memo section 9: Hybrid retrieval"}
+    23|     - {"line": 179, "page": 10, "heading": "Memo section 10: Learned sparse retrieval"}
+    24|     - {"line": 197, "page": 11, "heading": "Memo section 11: Approximate nearest neighbour search"}
+    25|     - {"line": 217, "page": 12, "heading": "Memo section 12: Caching"}
+    26|     - {"line": 233, "page": 13, "heading": "Memo section 13: Hybrid retrieval"}
+    27|     - {"line": 249, "page": 14, "heading": "Memo section 14: Learned sparse retrieval"}
+    28|     - {"line": 267, "page": 15, "heading": "Memo section 15: Approximate nearest neighbour search"}
+    29|     - {"line": 283, "page": 16, "heading": "Memo section 16: Caching"}
+    30|     - {"line": 303, "page": 17, "heading": "Memo section 17: Hybrid retrieval"}
+    31|     - {"line": 319, "page": 18, "heading": "Memo section 18: Learned sparse retrieval"}
+    32|     - {"line": 339, "page": 19, "heading": "Memo section 19: Approximate nearest neighbour search"}
+    33|     - {"line": 357, "page": 20, "heading": "Memo section 20: Caching"}
+    34|     - {"line": 373, "page": 21, "heading": "Memo section 21: Hybrid retrieval"}
+    35|     - {"line": 391, "page": 22, "heading": "Memo section 22: Learned sparse retrieval"}
+    36|     - {"line": 409, "page": 23, "heading": "Memo section 23: Approximate nearest neighbour search"}
+    37|     - {"line": 425, "page": 24, "heading": "Memo section 24: Caching"}
+    38|     - {"line": 445, "page": 25, "heading": "Memo section 25: Hybrid retrieval"}
+    39|     - {"line": 465, "page": 26, "heading": "Memo section 26: Learned sparse retrieval"}
+    40|     - {"line": 481, "page": 27, "heading": "Memo section 27: Approximate nearest neighbour search"}
+    41|     - {"line": 501, "page": 28, "heading": "Memo section 28: Caching"}
+    42|     - {"line": 521, "page": 29, "heading": "Memo section 29: Hybrid retrieval"}
+    43|     - {"line": 539, "page": 30, "heading": "Memo section 30: Learned sparse retrieval"}
+    44|     - {"line": 557, "page": 31, "heading": "Memo section 31: Approximate nearest neighbour search"}
+    45|     - {"line": 575, "page": 32, "heading": "Memo section 32: Caching"}
+    46|     - {"line": 591, "page": 33, "heading": "Memo section 33: Hybrid retrieval"}
+    47|     - {"line": 611, "page": 34, "heading": "Memo section 34: Learned sparse retrieval"}
+    48|     - {"line": 629, "page": 35, "heading": "Memo section 35: Approximate nearest neighbour search"}
+    49|     - {"line": 647, "page": 36, "heading": "Memo section 36: Caching"}
+    50|     - {"line": 667, "page": 37, "heading": "Memo section 37: Hybrid retrieval"}
+  more: true
+  cut_at_budget: true

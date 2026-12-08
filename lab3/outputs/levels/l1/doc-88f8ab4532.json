@@ -1,0 +1,136 @@
+{
+  "document_id": "doc-88f8ab4532",
+  "path": "data/search/lecture08_vector_search.md",
+  "folder": "search",
+  "title": "Lecture 8: vector search in practice",
+  "description": "Lecture notes on vector search in practice, covering motivation, indexing, query processing, scoring, vector retrieval, evaluation, and practical advice.",
+  "summary": "This document contains study notes on vector search in practice. It covers how analyzers lowercase, tokenize and optionally stem terms before indexing, how BM25 scores documents using term frequency, inverse document frequency and length normalization, and how highlighting returns matching fragments. It explains that exact-match search for identifiers and error codes is better served by keyword fields than embeddings, and that approximate nearest neighbour graphs such as HNSW trade a little recall for much lower latency. The document also covers chunking long documents into passages, pagination with stable sort and search-after cursor, phrase queries with positional postings, hybrid retrieval with reciprocal rank fusion, dense retrieval with cosine similarity, HNSW parameters (m for graph degree, ef_search for candidate list size), and evaluation using judged queries with precision at k.",
+  "keywords": [
+    "vector search",
+    "BM25",
+    "HNSW",
+    "approximate nearest neighbour",
+    "dense retrieval",
+    "cosine similarity",
+    "hybrid retrieval",
+    "reciprocal rank fusion",
+    "positional postings",
+    "inverted index",
+    "pagination",
+    "search-after cursor",
+    "precision at k",
+    "analyzer",
+    "tokenization",
+    "stemming"
+  ],
+  "content_hash": "sha256:88f8ab45329463f78292297d7b52a74990e67cc1ae95ce8491d328e28e7d8c00",
+  "n_lines": 51,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-88f8ab4532#s01",
+      "title": "Title and introduction",
+      "start_line": 1,
+      "end_line": 4,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title and one-line description of study notes on vector search in practice.",
+      "fragment_ids": [
+        "doc-88f8ab4532#f001"
+      ]
+    },
+    {
+      "section_id": "doc-88f8ab4532#s02",
+      "title": "Motivation",
+      "start_line": 5,
+      "end_line": 11,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Analyzers lowercase, tokenize and optionally stem terms before indexing; navigational index stores summaries and tables of contents next to passages; BM25 scoring with TF, IDF and length normalization; highlighting returns matching fragments; exact-match search better served by keyword fields than embeddings; HNSW graphs trade recall for latency; chunking improves vector search but loses document-",
+      "fragment_ids": [
+        "doc-88f8ab4532#f002"
+      ]
+    },
+    {
+      "section_id": "doc-88f8ab4532#s03",
+      "title": "Indexing",
+      "start_line": 12,
+      "end_line": 17,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Query expansion adds related terms improving recall but may hurt precision; highlighting returns matching fragments; pagination with stable sort and search-after cursor; inverted index maps terms to documents; HNSW trades recall for latency; dense retrieval embeds queries and passages into the same vector space with cosine similarity; BM25 scoring; hybrid retrieval combines lexical and vector scor",
+      "fragment_ids": [
+        "doc-88f8ab4532#f003"
+      ]
+    },
+    {
+      "section_id": "doc-88f8ab4532#s04",
+      "title": "Query processing",
+      "start_line": 18,
+      "end_line": 23,
+      "page_start": null,
+      "page_end": null,
+      "summary": "BM25 scoring with TF, IDF and length normalization; highlighting returns matching fragments; navigational index stores summaries and tables of contents; chunking loses document-level context; pagination with stable sort and search-after cursor; analyzers lowercase, tokenize and optionally stem terms; inverted index maps terms to documents; phrase queries need positional postings.",
+      "fragment_ids": [
+        "doc-88f8ab4532#f004"
+      ]
+    },
+    {
+      "section_id": "doc-88f8ab4532#s05",
+      "title": "Scoring",
+      "start_line": 24,
+      "end_line": 31,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Phrase queries need positional postings; query expansion improves recall but may hurt precision; exact-match search better served by keyword fields than embeddings; evaluation uses judged queries with precision at k; navigational index stores summaries and tables of contents; dense retrieval with cosine similarity; analyzers lowercase, tokenize and optionally stem terms; pagination with stable sor",
+      "fragment_ids": [
+        "doc-88f8ab4532#f005"
+      ]
+    },
+    {
+      "section_id": "doc-88f8ab4532#s06",
+      "title": "Vector retrieval",
+      "start_line": 32,
+      "end_line": 38,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Query expansion improves recall but may hurt precision; HNSW trades recall for latency; phrase queries need positional postings; hybrid retrieval with reciprocal rank fusion; exact-match search better served by keyword fields than embeddings; BM25 scoring; pagination with stable sort and search-after cursor; navigational index stores summaries and tables of contents; HNSW parameter m controls grap",
+      "fragment_ids": [
+        "doc-88f8ab4532#f006"
+      ]
+    },
+    {
+      "section_id": "doc-88f8ab4532#s07",
+      "title": "Evaluation",
+      "start_line": 39,
+      "end_line": 44,
+      "page_start": null,
+      "page_end": null,
+      "summary": "BM25 scoring; navigational index stores summaries and tables of contents; analyzers lowercase, tokenize and optionally stem terms; exact-match search better served by keyword fields than embeddings; chunking loses document-level context; query expansion improves recall but may hurt precision; evaluation uses judged queries with precision at k; HNSW trades recall for latency.",
+      "fragment_ids": [
+        "doc-88f8ab4532#f007"
+      ]
+    },
+    {
+      "section_id": "doc-88f8ab4532#s08",
+      "title": "Practical advice",
+      "start_line": 45,
+      "end_line": 51,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Pagination with stable sort and search-after cursor; evaluation uses judged queries with precision at k; inverted index maps terms to documents; HNSW trades recall for latency; navigational index stores summaries and tables of contents; BM25 scoring; analyzers lowercase, tokenize and optionally stem terms; hybrid retrieval with reciprocal rank fusion; chunking loses document-level context; dense r",
+      "fragment_ids": [
+        "doc-88f8ab4532#f008"
+      ]
+    }
+  ],
+  "n_fragments": 8,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 8,
+    "sections_chosen": 8
+  },
+  "built_at": "2026-12-02T15:24:22+00:00",
+  "built_by_task": "ingest-new-files",
+  "version": 1
+}

@@ -1,0 +1,114 @@
+{
+  "document_id": "doc-a4726a8ac4",
+  "path": "data/distributed/two_phase_commit_pitfalls.md",
+  "folder": "distributed",
+  "title": "Two-phase commit pitfalls",
+  "description": "Study notes on two-phase commit pitfalls covering distributed systems concepts including the model, replication, elections, partitions, client semantics, and operations.",
+  "summary": "Study notes on two-phase commit pitfalls covering the model, replication, elections, partitions, client semantics, and operations in distributed systems. The document explains how two-phase commit blocks if the coordinator fails after the prepare phase, and discusses related concepts like quorum reads and writes, replicated logs, vector clocks, hinted handoff, and idempotency keys.",
+  "keywords": [
+    "two-phase commit",
+    "distributed",
+    "replication",
+    "elections",
+    "partitions",
+    "consensus"
+  ],
+  "content_hash": "sha256:a4726a8ac4720db9508cfc912ed1945ee97db90686310557db4f9b6307eba410",
+  "n_lines": 42,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-a4726a8ac4#s01",
+      "title": "Title and intro",
+      "start_line": 1,
+      "end_line": 4,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-a4726a8ac4#f001"
+      ]
+    },
+    {
+      "section_id": "doc-a4726a8ac4#s02",
+      "title": "Model",
+      "start_line": 5,
+      "end_line": 11,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-a4726a8ac4#f002"
+      ]
+    },
+    {
+      "section_id": "doc-a4726a8ac4#s03",
+      "title": "Replication",
+      "start_line": 12,
+      "end_line": 16,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-a4726a8ac4#f003"
+      ]
+    },
+    {
+      "section_id": "doc-a4726a8ac4#s04",
+      "title": "Elections",
+      "start_line": 17,
+      "end_line": 24,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-a4726a8ac4#f004"
+      ]
+    },
+    {
+      "section_id": "doc-a4726a8ac4#s05",
+      "title": "Partitions",
+      "start_line": 25,
+      "end_line": 31,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-a4726a8ac4#f005"
+      ]
+    },
+    {
+      "section_id": "doc-a4726a8ac4#s06",
+      "title": "Client semantics",
+      "start_line": 32,
+      "end_line": 36,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-a4726a8ac4#f006"
+      ]
+    },
+    {
+      "section_id": "doc-a4726a8ac4#s07",
+      "title": "Operations",
+      "start_line": 37,
+      "end_line": 42,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-a4726a8ac4#f007"
+      ]
+    }
+  ],
+  "n_fragments": 7,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 7,
+    "sections_chosen": 7
+  },
+  "built_at": "2026-12-02T15:10:18+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

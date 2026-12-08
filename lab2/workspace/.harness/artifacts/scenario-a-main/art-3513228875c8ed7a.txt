@@ -1,0 +1,193 @@
+{
+  ok: true
+  tool: list_evidence
+  total: 128
+  offset: 25
+  evidence: [25 items]
+    [0]:
+      evidence_id: E026
+      kind: fact
+      claim: Ch2 Tokenization and analysis: Limitation = synonym expansion at index time requires full reindexing (IR-723 L547); aggressive stemming conflates unrelated words (IR-318 L564).
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 32
+      start_line: 547
+      end_line: 564
+      pinned: 1
+    - {"evidence_id": "E027", "kind": "fact", "claim": "Ch3 BM25 ranking: Limitation = parameters tuned on one collection transfer poorly (IR-541).", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 63, "start_line": 1071, "end_line": 1071, "pinned": 1}
+    - {"evidence_id": "E028", "kind": "key_fact", "claim": "KEY FACT K1: reference deployment 'Kestrel' runs 7 primary shards with 2 replicas each, i.e. 21 shard copies", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 4, "start_line": 76, "end_line": 76, "pinned": 1}
+    - {"evidence_id": "E029", "kind": "key_fact", "claim": "KEY FACT K2: raw query logs are retained for exactly 45 days before anonymized aggregation", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 12, "start_line": 210, "end_line": 210, "pinned": 1}
+    [4]:
+      evidence_id: E030
+      kind: limitation
+      claim: Ch1 limitation: phrase queries need positional data that triples index size; mitigation: periodic rebuilds (IR-875)
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 4
+      start_line: 72
+      end_line: 72
+      pinned: 1
+    - {"evidence_id": "E031", "kind": "key_fact", "claim": "KEY FACT K1: The reference deployment 'Kestrel' runs 7 primary shards with 2 replicas each, i.e. 21 shard copies.", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 4, "start_line": 76, "end_line": 76, "pinned": 1}
+    - {"evidence_id": "E032", "kind": "key_fact", "claim": "KEY FACT K2: Raw query logs are retained for exactly 45 days before anonymized aggregation.", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 12, "start_line": 210, "end_line": 210, "pinned": 1}
+    [7]:
+      evidence_id: E033
+      kind: key_fact
+      claim: KEY FACT K3: On the Lumen-40M benchmark, HNSW recall@10 fell from 0.962 to 0.904 when ef_search was lowered from 128 to 32.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 268
+      start_line: 4608
+      end_line: 4608
+      pinned: 1
+    [8]:
+      evidence_id: E034
+      kind: key_fact
+      claim: KEY FACT K4: The production hybrid ranker fuses BM25 and dense lists with reciprocal rank fusion using the constant k = 60.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 275
+      start_line: 4727
+      end_line: 4727
+      pinned: 1
+    - {"evidence_id": "E035", "kind": "key_fact", "claim": "KEY FACT K5: The index freeze for release 9.4 is scheduled for 14 March 2027.", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 531, "start_line": 9098, "end_line": 9098, "pinned": 1}
+    - {"evidence_id": "E036", "kind": "key_fact", "claim": "KEY FACT K6: The relevance evaluation suite is owned by the Search Quality Guild (on-call alias sqg-oncall).", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 538, "start_line": 9217, "end_line": 9217, "pinned": 1}
+    [11]:
+      evidence_id: E037
+      kind: limitation
+      claim: Ch1 limitation: Phrase queries need positional data that triples index size. Operators reported this in incident review IR-875 and the mitigation adopted was to schedule periodic rebuilds.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 4
+      start_line: 72
+      end_line: 72
+      pinned: 1
+    [12]:
+      evidence_id: E038
+      kind: fact
+      claim: Ch1 approach in practice: skip pointers for fast conjunctive intersection is enabled by default for new indexes, while posting lists with delta and variable-byte encoding remains opt-in because its benefit on Basalt-Web was offset by higher latency.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 4
+      start_line: 74
+      end_line: 74
+      pinned: 1
+    [13]:
+      evidence_id: E039
+      kind: limitation
+      claim: Ch2 limitation: Phrase queries need positional data that triples index size. Operators reported this in incident review IR-348 and the mitigation adopted was to cap the configuration.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 12
+      start_line: 206
+      end_line: 206
+      pinned: 1
+    [14]:
+      evidence_id: E040
+      kind: fact
+      claim: Ch2 approach in practice: posting lists with delta and variable-byte encoding is enabled by default for new indexes, while skip pointers for fast conjunctive intersection remains opt-in because its benefit on Harbor-Code was inconsistent.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 12
+      start_line: 208
+      end_line: 208
+      pinned: 1
+    [15]:
+      evidence_id: E041
+      kind: fact
+      claim: Memo section 1: E-1001-69 win rate Saffron-News baseline 0.603 variant 0.669 (+0.066) significant p<0.05 500 judged queries; E-1001-88 nDCG@10 Saffron-News baseline 0.353 variant 0.293 (-0.06) significant p<0.05 1850 judged queries; E-1001-59 added latency Saffron-News baseline 0.904 variant 0.985 (+0.081) significant p<0.05 1850 judged queries. Limitation: Fusion doubles retrieval cost (IR-631). Approach: cascades default, linear interpolation opt-in.
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 1
+      start_line: 5
+      end_line: 19
+      pinned: 1
+    [16]:
+      evidence_id: E042
+      kind: fact
+      claim: Memo section 8: E-1008-51 staleness window Orchid-QA baseline 0.302 variant 0.322 (+0.02) not significant 500 judged queries; E-1008-90 staleness window Orchid-QA baseline 0.933 variant 1.051 (+0.118) significant 500 judged queries; E-1008-57 staleness window Orchid-QA baseline 0.906 variant 1.003 (+0.097) significant 1000 judged queries. Limitation: Stale results after index updates (IR-445). Approach: posting-list caches default, time-to-live opt-in.
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 8
+      start_line: 141
+      end_line: 154
+      pinned: 1
+    [17]:
+      evidence_id: E043
+      kind: fact
+      claim: Memo section 21: E-1021-46 win rate Harbor-Code baseline 0.927 variant 1.01 (+0.083) significant p<0.05 500 judged queries; E-1021-91 nDCG@10 Harbor-Code baseline 0.481 variant 0.46 (-0.021) not significant 200 judged queries. Limitation: Fusion weights drift with traffic (IR-691). Approach: linear interpolation default, RRF opt-in.
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 21
+      start_line: 373
+      end_line: 384
+      pinned: 1
+    [18]:
+      evidence_id: E044
+      kind: disputed
+      claim: Memo section 33: E-1033-91 added latency Tundra-Legal baseline 0.789 variant 0.837 (+0.048) significant p<0.05 200 judged queries; E-1033-61 win rate Tundra-Legal baseline 0.481 variant 0.515 (+0.034) significant p<0.05 1850 judged queries. Limitation: Fusion weights drift with traffic (IR-495). Dispute of H-41: doubling M from 16 to 32 increased measured index memory by 38 percent, not 100 percent; neighbour lists are only part of the footprint.
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 33
+      start_line: 591
+      end_line: 606
+      pinned: 1
+    [19]:
+      evidence_id: E045
+      kind: disputed
+      claim: Memo section 40: E-1040-89 memory per entry Lumen-40M baseline 0.507 variant 0.474 (-0.033) significant p<0.05 200 judged queries; E-1040-96 hit rate Lumen-40M baseline 0.678 variant 0.708 (+0.03) not significant 1000 judged queries. Limitation: Stale results after index updates (IR-386). Dispute of H-52: with 0.92 similarity threshold the semantic cache returned an answer to a different question in 2.1 percent of sampled hits.
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 40
+      start_line: 725
+      end_line: 736
+      pinned: 1
+    [20]:
+      evidence_id: E046
+      kind: disputed
+      claim: Dispute of H-29: on Tundra-Legal, adding query-time expansion to the learned sparse model improved nDCG@10 from 0.412 to 0.447, contradicting the claim that no query-time expansion is needed.
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 21
+      start_line: 385
+      end_line: 385
+      pinned: 1
+    [21]:
+      evidence_id: E047
+      kind: fact
+      claim: Memo section 1: Hybrid retrieval - E-1001-69 win rate Saffron-News baseline 0.603 variant 0.669 (+0.066) significant p<0.05 500 judged queries; E-1001-88 nDCG@10 Saffron-News baseline 0.353 variant 0.293 (-0.06) significant p<0.05 1850 judged queries; limitation: fusion doubles retrieval cost (IR-631)
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 1
+      start_line: 5
+      end_line: 19
+      pinned: 1
+    [22]:
+      evidence_id: E048
+      kind: fact
+      claim: Memo section 6: Learned sparse retrieval - E-1006-72 nDCG@10 Orchid-QA baseline 0.433 variant 0.385 (-0.048) significant p<0.05 1850 judged queries; E-1006-76 nDCG@10 Orchid-QA baseline 0.75 variant 0.775 (+0.025) not significant 500 judged queries; limitation: encoding cost moves from query time to indexing time (IR-815)
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 6
+      start_line: 103
+      end_line: 112
+      pinned: 1
+    [23]:
+      evidence_id: E049
+      kind: fact
+      claim: Memo section 8: Caching - E-1008-51 staleness window Orchid-QA baseline 0.302 variant 0.322 (+0.02) not significant 500 judged queries; E-1008-90 staleness window Orchid-QA baseline 0.933 variant 1.051 (+0.118) significant 500 judged queries; limitation: stale results after index updates (IR-445)
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 8
+      start_line: 139
+      end_line: 154
+      pinned: 1
+    [24]:
+      evidence_id: E050
+      kind: fact
+      claim: Memo section 13: Hybrid retrieval - E-1013-92 nDCG@10 Saffron-News baseline 0.524 variant 0.526 (+0.002) not significant 1000 judged queries; E-1013-92 added latency Saffron-News baseline 0.465 variant 0.513 (+0.048) significant p<0.05 1000 judged queries; limitation: fusion weights tuned offline drift with traffic (IR-818)
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 13
+      start_line: 233
+      end_line: 242
+      pinned: 1

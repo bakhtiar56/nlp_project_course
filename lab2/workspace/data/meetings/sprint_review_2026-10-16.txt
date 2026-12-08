@@ -1,0 +1,20 @@
+Sprint review - 16 Oct 2026
+
+Present: whole team
+
+Done
+- Ingestion script reads markdown and txt notes.
+- Elasticsearch index created with english analyzer.
+- 23 evaluation queries drafted (target was 20).
+
+Not done
+- Agent cannot yet move files between folders.
+- Duplicate notes files from two teams have the same name and overwrite each other.
+
+Discussion
+Lin showed that BM25 alone misses synonyms like "index" vs "catalog".
+We agreed to keep lexical search for Lab 1 and add embeddings later.
+
+Action items
+- Fix filename collisions: never overwrite, rename with team prefix.
+- Add a catalog file with stable ids.

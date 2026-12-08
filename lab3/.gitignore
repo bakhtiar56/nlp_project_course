@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+workspace/
+workspace-old*/
+traces/dev/

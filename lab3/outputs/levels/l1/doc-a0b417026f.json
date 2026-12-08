@@ -1,0 +1,130 @@
+{
+  "document_id": "doc-a0b417026f",
+  "path": "data/distributed/quorum_replication_notes.md",
+  "folder": "distributed",
+  "title": "Quorum replication notes",
+  "description": "Study notes on quorum replication, covering the replication model, elections, network partitions, client semantics, and operations.",
+  "summary": "These notes cover quorum replication concepts: two-phase commit blocking, hinted handoff, exponential backoff with jitter, leader heartbeats resetting election timers, log compaction via snapshots, two-phase membership changes, vector clocks for concurrent updates, idempotency keys for retried requests, linearizable reads through leader or lease, and quorum overlap when R + W > N.",
+  "keywords": [
+    "quorum",
+    "replication",
+    "two-phase commit",
+    "hinted handoff",
+    "elections",
+    "network partitions",
+    "vector clocks",
+    "idempotency keys",
+    "linearizable reads",
+    "log compaction"
+  ],
+  "content_hash": "sha256:a0b417026fb217b9f70ad27ca48e41a98e3e987156b2eb2ed79e2966b2829017",
+  "n_lines": 39,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-a0b417026f#s01",
+      "title": "Title",
+      "start_line": 1,
+      "end_line": 1,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title: Quorum replication notes.",
+      "fragment_ids": [
+        "doc-a0b417026f#f001"
+      ]
+    },
+    {
+      "section_id": "doc-a0b417026f#s02",
+      "title": "Introduction",
+      "start_line": 3,
+      "end_line": 3,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Introductory line describing the document as study notes on quorum replication.",
+      "fragment_ids": [
+        "doc-a0b417026f#f002"
+      ]
+    },
+    {
+      "section_id": "doc-a0b417026f#s03",
+      "title": "Model",
+      "start_line": 5,
+      "end_line": 11,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Two-phase commit blocking, hinted handoff, RPC retries with backoff and jitter, leader heartbeats, log compaction via snapshots, two-phase membership changes, vector clocks, idempotency keys, linearizable reads, and quorum overlap (R + W > N).",
+      "fragment_ids": [
+        "doc-a0b417026f#f003"
+      ]
+    },
+    {
+      "section_id": "doc-a0b417026f#s04",
+      "title": "Replication",
+      "start_line": 12,
+      "end_line": 16,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Two-phase membership changes, two-phase commit blocking, replicated log committed by majority, idempotency keys, network partitions leaving a minority side unable to progress, leader heartbeats resetting election timers.",
+      "fragment_ids": [
+        "doc-a0b417026f#f004"
+      ]
+    },
+    {
+      "section_id": "doc-a0b417026f#s05",
+      "title": "Elections",
+      "start_line": 17,
+      "end_line": 22,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Two-phase commit blocking, network partitions, quorum reads/writes overlap when R + W > N, two-phase membership changes, vector clocks, idempotency keys, RPC retries with backoff and jitter, log compaction via snapshots.",
+      "fragment_ids": [
+        "doc-a0b417026f#f005"
+      ]
+    },
+    {
+      "section_id": "doc-a0b417026f#s06",
+      "title": "Partitions",
+      "start_line": 23,
+      "end_line": 29,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Linearizable reads via leader or lease, two-phase commit blocking, hinted handoff, RPC retries with backoff and jitter, leader heartbeats, network partitions, replicated log committed by majority, two-phase membership changes, idempotency keys, log compaction via snapshots.",
+      "fragment_ids": [
+        "doc-a0b417026f#f006"
+      ]
+    },
+    {
+      "section_id": "doc-a0b417026f#s07",
+      "title": "Client semantics",
+      "start_line": 30,
+      "end_line": 35,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Hinted handoff, vector clocks, replicated log committed by majority, two-phase commit blocking, leader heartbeats, quorum reads/writes overlap, network partitions, two-phase membership changes.",
+      "fragment_ids": [
+        "doc-a0b417026f#f007"
+      ]
+    },
+    {
+      "section_id": "doc-a0b417026f#s08",
+      "title": "Operations",
+      "start_line": 36,
+      "end_line": 39,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Idempotency keys, network partitions, leader heartbeats, vector clocks, quorum reads/writes overlap, log compaction via snapshots.",
+      "fragment_ids": [
+        "doc-a0b417026f#f008"
+      ]
+    }
+  ],
+  "n_fragments": 8,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 7,
+    "sections_chosen": 8
+  },
+  "built_at": "2026-12-02T15:17:54+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

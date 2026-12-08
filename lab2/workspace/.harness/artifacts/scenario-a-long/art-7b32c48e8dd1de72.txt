@@ -1,0 +1,23 @@
+{
+  ok: true
+  tool: read_lines
+  path: data/search/search_systems_handbook.md
+  document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+  content_hash: sha256:4dba6fe136c923eca8b2fb5088871e4becc31ed868f69d4970455b3617b4489c
+  lines: [2 items]
+    [0]: 3209
+    [1]: 3216
+  pages: [2 items]
+    [0]: 187
+    [1]: 187
+  line_count: 9251
+  text: |
+    3209| ## Chapter 7: Hybrid retrieval
+    3210| 
+    3211| ### 7.1 Hybrid retrieval — learned fusion weights per query class
+    3212| 
+    3213| This section examines how the hybrid ranker handles linear interpolation of normalized scores. In the Marten deployment the team documented the approach in design note DN-187-1, which describes the trade-off between nDCG@10 and added latency and records the decision taken after review.
+    3214| 
+    3215| Experiment E-187-94 measured added latency on Basalt-Web. The baseline reached 0.86 and the variant using reciprocal rank fusion of lexical and dense lists reached 0.894 (+0.034), averaged over 3 runs with 1000 judged queries. The authors note that the difference was statistically significant at p < 0.05.
+    3216| 
+  more: true

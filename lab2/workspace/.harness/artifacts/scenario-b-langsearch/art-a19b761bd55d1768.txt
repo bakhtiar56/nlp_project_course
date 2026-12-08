@@ -1,0 +1,52 @@
+{
+  ok: true
+  tool: web_fetch
+  url_id: u-982df1b1
+  cached: false
+  final_url: https://tianpan.co/blog/2026/04/12/stateful-vs-stateless-ai-features
+  http_status: 200
+  redirects: 1
+  network_requests: 2
+  retries: 0
+  bytes: 302873
+  truncated_body: false
+  title: Stateful vs. Stateless AI Features: The Architectural Decision That Shapes Everything Downstream
+  document_path: data/web/tianpan.co/stateful-vs-stateless-ai-features-the-architectura-u-982df1b1.md
+  document_id: 65f608f1-7eca-433e-abdb-e97f0a62e9cc
+  line_count: 230
+  excerpt: |
+    # Stateful vs. Stateless AI Features: The Architectural Decision That Shapes Everything Downstream
+    
+    Source-URL: https://tianpan.co/blog/2026-04-12-stateful-vs-stateless-ai-features
+    Final-URL: https://tianpan.co/blog/2026/04/12/stateful-vs-stateless-ai-features
+    HTTP-Status: 200
+    Raw-Artifact: art-cbf665f0f7dcd4f5
+    Raw-SHA256: sha256:8b5e87e0abd6b7adbaa0010ca4e5824c9283414291af1f703a703b0268818728
+    Truncated: false
+    
+    ---
+    
+    Stateful vs. Stateless AI Features: The Architectural Decision That Shapes Everything DownstreamSkip to main contentTianPan.co
+    SearchEnglish
+    
+    # Stateful vs. Stateless AI Features: The Architectural Decision That Shapes Everything Downstream
+    April 12, 202612 min readTian Pan
+    insider
+    ai-architecture
+    llm
+    agents
+    production-ai
+    
+    Ask AI
+    When a shopping assistant recommends baby products to a user who mentioned a pregnancy two years ago, nobody threw an exception. The system worked e
+  excerpt_is_partial: true
+  links: [8 items]
+    - {"url": "https://tianpan.co/", "text": "TianPan.co", "queue": null}
+    - {"url": "https://tianpan.co/course", "text": "All Courses Browse every course, free and Insider.", "queue": null}
+    - {"url": "https://tianpan.co/notes/2016-02-13-crack-the-system-design-interview", "text": "System Design & Architecture Learn how to design scalable systems and crack syst", "queue": null}
+    - {"url": "https://tianpan.co/notes/225-hacking-product-management", "text": "Product Management Master the skills needed to excel as a product manager in tec", "queue": null}
+    - {"url": "https://tianpan.co/course/break-into-web3", "text": "Break into Web3 Learn the fundamentals of Web3 and blockchain technology.", "queue": null}
+    - {"url": "https://tianpan.co/course/polishing-ui", "text": "Polishing UI Master the art of creating beautiful and functional user interfaces", "queue": null}
+    - {"url": "https://tianpan.co/notes/2025-05-17-rebooting-the-soul", "text": "Rebooting the Soul Explore the intersection of technology, mindfulness, and pers", "queue": null}
+    - {"url": "https://tianpan.co/blog", "text": "Blog", "queue": null}
+  read_more: read_lines('data/web/tianpan.co/stateful-vs-stateless-ai-features-the-architectura-u-982df1b1.md', 1, 150) / search_document(query, path='data/web/tianpan.co/stateful-vs-stateless-ai-features-the-architectura-u-982df1b1.md')

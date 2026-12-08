@@ -1,0 +1,56 @@
+
+== scenario-a [local] status=completed runs=1 (completion criteria met)
+PASS  working limit 40000 <= actual window 1000000
+PASS  27 model calls, every estimate <= admissible input (max 24798)
+PASS  token estimate >= provider-reported input on 27/27 calls (peak actual 20625)
+PASS  usage accumulates across 1 run(s): llm_calls at run starts [0]
+PASS  tokens 439538 <= budget 3000000
+PASS  model calls 27 <= 130
+PASS  HTTP requests 0 <= 60
+PASS  search calls 0 <= 15
+PASS  75 tool results within their per-call cap (11 offloaded to artifacts)
+PASS  3 compactions; every one retained all (>=5) pinned constraints/facts
+PASS  post-compaction input <= admissible input for every compaction
+PASS  no compaction split a tool call/result pair
+PASS  16 evidence records: quote verified in source and content hash unchanged []
+PASS  no duplicate evidence (operation keys unique)
+PASS  15 artifacts present with matching content hash []
+PASS  completed: final report, 16 evidence (>= 16), 5 sections
+
+== scenario-a-long [local] status=cancelled runs=3 (cancel requested by user; in-flight call cancelled)
+PASS  working limit 40000 <= actual window 1000000
+PASS  56 model calls, every estimate <= admissible input (max 25008)
+PASS  token estimate >= provider-reported input on 55/55 calls (peak actual 20309)
+PASS  usage accumulates across 3 run(s): llm_calls at run starts [0, 32, 40]
+PASS  tokens 970023 <= budget 4000000
+PASS  model calls 56 <= 160
+PASS  HTTP requests 0 <= 60
+PASS  search calls 0 <= 15
+PASS  120 tool results within their per-call cap (21 offloaded to artifacts)
+PASS  11 compactions; every one retained all (>=5) pinned constraints/facts
+PASS  post-compaction input <= admissible input for every compaction
+PASS  no compaction split a tool call/result pair
+PASS  37 artifacts present with matching content hash []
+PASS  cancelled: partial report saved (cancel requested by user; in-flight call cancelled)
+PASS  stopped task is not reported as completed
+
+== scenario-a-main [local] status=paused runs=1 (no progress: 44 read/search calls without recording evidence or writing the overview)
+PASS  working limit 40000 <= actual window 1000000
+PASS  18 model calls, every estimate <= admissible input (max 23753)
+PASS  token estimate >= provider-reported input on 18/18 calls (peak actual 18485)
+PASS  usage accumulates across 1 run(s): llm_calls at run starts [0]
+PASS  tokens 270878 <= budget 4000000
+PASS  model calls 18 <= 40
+PASS  HTTP requests 0 <= 60
+PASS  search calls 0 <= 15
+PASS  48 tool results within their per-call cap (2 offloaded to artifacts)
+PASS  2 compactions; every one retained all (>=5) pinned constraints/facts
+PASS  post-compaction input <= admissible input for every compaction
+PASS  no compaction split a tool call/result pair
+PASS  6 artifacts present with matching content hash []
+PASS  paused: partial report saved (no progress: 44 read/search calls without recording evidence or writing the overview)
+PASS  stopped task is not reported as completed
+
+PASS  no API keys in traces/reports/data/fixtures []
+
+TOTAL: PASS 47 / FAIL 0

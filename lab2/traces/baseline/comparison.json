@@ -1,0 +1,68 @@
+{
+ "harness": {
+  "status": "completed",
+  "runs": 2,
+  "model_calls": 55,
+  "tool_calls": 170,
+  "input_tokens": 1250713,
+  "output_tokens": 40012,
+  "peak_input_tokens": 33352,
+  "compactions": 3,
+  "elapsed_s": 398.7,
+  "evidence": 42,
+  "score": {
+   "facts_found": 8,
+   "facts": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true,
+    "K7": true,
+    "K8": true
+   },
+   "disputes_found": 3,
+   "disputes": {
+    "H-17": true,
+    "H-29": true,
+    "H-41": false,
+    "H-52": false,
+    "V-3": true
+   }
+  }
+ },
+ "baseline": {
+  "design": "Lab 1 agent: create_agent + Lab 1 tools/limits/prompt, full history, no harness",
+  "elapsed_s": 108.1,
+  "error": "RuntimeError: safety cap reached (tokens 1575471, calls 12)",
+  "model_calls": 12,
+  "tool_calls": 41,
+  "input_tokens": 1569068,
+  "output_tokens": 6403,
+  "peak_input_tokens": 622102,
+  "largest_tool_result_chars": null,
+  "final_answer": "",
+  "score": {
+   "facts_found": 0,
+   "facts": {
+    "K1": false,
+    "K2": false,
+    "K3": false,
+    "K4": false,
+    "K5": false,
+    "K6": false,
+    "K7": false,
+    "K8": false
+   },
+   "disputes_found": 0,
+   "disputes": {
+    "H-17": false,
+    "H-29": false,
+    "H-41": false,
+    "H-52": false,
+    "V-3": false
+   }
+  }
+ }
+}

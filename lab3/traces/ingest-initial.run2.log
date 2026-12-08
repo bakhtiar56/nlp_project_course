@@ -1,0 +1,40 @@
+[mcp_es] index=lab3-excerpts es=http://localhost:9200 workspace=D:\fall26\nlp\lab3\workspace
+HTTP Request: POST https://integrate.api.nvidia.com/v1/embeddings "HTTP/1.1 200 OK"
+HTTP Request: POST https://integrate.api.nvidia.com/v1/embeddings "HTTP/1.1 200 OK"
+HTTP Request: POST https://integrate.api.nvidia.com/v1/embeddings "HTTP/1.1 200 OK"
+HTTP Request: POST https://integrate.api.nvidia.com/v1/embeddings "HTTP/1.1 200 OK"
+HTTP Request: POST https://integrate.api.nvidia.com/v1/embeddings "HTTP/1.1 200 OK"
+HTTP Request: POST https://integrate.api.nvidia.com/v1/embeddings "HTTP/1.1 200 OK"
+HTTP Request: POST https://integrate.api.nvidia.com/v1/embeddings "HTTP/1.1 200 OK"
+HTTP Request: POST https://integrate.api.nvidia.com/v1/embeddings "HTTP/1.1 200 OK"
+HTTP Request: POST https://integrate.api.nvidia.com/v1/embeddings "HTTP/1.1 200 OK"
+HTTP Request: POST https://integrate.api.nvidia.com/v1/embeddings "HTTP/1.1 200 OK"
+HTTP Request: POST https://integrate.api.nvidia.com/v1/embeddings "HTTP/1.1 200 OK"
+HTTP Request: POST https://integrate.api.nvidia.com/v1/embeddings "HTTP/1.1 200 OK"
+HTTP Request: POST https://integrate.api.nvidia.com/v1/embeddings "HTTP/1.1 200 OK"
+HTTP Request: POST https://integrate.api.nvidia.com/v1/embeddings "HTTP/1.1 200 OK"
+HTTP Request: POST https://integrate.api.nvidia.com/v1/embeddings "HTTP/1.1 200 OK"
+[ingest-initial] run 2: resumed with 27 checkpointed messages
+  → write_l1, write_l1, write_l1, write_l1, write_l1
+  → write_l1, write_l1, write_l1, write_l1
+  → index_levels, index_levels, index_levels, index_levels, index_levels
+  → inspect_document, inspect_document, inspect_document, inspect_document, inspect_document
+  → cat, cat, cat, cat, cat
+  → inspect_document, inspect_document, inspect_document, inspect_document, inspect_document
+  → cat, cat, cat, cat, cat
+  → move, move, move, move, move
+  → write_l1, write_l1, write_l1, write_l1, write_l1
+  → index_levels, index_levels, index_levels, index_levels, index_levels
+  → ls
+  → ls, ls, inspect_document, inspect_document, inspect_document, inspect_document, inspect_document
+  → cat, cat, cat, cat, cat
+  → ls, ls, inspect_document, inspect_document, inspect_document, inspect_document, inspect_document
+  → cat, cat, cat, cat, cat
+  → move, move, move, move, move
+  → read_lines
+  → write_l1, write_l1, write_l1, write_l1, write_l1
+  → index_levels, index_levels, index_levels, index_levels, index_levels
+  → ingest_status, ls
+  → inspect_document, inspect_document, inspect_document, inspect_document, inspect_document
+[ingest-initial] PAUSED: pause requested by user; in-flight call cancelled
+  partial report: reports/ingest-initial/partial_report.md

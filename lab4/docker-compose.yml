@@ -1,0 +1,40 @@
+# Lab 4 local environment: Elasticsearch (L0/L1/L2 indices) + Temporal Service (dev server with
+# persistent SQLite, Web UI on http://localhost:8233). Security disabled: local use only.
+#   docker compose up -d        docker compose ps        docker compose down   (volumes keep data)
+services:
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.19.3
+    container_name: lab4-es
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+      - ES_JAVA_OPTS=-Xms512m -Xmx512m
+    ports:
+      - "9200:9200"
+    volumes:
+      - esdata:/usr/share/elasticsearch/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fs http://localhost:9200/_cluster/health || exit 1"]
+      interval: 10s
+      retries: 30
+
+  temporal:
+    image: temporalio/temporal:1.10.0
+    container_name: lab4-temporal
+    # The Temporal CLI's built-in server: frontend :7233, Web UI :8233, history persisted to SQLite.
+    command: ["server", "start-dev", "--ip", "0.0.0.0", "--ui-ip", "0.0.0.0",
+              "--db-filename", "/data/temporal.db", "--namespace", "default"]
+    ports:
+      - "7233:7233"
+      - "8233:8233"
+    volumes:
+      - temporaldata:/data
+    user: "0:0"
+    healthcheck:
+      test: ["CMD", "temporal", "workflow", "list", "--address", "127.0.0.1:7233", "--limit", "1"]
+      interval: 10s
+      retries: 30
+
+volumes:
+  esdata:
+  temporaldata:

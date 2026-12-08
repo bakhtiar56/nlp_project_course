@@ -1,0 +1,142 @@
+{
+  "document_id": "doc-94bb99dde6",
+  "path": "data/storage/heron_wal_benchmark.md",
+  "folder": "storage",
+  "title": "WAL benchmark for Project Heron",
+  "description": "WAL benchmark notes for Project Heron, covering write path, read path, compaction, configuration, monitoring, failure handling, and operational notes for a storage engine with WAL, sorted files, bloom filters, and B-trees.",
+  "summary": "This document describes Heron's storage engine and WAL benchmark. It covers the write path (WAL appends, memory table, sorted files with sparse indexes and bloom filters, write amplification, group commit latency), read path (page caches, manifest file, read amplification, checksums, tombstones, B-tree node splits), compaction (background merging, shadowed versions, tombstone dropping, level size multiplier, manifest rewriting), configuration (4 MB flush threshold, copy-on-write trees, checksums, page caches, level size multiplier defaults), monitoring (read amplification, flush thresholds, B-tree splits, page caches, level size multiplier, sparse indexes, bloom filters), failure handling, and operational notes.",
+  "keywords": [
+    "WAL",
+    "storage engine",
+    "Heron",
+    "bloom filter",
+    "compaction",
+    "read amplification",
+    "write amplification",
+    "B-tree",
+    "tombstone",
+    "sparse index"
+  ],
+  "content_hash": "sha256:94bb99dde6e4262993a8c8338b2ef2bfbe05893aa90c9b38d3574bbe4a893d32",
+  "n_lines": 58,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-94bb99dde6#s01",
+      "title": "Title and introduction",
+      "start_line": 1,
+      "end_line": 3,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title and brief description of WAL benchmark for Project Heron.",
+      "fragment_ids": [
+        "doc-94bb99dde6#f001"
+      ]
+    },
+    {
+      "section_id": "doc-94bb99dde6#s02",
+      "title": "Overview",
+      "start_line": 5,
+      "end_line": 10,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Write path appending mutations to WAL before memory table, sorted files with sparse indexes and bloom filters, read amplification, bulk loading, background compaction, level size multiplier default of 8, copy-on-write trees, counters for stalled writes and cache hit ratio.",
+      "fragment_ids": [
+        "doc-94bb99dde6#f002"
+      ]
+    },
+    {
+      "section_id": "doc-94bb99dde6#s03",
+      "title": "Write path",
+      "start_line": 11,
+      "end_line": 16,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Sorted files with sparse indexes and bloom filters, write amplification, background compaction, counters, copy-on-write trees, bulk loading, group commit latency limitation LIM-11.",
+      "fragment_ids": [
+        "doc-94bb99dde6#f003"
+      ]
+    },
+    {
+      "section_id": "doc-94bb99dde6#s04",
+      "title": "Read path",
+      "start_line": 17,
+      "end_line": 23,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Page caches, manifest file, read amplification, write amplification, sparse indexes and bloom filters, WAL write path, checksums per block, tombstones, B-tree node splits.",
+      "fragment_ids": [
+        "doc-94bb99dde6#f004"
+      ]
+    },
+    {
+      "section_id": "doc-94bb99dde6#s05",
+      "title": "Compaction",
+      "start_line": 24,
+      "end_line": 31,
+      "page_start": null,
+      "page_end": null,
+      "summary": "B-tree node splits, write amplification, checksums, range scans, WAL write path, bulk loading, level size multiplier default of 12, background compaction, read amplification, manifest file, page caches.",
+      "fragment_ids": [
+        "doc-94bb99dde6#f005"
+      ]
+    },
+    {
+      "section_id": "doc-94bb99dde6#s06",
+      "title": "Configuration",
+      "start_line": 32,
+      "end_line": 39,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Counters, B-tree node splits, read amplification, bulk loading, write amplification, tombstones, 4 MB flush threshold, copy-on-write trees, checksums, page caches, background compaction, level size multiplier default of 8.",
+      "fragment_ids": [
+        "doc-94bb99dde6#f006"
+      ]
+    },
+    {
+      "section_id": "doc-94bb99dde6#s07",
+      "title": "Monitoring",
+      "start_line": 40,
+      "end_line": 45,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Read amplification, 64 MB flush threshold, checksums, bulk loading, B-tree node splits, page caches, level size multiplier default of 8, sparse indexes, bloom filters.",
+      "fragment_ids": [
+        "doc-94bb99dde6#f007"
+      ]
+    },
+    {
+      "section_id": "doc-94bb99dde6#s08",
+      "title": "Failure handling",
+      "start_line": 46,
+      "end_line": 51,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Sparse indexes and bloom filters, background compaction (truncated content).",
+      "fragment_ids": [
+        "doc-94bb99dde6#f008"
+      ]
+    },
+    {
+      "section_id": "doc-94bb99dde6#s09",
+      "title": "Operational notes",
+      "start_line": 52,
+      "end_line": 58,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Operational notes section (truncated content).",
+      "fragment_ids": [
+        "doc-94bb99dde6#f009"
+      ]
+    }
+  ],
+  "n_fragments": 9,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 9,
+    "sections_chosen": 9
+  },
+  "built_at": "2026-12-02T15:03:56+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

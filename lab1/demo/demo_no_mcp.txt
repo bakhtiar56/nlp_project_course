@@ -1,0 +1,5 @@
+# Run with --no-mcp-server simulation: MCP_ES_COMMAND points to a missing executable, so the MCP
+# server cannot start. The CLI must still start; organizing works; indexing is refused honestly.
+!note Scenario: MCP server unavailable at startup
+Can you put data/meetings/meeting_2026-11-13_retro.md in Elastic?
+/exit

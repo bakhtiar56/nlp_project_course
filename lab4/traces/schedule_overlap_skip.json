@@ -1,0 +1,28 @@
+{
+  "id": "topic-report",
+  "paused": false,
+  "every_s": [
+    900.0
+  ],
+  "overlap": "SKIP",
+  "num_actions": 2,
+  "skipped_overlap": 1,
+  "recent": [
+    {
+      "scheduled": "2026-12-04 14:15:00+00:00",
+      "workflow_id": "topic-report-2026-12-04T14:15:00Z"
+    },
+    {
+      "scheduled": "2026-12-04 14:30:00+00:00",
+      "workflow_id": "topic-report-2026-12-04T14:30:00Z"
+    }
+  ],
+  "running": [
+    "topic-report-2026-12-04T14:30:00Z"
+  ],
+  "next": [
+    "2026-12-04 14:45:00+00:00",
+    "2026-12-04 15:00:00+00:00",
+    "2026-12-04 15:15:00+00:00"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  ok: true
+  tool: read_lines
+  path: data/search/search_systems_handbook.md
+  document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+  content_hash: sha256:4dba6fe136c923eca8b2fb5088871e4becc31ed868f69d4970455b3617b4489c
+  lines: [2 items]
+    [0]: 4271
+    [1]: 4278
+  pages: [2 items]
+    [0]: 249
+    [1]: 249
+  line_count: 9251
+  text: |
+    4271| ## Chapter 9: Evaluation methodology
+    4272| 
+    4273| ### 9.1 Evaluation methodology — graded relevance judgments with pooling
+    4274| 
+    4275| This section examines how the evaluation suite handles graded relevance judgments with pooling. In the Kestrel deployment the team documented the approach in design note DN-249-1, which describes the trade-off between judged queries and inter-annotator agreement and records the decision taken after review.
+    4276| 
+    4277| Experiment E-249-99 measured inter-annotator agreement on Saffron-News. The baseline reached 0.423 and the variant using significance testing with paired bootstrap reached 0.496 (+0.073), averaged over 3 runs with 1000 judged queries. The authors note that the difference was statistically significant at p < 0.05.
+    4278| 
+  more: true

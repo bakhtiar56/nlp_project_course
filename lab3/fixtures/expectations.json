@@ -1,0 +1,314 @@
+{
+  "seed": 2026,
+  "exhaustive_scope": {
+    "description": "storage-engine documents (the folder the ingestion agent creates for them, e.g. data/storage)",
+    "files": [
+      "btree_page_layout.md",
+      "heron_wal_benchmark.md",
+      "kestrel_kv_architecture.md",
+      "kestrel_ops_manual.md",
+      "lsm_tuning_guide.txt",
+      "marlin_log_store.md",
+      "osprey_columnar_format.md",
+      "storage_review_meeting.txt"
+    ],
+    "marked_mentions": 16,
+    "unmarked_mentions": 3,
+    "mentions": [
+      {
+        "code": "LIM-01",
+        "text": "Kestrel KV uses size-tiered compaction, so a full compaction temporarily needs up to twice the live data size in free disk space.",
+        "marked": true,
+        "locations": [
+          {
+            "file": "kestrel_kv_architecture.md",
+            "line": 28,
+            "page": null
+          }
+        ]
+      },
+      {
+        "code": "LIM-02",
+        "text": "range scans over more than 10,000 keys cannot use the bloom filters and fall back to full file iteration.",
+        "marked": true,
+        "locations": [
+          {
+            "file": "kestrel_kv_architecture.md",
+            "line": 19,
+            "page": null
+          }
+        ]
+      },
+      {
+        "code": "LIM-03",
+        "text": "Marlin cannot recover a segment whose header checksum is corrupted; the segment must be restored from a replica.",
+        "marked": true,
+        "locations": [
+          {
+            "file": "marlin_log_store.md",
+            "line": 53,
+            "page": null
+          }
+        ]
+      },
+      {
+        "code": "LIM-04",
+        "text": "segment files larger than 2 GiB are rejected on 32-bit builds.",
+        "marked": true,
+        "locations": [
+          {
+            "file": "marlin_log_store.md",
+            "line": 61,
+            "page": null
+          }
+        ]
+      },
+      {
+        "code": "LIM-05",
+        "text": "in-place page updates require a doublewrite buffer; without it a torn page can corrupt the tree.",
+        "marked": true,
+        "locations": [
+          {
+            "file": "btree_page_layout.md",
+            "line": 17,
+            "page": null
+          }
+        ]
+      },
+      {
+        "code": "LIM-06",
+        "text": "raising the memtable size beyond 256 MB lengthens recovery because the whole log must be replayed.",
+        "marked": true,
+        "locations": [
+          {
+            "file": "lsm_tuning_guide.txt",
+            "line": 36,
+            "page": null
+          }
+        ]
+      },
+      {
+        "code": "LIM-07",
+        "text": "write stalls are reported only after 5 seconds, so short stalls are invisible in the dashboard.",
+        "marked": true,
+        "locations": [
+          {
+            "file": "lsm_tuning_guide.txt",
+            "line": 44,
+            "page": null
+          }
+        ]
+      },
+      {
+        "code": "LIM-08",
+        "text": "Osprey files cannot be appended to; every batch produces a new file.",
+        "marked": true,
+        "locations": [
+          {
+            "file": "osprey_columnar_format.md",
+            "line": 26,
+            "page": null
+          }
+        ]
+      },
+      {
+        "code": "LIM-09",
+        "text": "dictionary encoding is disabled for columns with more than 65,536 distinct values.",
+        "marked": true,
+        "locations": [
+          {
+            "file": "osprey_columnar_format.md",
+            "line": 38,
+            "page": null
+          }
+        ]
+      },
+      {
+        "code": "LIM-10",
+        "text": "the backup tool skips files opened with O_DIRECT, so those files are missing from snapshots.",
+        "marked": true,
+        "locations": [
+          {
+            "file": "storage_review_meeting.txt",
+            "line": 52,
+            "page": null
+          }
+        ]
+      },
+      {
+        "code": "LIM-11",
+        "text": "group commit adds up to 3 ms latency at low load because the writer waits for a batch.",
+        "marked": true,
+        "locations": [
+          {
+            "file": "heron_wal_benchmark.md",
+            "line": 15,
+            "page": null
+          }
+        ]
+      },
+      {
+        "code": "LIM-12",
+        "text": "the compaction scheduler ignores per-tenant quotas.",
+        "marked": true,
+        "locations": [
+          {
+            "file": "kestrel_ops_manual.md",
+            "line": 60,
+            "page": 7
+          }
+        ]
+      },
+      {
+        "code": "LIM-13",
+        "text": "online schema changes are not supported for tables with secondary indexes.",
+        "marked": true,
+        "locations": [
+          {
+            "file": "kestrel_ops_manual.md",
+            "line": 193,
+            "page": 23
+          }
+        ]
+      },
+      {
+        "code": "LIM-14",
+        "text": "snapshot export throughput is capped at one stream per node.",
+        "marked": true,
+        "locations": [
+          {
+            "file": "kestrel_ops_manual.md",
+            "line": 344,
+            "page": 41
+          }
+        ]
+      },
+      {
+        "code": "SEM-p49",
+        "text": "Be aware that the cache warmer only loads the first level, so cold reads stay slow for hours after a restart.",
+        "marked": false,
+        "locations": [
+          {
+            "file": "kestrel_ops_manual.md",
+            "line": 411,
+            "page": 49
+          }
+        ]
+      },
+      {
+        "code": "LIM-15",
+        "text": "the repair command cannot run while a compaction is in progress on the same table.",
+        "marked": true,
+        "locations": [
+          {
+            "file": "kestrel_ops_manual.md",
+            "line": 478,
+            "page": 57
+          }
+        ]
+      },
+      {
+        "code": "LIM-16",
+        "text": "encryption at rest does not cover the write-ahead log.",
+        "marked": true,
+        "locations": [
+          {
+            "file": "kestrel_ops_manual.md",
+            "line": 519,
+            "page": 62
+          }
+        ]
+      },
+      {
+        "code": "SEM-btree_page_layout",
+        "text": "One drawback worth noting is that sequential inserts of random UUID keys fragment the leaf pages and inflate the tree by about forty percent.",
+        "marked": false,
+        "locations": [
+          {
+            "file": "btree_page_layout.md",
+            "line": 54,
+            "page": null
+          }
+        ]
+      },
+      {
+        "code": "SEM-storage_review_meeting",
+        "text": "A weakness that came up again: restores are single-threaded and a 2 TB node takes most of a day to rebuild.",
+        "marked": false,
+        "locations": [
+          {
+            "file": "storage_review_meeting.txt",
+            "line": 61,
+            "page": null
+          }
+        ]
+      }
+    ]
+  },
+  "control_facts": [
+    {
+      "id": "exact-code",
+      "query": "What does ERR-CKPT-4471 mean?",
+      "expect_file": "checkpoint_troubleshooting.md",
+      "expect_text": "ERR-CKPT-4471"
+    },
+    {
+      "id": "exact-config",
+      "query": "wal.fsync_interval_ms",
+      "expect_file": "marlin_log_store.md",
+      "expect_text": "wal.fsync_interval_ms = 250"
+    },
+    {
+      "id": "exact-rfc",
+      "query": "RFC-0042",
+      "expect_file": "hybrid_search_design_rfc.md",
+      "expect_text": "RFC-0042"
+    },
+    {
+      "id": "paraphrase-durability",
+      "query": "Do confirmed writes persist if the machine unexpectedly shuts down?",
+      "expect_file": "marlin_log_store.md",
+      "expect_text": "survive a sudden loss of power"
+    },
+    {
+      "id": "paraphrase-leader",
+      "query": "What happens when the primary node dies?",
+      "expect_file": "raft_consensus_lecture.md",
+      "expect_text": "pick a successor"
+    },
+    {
+      "id": "cross-doc-heron",
+      "query": "What happens to Project Heron's agent state if a worker crashes mid-step?",
+      "expect_files": [
+        "project_heron_overview.md",
+        "tern_snapshot_library.md"
+      ],
+      "expect_text": [
+        "Tern snapshot library",
+        "the partial step is lost"
+      ]
+    },
+    {
+      "id": "cross-doc-kestrel",
+      "query": "How much free disk does Kestrel KV need during a full compaction?",
+      "expect_files": [
+        "kestrel_kv_architecture.md"
+      ],
+      "expect_text": [
+        "twice the live data size"
+      ]
+    },
+    {
+      "id": "unanswerable",
+      "query": "Under which license is Kestrel KV released?",
+      "expect": "insufficient evidence"
+    },
+    {
+      "id": "new-file-code",
+      "query": "ERR-CKPT-5120",
+      "expect_file": "checkpoint_postmortem_2026-11.md",
+      "expect_text": "ERR-CKPT-5120",
+      "after": "new_files ingestion"
+    }
+  ]
+}

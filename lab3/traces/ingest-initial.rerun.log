@@ -1,0 +1,12 @@
+[mcp_es] index=lab3-excerpts es=http://localhost:9200 workspace=D:\fall26\nlp\lab3\workspace
+re-running ingest-initial (completed before; unchanged documents are skipped)
+[ingest-initial] run 4: resumed with 26 checkpointed messages
+  → ingest_status, levels_status
+  → finish_ingestion
+  agent: The ingestion is fully complete and verified. No further action is needed.
+
+**Final state:**
+- **43 non-empty documents** organized into 8 topic folders under `data/`
+- **1 empty document** skipped (no L1/indexing required)
+- **Elasticsearch:** l0=43, l1=43, l2=316 — all indexed with embeddings, zer…[+136 chars]
+[ingest-initial] COMPLETED. final report: reports/ingest-initial/final_report.md

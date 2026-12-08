@@ -1,0 +1,54 @@
+{
+  "latest": {
+    "run_id": "topic-report-2026-12-04T15:00:00Z",
+    "path": "data/_reports/topics_topic-report-2026-12-04-150000Z.md",
+    "document_id": "doc-7ff3c70832",
+    "status": "complete"
+  },
+  "history": [
+    {
+      "run_id": "topic-report-2026-12-04T14:15:00Z",
+      "workflow_id": "topic-report-2026-12-04T14:15:00Z",
+      "scheduled_at": "2026-12-04T14:15:00+00:00",
+      "path": "data/_reports/topics_topic-report-2026-12-04-141500Z.md",
+      "document_id": "doc-4c513fc8b1",
+      "status": "complete",
+      "topics": 5,
+      "scope_documents": 16,
+      "task_id": "topics-topic-report-2026-12-04T141500Z"
+    },
+    {
+      "run_id": "topic-report-2026-12-04T14:30:00Z",
+      "workflow_id": "topic-report-2026-12-04T14:30:00Z",
+      "scheduled_at": "2026-12-04T14:30:00+00:00",
+      "path": "data/_reports/topics_topic-report-2026-12-04-143000Z.md",
+      "document_id": "doc-ef2ace31e5",
+      "status": "complete",
+      "topics": 5,
+      "scope_documents": 17,
+      "task_id": "topics-topic-report-2026-12-04T143000Z"
+    },
+    {
+      "run_id": "topic-report-2026-12-04T14:45:00Z",
+      "workflow_id": "topic-report-2026-12-04T14:45:00Z",
+      "scheduled_at": "2026-12-04T14:45:00+00:00",
+      "path": "data/_reports/topics_topic-report-2026-12-04-144500Z.md",
+      "document_id": "doc-0961775612",
+      "status": "partial",
+      "topics": 0,
+      "scope_documents": 17,
+      "task_id": "topics-topic-report-2026-12-04T144500Z"
+    },
+    {
+      "run_id": "topic-report-2026-12-04T15:00:00Z",
+      "workflow_id": "topic-report-2026-12-04T15:00:00Z",
+      "scheduled_at": "2026-12-04T15:00:00+00:00",
+      "path": "data/_reports/topics_topic-report-2026-12-04-150000Z.md",
+      "document_id": "doc-7ff3c70832",
+      "status": "complete",
+      "topics": 6,
+      "scope_documents": 17,
+      "task_id": "topics-topic-report-2026-12-04T150000Z"
+    }
+  ]
+}

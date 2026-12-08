@@ -1,0 +1,56 @@
+{
+  "document_id": "doc-7634ac2587",
+  "path": "data/search/team_beta_notes.md",
+  "folder": "search",
+  "title": "Team Beta - study notes: evaluation metrics",
+  "description": "Team Beta study notes on search evaluation metrics: precision@k, recall@k, MRR, nDCG, with guidance to report on held-out query sets.",
+  "summary": "Team Beta study notes on information retrieval evaluation metrics: precision@k (fraction of top-k results that are relevant), recall@k (fraction of all relevant documents found in top k), MRR (mean of 1/rank of first relevant result), nDCG (logarithmic discount by rank, normalized by ideal ranking). Includes reminder to report metrics on a held-out query set.",
+  "keywords": [
+    "precision@k",
+    "recall@k",
+    "MRR",
+    "nDCG",
+    "evaluation metrics",
+    "information retrieval",
+    "held-out query set",
+    "ranking"
+  ],
+  "content_hash": "sha256:7634ac2587e49d1663968a4de9770776cb6958bd83ba0b4e0eb750c1d459eb44",
+  "n_lines": 7,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-7634ac2587#s01",
+      "title": "Title",
+      "start_line": 1,
+      "end_line": 1,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title: Team Beta - study notes: evaluation metrics.",
+      "fragment_ids": [
+        "doc-7634ac2587#f001"
+      ]
+    },
+    {
+      "section_id": "doc-7634ac2587#s02",
+      "title": "Content",
+      "start_line": 3,
+      "end_line": 7,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Precision@k, recall@k, MRR, nDCG definitions and reminder to report metrics on a held-out query set.",
+      "fragment_ids": [
+        "doc-7634ac2587#f002"
+      ]
+    }
+  ],
+  "n_fragments": 2,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 1,
+    "sections_chosen": 2
+  },
+  "built_at": "2026-12-02T15:19:22+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

@@ -1,0 +1,92 @@
+{
+  "ok": true,
+  "task_id": "main-exha03",
+  "kind": "exhaustive",
+  "status": "queued -> running in background",
+  "launch": {
+    "mode": "detached-process",
+    "pid": 21856
+  },
+  "budget": {
+    "max_total_tokens": 2500000,
+    "max_model_calls": 6
+  }
+}
+main-exha03 [exhaustive] status=paused (budget: model calls 6/6 used) runs=1
+  goal: Check every document in the storage folder and list every limitation or drawback it mentions, with sources.
+  evidence=5 sections=[] compactions=0 queue={}
+  coverage data/storage/btree_page_layout.md: 0 pages / 46 lines
+  coverage data/storage/heron_wal_benchmark.md: 0 pages / 51 lines
+  coverage data/storage/kestrel_kv_architecture.md: 0 pages / 35 lines
+  budget: tokens=53224/2500000, model_calls=6/6, tool_calls=16/400, search_calls=0/15, http_requests=0/60, download_bytes=0/12000000, wall_seconds=26/3600
+  result: {"status": "partial", "coverage": {"total": 87, "visited": 25, "pending": 62, "documents": 7, "documents_complete": 2}}
+main-exha03 [exhaustive] status=paused (budget: model calls 6/6 used) runs=1
+  goal: Check every document in the storage folder and list every limitation or drawback it mentions, with sources.
+  evidence=5 sections=[] compactions=0 queue={}
+  coverage data/storage/btree_page_layout.md: 0 pages / 46 lines
+  coverage data/storage/heron_wal_benchmark.md: 0 pages / 51 lines
+  coverage data/storage/kestrel_kv_architecture.md: 0 pages / 35 lines
+  budget: tokens=53224/2500000, model_calls=6/70, tool_calls=16/400, search_calls=0/15, http_requests=0/60, download_bytes=0/12000000, wall_seconds=26/3600
+[main-exha03] run 2: resumed with 23 checkpointed messages
+  → record_finding, record_finding, record_finding
+  → scope_next
+  → record_finding, record_finding, record_finding, record_finding
+  → scope_next
+  → scope_next
+  → record_finding, record_finding, record_finding, record_finding
+  → scope_next
+  → record_finding, record_finding, record_finding, record_finding
+  → scope_next
+  → record_finding, record_finding, record_finding, record_finding, record_finding
+  → scope_next
+  → record_finding, record_finding, record_finding, record_finding, record_finding
+  → scope_next
+  → record_finding, record_finding, record_finding, record_finding, record_finding, record_finding, record_finding, record_finding
+  → scope_next
+  → record_finding, record_finding, record_finding, record_finding, record_finding, record_finding, record_finding, record_finding
+  → scope_next
+  → l2_read, record_finding, record_finding, record_finding, record_finding, record_finding, record_finding
+  → scope_next
+  → record_finding, record_finding, record_finding, record_finding, record_finding, scope_next
+  → record_finding, record_finding, record_finding, scope_next
+  → record_finding, record_finding, record_finding, scope_next
+  → record_finding, record_finding, record_finding, record_finding, record_finding, scope_next
+  → record_finding, record_finding, scope_next
+  → record_finding, record_finding, record_finding, record_finding, record_finding, scope_next
+  → record_finding, record_finding, scope_next
+  → record_finding, record_finding, record_finding, record_finding, scope_status
+  → finish_traversal
+  agent: The exhaustive search is complete. All 7 documents in `data/storage/` have been fully traversed — all 87 L2 fragments visited, 57 limitation/drawback findings recorded, each with L2 evidence (document_id, fragment_id, lines).
+
+**Summary of findings by document:**
+
+| Document | Key Limitations/Drawba…[+1345 chars]
+[main-exha03] COMPLETED. final report: reports/main-exha03/final_report.md
+main-exha03 [exhaustive] status=completed runs=2
+  goal: Check every document in the storage folder and list every limitation or drawback it mentions, with sources.
+  evidence=57 sections=['answer'] compactions=3 queue={}
+  coverage data/storage/btree_page_layout.md: 0 pages / 46 lines
+  coverage data/storage/heron_wal_benchmark.md: 0 pages / 51 lines
+  coverage data/storage/kestrel_kv_architecture.md: 0 pages / 47 lines
+  coverage data/storage/kestrel_ops_manual.md: 64 pages / 473 lines
+  coverage data/storage/lsm_tuning_guide.txt: 0 pages / 49 lines
+  coverage data/storage/marlin_log_store.md: 0 pages / 53 lines
+  coverage data/storage/osprey_columnar_format.md: 0 pages / 49 lines
+  budget: tokens=475834/2500000, model_calls=28/70, tool_calls=88/400, search_calls=0/15, http_requests=0/60, download_bytes=0/12000000, wall_seconds=205/3600
+  result: {"status": "completed", "coverage": {"total": 87, "visited": 87, "pending": 0, "documents": 7, "documents_complete": 7}}
+
+>>> What did subtask main-exha03 find, and is its coverage complete?
+[main] run 14: resumed with 17 checkpointed messages
+  → subtask_result
+  agent: The exhaustive search task **main-exha03** is completed and its coverage is **complete**. Here is what it found:
+
+---
+
+## Exhaustive Search Results — Storage Folder Limitations
+
+**Task:** main-exha03 (exhaustive)  
+**Status:** Completed  
+**Scope:** All 7 documents in `data/storage/`
+
+### Coverage —…[+3418 chars]
+[main] turn finished (idle, waiting for the next user message)

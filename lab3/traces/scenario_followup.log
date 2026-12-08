@@ -1,0 +1,129 @@
+
+>>> Check every document in the storage folder - nothing may be missed - and list every limitation or drawback it mentions, with sources and coverage.
+[main] run 15: resumed with 21 checkpointed messages
+  → delegate_exhaustive_search
+  → subtask_status
+  → subtask_status
+  → subtask_result
+  agent: The exhaustive search **main-exha04** is complete. Here is the full report:
+
+---
+
+## Exhaustive Limitation/Drawback Report — `data/storage/`
+
+### Coverage — Complete
+
+| Metric | Result |
+|---|---|
+| Documents enumerated | 7 (all in `data/storage/`) |
+| Fragments visited | 87 / 87 (100%) |
+| Findings…[+5931 chars]
+[main] turn finished (idle, waiting for the next user message)
+
+>>> While that runs: which document's L1 summary or structure mentions RFC-0042? Use grep on L1, then open that document's structure and the L2 text of its motivation section.
+[main] run 16: resumed with 31 checkpointed messages
+  → subtask_status
+  → subtask_status
+  → subtask_result
+  agent: The exhaustive search **main-exha04** is complete. Here is the full report:
+
+---
+
+## Exhaustive Limitation/Drawback Report — `data/storage/`
+
+### Coverage — Complete
+
+| Metric | Result |
+|---|---|
+| Documents enumerated | 7 (all in `data/storage/`) |
+| Fragments visited | 87 / 87 (100%) |
+| Findings…[+5931 chars]
+  → search_grep
+  → l1_open
+  → l2_read
+  agent: **Document:** `doc-d778716962` — `data/search/hybrid_search_design_rfc.md` ("RFC-0042: hybrid search for the course portal")
+
+RFC-0042 appears in its L1 title, L1 summary, and L1 section s01 summary. The motivation section is **s02** (lines 5-12, fragment `doc-d778716962#f002`).
+
+**L2 text of the Mo…[+1269 chars]
+[main] turn finished (idle, waiting for the next user message)
+
+>>> The storage check has finished. Give me its findings grouped by document, the coverage, and any limitation that the earlier deep search had missed.
+[main] run 17: resumed with 16 checkpointed messages
+  agent: Here are the results from the completed exhaustive search **main-exha04**, grouped by document, with coverage and a comparison to the earlier deep search.
+
+---
+
+## Coverage — Complete
+
+| Metric | Result |
+|---|---|
+| Documents enumerated | 7 (all in `data/storage/`) |
+| Fragments visited | 87 / 87 (…[+6433 chars]
+[main] turn finished (idle, waiting for the next user message)
+main-deep01 [deep] status=completed runs=2
+  goal: Investigate all checkpoint approaches described in this corpus. For each approach, identify: (1) the checkpoint method or framework name, (2) how it works (coor
+  evidence=46 sections=['answer'] compactions=4 queue={}
+  coverage data/checkpointing/stream_checkpoint_comparison.txt: 0 pages / 30 lines
+  coverage data/checkpointing/tern_snapshot_library.md: 0 pages / 26 lines
+  coverage data/checkpointing/distributed_snapshots_chandy_lamport.md: 0 pages / 36 lines
+  coverage data/checkpointing/agent_checkpointing_lecture.md: 0 pages / 32 lines
+  coverage data/checkpointing/checkpoint_troubleshooting.md: 0 pages / 28 lines
+  coverage data/checkpointing/checkpoint_postmortem_2026-11.md: 0 pages / 19 lines
+  coverage data/projects/project_heron_overview.md: 0 pages / 20 lines
+  coverage data/storage/marlin_log_store.md: 0 pages / 28 lines
+  budget: tokens=568693/900000, model_calls=30/40, tool_calls=140/160, search_calls=0/15, http_requests=0/60, download_bytes=0/12000000, wall_seconds=456/2400
+  plan: [done] Read all checkpointing documents in data/checkpointing/ folder; [done] Read Marlin Log Store document in data/storage/; [done] Read Project Heron overview and checkpoint postmortem; [done] Record all evidence with cite_evidence; [doing] Compile final comparison and answer
+  result: {"status": "completed"}
+
+>>> Subtask main-deep01 was resumed; summarize its final result with sources.
+[main] run 18: resumed with 18 checkpointed messages
+  → subtask_result
+  → l2_read
+  → subtask_result
+  → grep_artifact
+  → subtask_result
+  → search_fulltext
+  → search_fulltext, search_fulltext
+  → grep_artifact
+  → subtask_result
+  → search_fulltext
+  → search_fulltext, search_fulltext
+  → l2_read
+  → search_fulltext, l0_list
+  → subtask_result, search_fulltext
+  → search_fulltext, l0_list
+  → search_fulltext, l0_list
+  → search_fulltext
+  → search_fulltext, search_vector
+  → search_fulltext, l0_list
+  → search_fulltext
+  → search_fulltext, search_vector
+  → l2_read, l2_read, l2_read, l2_read, l2_read
+  → l1_open, l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read, l2_read
+  → l1_open, l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read, l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read, l2_read
+  → l2_read, l2_read
+  → l0_list
+  → l2_read, l2_read, l2_read, l2_read
+  → l2_read, l2_read
+  → l0_list
+  → l0_list
+  → l2_read, l2_read, l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read
+  → l2_read, l2_read
+  agent: I now have complete coverage of all remaining documents. Here is the consolidated final report.
+
+---
+
+## Final Report: Checkpointing & Storage Corpus Investigation
+
+### 1. Retention Count — Five Conflicting Values, No Single Authority
+
+The corpus contains **five different retention counts** for "las…[+4747 chars]
+[main] turn finished (idle, waiting for the next user message)

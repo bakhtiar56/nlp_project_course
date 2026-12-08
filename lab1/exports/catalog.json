@@ -1,0 +1,350 @@
+{
+  "schema_version": 1,
+  "documents": [
+    {
+      "document_id": "498de9f8-53e0-4354-ac60-3c7db7a22fa1",
+      "original_path": "input/lecture07_query_processing.md",
+      "current_path": "data/courses/lecture07_query_processing.md",
+      "title": "NLP & IR Course - Lecture 7: Query processing",
+      "category": "courses",
+      "content_hash": "sha256:5c280cfcbed36889b2b4fe2e7217b6be8a5cadc4ed4131d4fbfd964f6a3bea0c",
+      "size_bytes": 555,
+      "line_count": 15,
+      "indexing_status": "indexed",
+      "es_sync": "ok",
+      "excerpt_count": 4,
+      "notes": "",
+      "path_history": [
+        "input/lecture07_query_processing.md"
+      ],
+      "created_at": "2026-11-29T18:09:11+00:00",
+      "updated_at": "2026-11-29T18:09:24+00:00",
+      "last_indexed_at": "2026-11-29T18:09:24+00:00",
+      "last_error": null,
+      "indexed_hash": "sha256:5c280cfcbed36889b2b4fe2e7217b6be8a5cadc4ed4131d4fbfd964f6a3bea0c"
+    },
+    {
+      "document_id": "c6fed1a7-ef5b-481e-a7cf-49bbf63b6f69",
+      "original_path": "input/team_beta/notes.md",
+      "current_path": "data/courses/team_beta_notes.md",
+      "title": "Team Beta - study notes: evaluation metrics",
+      "category": "courses",
+      "content_hash": "sha256:7634ac2587e49d1663968a4de9770776cb6958bd83ba0b4e0eb750c1d459eb44",
+      "size_bytes": 381,
+      "line_count": 7,
+      "indexing_status": "indexed",
+      "es_sync": "ok",
+      "excerpt_count": 1,
+      "notes": "",
+      "path_history": [
+        "input/team_beta/notes.md"
+      ],
+      "created_at": "2026-11-29T18:07:49+00:00",
+      "updated_at": "2026-11-29T18:08:34+00:00",
+      "last_indexed_at": "2026-11-29T18:08:34+00:00",
+      "last_error": null,
+      "indexed_hash": "sha256:7634ac2587e49d1663968a4de9770776cb6958bd83ba0b4e0eb750c1d459eb44"
+    },
+    {
+      "document_id": "cae279bd-0608-490b-b8e7-da50fa747907",
+      "original_path": "input/transformers_attention.md",
+      "current_path": "data/courses/transformers_attention.md",
+      "title": "Course notes: Transformers and self-attention",
+      "category": "courses",
+      "content_hash": "sha256:476440a9fb1cb96a35224f22a2d8566309ccc009db547ce28dbbba8a9c9bcbd5",
+      "size_bytes": 716,
+      "line_count": 18,
+      "indexing_status": "not_indexed",
+      "es_sync": "ok",
+      "excerpt_count": 0,
+      "notes": "",
+      "path_history": [
+        "input/transformers_attention.md"
+      ],
+      "created_at": "2026-11-29T18:07:49+00:00",
+      "updated_at": "2026-11-29T18:07:49+00:00",
+      "last_indexed_at": null,
+      "last_error": null
+    },
+    {
+      "document_id": "ef796217-7e4d-4616-bef7-663a907ef2d2",
+      "original_path": "input/elasticsearch_docker_guide.md",
+      "current_path": "data/instructions/elasticsearch_docker_guide.md",
+      "title": "Guide: running Elasticsearch locally with Docker",
+      "category": "instructions",
+      "content_hash": "sha256:2d3ea413406018cc958dbf939e21bb8bbf9ab77e339329cb3ff9f84e36fa336e",
+      "size_bytes": 674,
+      "line_count": 18,
+      "indexing_status": "not_indexed",
+      "es_sync": "ok",
+      "excerpt_count": 0,
+      "notes": "",
+      "path_history": [
+        "input/elasticsearch_docker_guide.md"
+      ],
+      "created_at": "2026-11-29T18:07:49+00:00",
+      "updated_at": "2026-11-29T18:07:49+00:00",
+      "last_indexed_at": null,
+      "last_error": null
+    },
+    {
+      "document_id": "861768f8-09a4-43a5-9f7c-124d42acd971",
+      "original_path": "input/setup_python_env.md",
+      "current_path": "data/instructions/setup_python_env.md",
+      "title": "How to set up the Python environment for the labs",
+      "category": "instructions",
+      "content_hash": "sha256:8e75ed2e6977bbdab8b8ab20ac2761ce9b203a62981f49cdc04dea2a1a1ee33d",
+      "size_bytes": 627,
+      "line_count": 15,
+      "indexing_status": "not_indexed",
+      "es_sync": "ok",
+      "excerpt_count": 0,
+      "notes": "",
+      "path_history": [
+        "input/setup_python_env.md"
+      ],
+      "created_at": "2026-11-29T18:07:49+00:00",
+      "updated_at": "2026-11-29T18:07:49+00:00",
+      "last_indexed_at": null,
+      "last_error": null
+    },
+    {
+      "document_id": "730cef5e-0ff8-4f61-82a8-f9ff7a61d3be",
+      "original_path": "input/meeting_2026-10-02_kickoff.md",
+      "current_path": "data/meetings/meeting_2026-10-02_kickoff.md",
+      "title": "Meeting minutes - project kickoff (2026-10-02)",
+      "category": "meetings",
+      "content_hash": "sha256:5be61f803c8bae74cc4c8dabd76756896e6ab7eb55ef14f850f5da8b649e9a62",
+      "size_bytes": 569,
+      "line_count": 20,
+      "indexing_status": "not_indexed",
+      "es_sync": "ok",
+      "excerpt_count": 0,
+      "notes": "",
+      "path_history": [
+        "input/meeting_2026-10-02_kickoff.md"
+      ],
+      "created_at": "2026-11-29T18:07:49+00:00",
+      "updated_at": "2026-11-29T18:07:49+00:00",
+      "last_indexed_at": null,
+      "last_error": null
+    },
+    {
+      "document_id": "a6f7f19f-f223-4ea7-9c76-f4b105137726",
+      "original_path": "input/meeting_2026-11-13_retro.md",
+      "current_path": "data/meetings/meeting_2026-11-13_retro.md",
+      "title": "Retrospective meeting (2026-11-13)",
+      "category": "meetings",
+      "content_hash": "sha256:86e845f2ddbfbd4282aafc34613a7f389cf72fd392a5dd2d8e8b5963155cc24a",
+      "size_bytes": 498,
+      "line_count": 14,
+      "indexing_status": "not_indexed",
+      "es_sync": "ok",
+      "excerpt_count": 0,
+      "notes": "",
+      "path_history": [
+        "input/meeting_2026-11-13_retro.md"
+      ],
+      "created_at": "2026-11-29T18:09:11+00:00",
+      "updated_at": "2026-11-29T18:09:11+00:00",
+      "last_indexed_at": null,
+      "last_error": null
+    },
+    {
+      "document_id": "bee9ed46-b57d-4d9d-97c9-1c7e31ef4528",
+      "original_path": "input/sprint_review_2026-10-16.txt",
+      "current_path": "data/meetings/sprint_review_2026-10-16.txt",
+      "title": "Sprint review - 16 Oct 2026",
+      "category": "meetings",
+      "content_hash": "sha256:d3ec0d9d0324a43d6c363f8eea4733eb7d5cedc75e9fe5adfa65c0fe2f04c278",
+      "size_bytes": 619,
+      "line_count": 20,
+      "indexing_status": "not_indexed",
+      "es_sync": "ok",
+      "excerpt_count": 0,
+      "notes": "",
+      "path_history": [
+        "input/sprint_review_2026-10-16.txt"
+      ],
+      "created_at": "2026-11-29T18:07:49+00:00",
+      "updated_at": "2026-11-29T18:07:49+00:00",
+      "last_indexed_at": null,
+      "last_error": null
+    },
+    {
+      "document_id": "7382565e-726f-4714-848a-ade1ee1ddaaf",
+      "original_path": "input/team_alpha/notes.md",
+      "current_path": "data/meetings/team_alpha_notes.md",
+      "title": "Team Alpha - weekly sync notes (2026-10-23)",
+      "category": "meetings",
+      "content_hash": "sha256:adc447e0ea49067ee68d82b9d443a4935490249cf524f34b568ff8891982ec87",
+      "size_bytes": 348,
+      "line_count": 7,
+      "indexing_status": "not_indexed",
+      "es_sync": "ok",
+      "excerpt_count": 0,
+      "notes": "",
+      "path_history": [
+        "input/team_alpha/notes.md"
+      ],
+      "created_at": "2026-11-29T18:07:49+00:00",
+      "updated_at": "2026-11-29T18:07:49+00:00",
+      "last_indexed_at": null,
+      "last_error": null
+    },
+    {
+      "document_id": "e1db1e68-a86a-4b7d-a3f6-a7def2c256c0",
+      "original_path": "input/chatbot_project_spec.txt",
+      "current_path": "data/projects/chatbot_project_spec.txt",
+      "title": "PROJECT SPEC - Lab Assistant Chatbot (v0.3)",
+      "category": "projects",
+      "content_hash": "sha256:f89e1669331c6db8c239617c17bf4eefdcbff970d0973b9e14e4ff7acb4b691f",
+      "size_bytes": 772,
+      "line_count": 22,
+      "indexing_status": "not_indexed",
+      "es_sync": "ok",
+      "excerpt_count": 0,
+      "notes": "",
+      "path_history": [
+        "input/chatbot_project_spec.txt"
+      ],
+      "created_at": "2026-11-29T18:07:49+00:00",
+      "updated_at": "2026-11-29T18:07:49+00:00",
+      "last_indexed_at": null,
+      "last_error": null
+    },
+    {
+      "document_id": "a5f18dd4-d79b-42ce-95f1-c63cdbaf34d8",
+      "original_path": "input/proj_semantic_search_proposal.md",
+      "current_path": "data/projects/proj_semantic_search_proposal.md",
+      "title": "Project proposal: Semantic search for course materials",
+      "category": "projects",
+      "content_hash": "sha256:3a82fc9deb037c9ca568769853c8700f4f76d62f748338a670bb7d40fa377983",
+      "size_bytes": 765,
+      "line_count": 21,
+      "indexing_status": "indexed",
+      "es_sync": "ok",
+      "excerpt_count": 4,
+      "notes": "",
+      "path_history": [
+        "input/proj_semantic_search_proposal.md"
+      ],
+      "created_at": "2026-11-29T18:07:49+00:00",
+      "updated_at": "2026-11-29T18:11:11+00:00",
+      "last_indexed_at": "2026-11-29T18:11:11+00:00",
+      "last_error": null,
+      "indexed_hash": "sha256:3a82fc9deb037c9ca568769853c8700f4f76d62f748338a670bb7d40fa377983"
+    },
+    {
+      "document_id": "faae118b-6955-4f6b-bbd8-f1276a21827c",
+      "original_path": "input/search_note.md",
+      "current_path": "data/projects/search_note.md",
+      "title": "Search note",
+      "category": "projects",
+      "content_hash": "sha256:25f1014c4f5ccd38ee23a3353bc8a09a137463554879d751c56f9c10ccfbd1ad",
+      "size_bytes": 336,
+      "line_count": 7,
+      "indexing_status": "not_indexed",
+      "es_sync": "ok",
+      "excerpt_count": 0,
+      "notes": "",
+      "path_history": [
+        "input/search_note.md",
+        "data/courses/search_note.md"
+      ],
+      "created_at": "2026-11-29T18:07:49+00:00",
+      "updated_at": "2026-11-29T18:08:00+00:00",
+      "last_indexed_at": null,
+      "last_error": null
+    },
+    {
+      "document_id": "3a09ce92-6994-43b7-bd72-fb060dc646f3",
+      "original_path": "input/ir_ranking_bm25_notes.txt",
+      "current_path": "data/search/ir_ranking_bm25_notes.txt",
+      "title": "Information Retrieval - study notes on ranking (week 5)",
+      "category": "search",
+      "content_hash": "sha256:b7e4f29a02490818a69573c4c91396e19a7a7620ca92233c6855773f47b6fd1c",
+      "size_bytes": 788,
+      "line_count": 18,
+      "indexing_status": "indexed",
+      "es_sync": "ok",
+      "excerpt_count": 2,
+      "notes": "",
+      "path_history": [
+        "input/ir_ranking_bm25_notes.txt",
+        "data/courses/ir_ranking_bm25_notes.txt"
+      ],
+      "created_at": "2026-11-29T18:07:49+00:00",
+      "updated_at": "2026-11-29T18:10:54+00:00",
+      "last_indexed_at": "2026-11-29T18:08:34+00:00",
+      "last_error": null,
+      "indexed_hash": "sha256:b7e4f29a02490818a69573c4c91396e19a7a7620ca92233c6855773f47b6fd1c"
+    },
+    {
+      "document_id": "39a6f77b-bfa9-4467-b706-0a2d48e44473",
+      "original_path": "input/lecture03_inverted_index.md",
+      "current_path": "data/search/lecture03_inverted_index.md",
+      "title": "NLP & IR Course - Lecture 3: The Inverted Index",
+      "category": "search",
+      "content_hash": "sha256:598242cc5efb58799543b7db1531ab6b593f63909b86321b25bebdae22335e23",
+      "size_bytes": 1124,
+      "line_count": 25,
+      "indexing_status": "indexed",
+      "es_sync": "ok",
+      "excerpt_count": 3,
+      "notes": "",
+      "path_history": [
+        "input/lecture03_inverted_index.md",
+        "data/courses/lecture03_inverted_index.md"
+      ],
+      "created_at": "2026-11-29T18:07:49+00:00",
+      "updated_at": "2026-11-29T18:08:58+00:00",
+      "last_indexed_at": "2026-11-29T18:08:34+00:00",
+      "last_error": null,
+      "indexed_hash": "sha256:598242cc5efb58799543b7db1531ab6b593f63909b86321b25bebdae22335e23"
+    },
+    {
+      "document_id": "edd1f33d-9071-4bcf-878a-9cc01ef40240",
+      "original_path": "input/empty_placeholder.md",
+      "current_path": "data/unsorted/empty_placeholder.md",
+      "title": "empty_placeholder",
+      "category": "unsorted",
+      "content_hash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0,
+      "line_count": 0,
+      "indexing_status": "skipped_empty",
+      "es_sync": "ok",
+      "excerpt_count": 0,
+      "notes": "Empty file (0 bytes): kept in the catalog, nothing to index.",
+      "path_history": [
+        "input/empty_placeholder.md"
+      ],
+      "created_at": "2026-11-29T18:07:49+00:00",
+      "updated_at": "2026-11-29T18:07:49+00:00",
+      "last_indexed_at": null,
+      "last_error": null
+    },
+    {
+      "document_id": "e539d698-4587-4b0a-b356-6fa43498560a",
+      "original_path": "input/ideas_and_todo.txt",
+      "current_path": "data/unsorted/ideas_and_todo.txt",
+      "title": "random stuff - sort later",
+      "category": "unsorted",
+      "content_hash": "sha256:15b9d738adb57bbfbbcfe83e36451d19ca64acd5e603b013cdb3fcc1842b2b1f",
+      "size_bytes": 292,
+      "line_count": 7,
+      "indexing_status": "not_indexed",
+      "es_sync": "ok",
+      "excerpt_count": 0,
+      "notes": "",
+      "path_history": [
+        "input/ideas_and_todo.txt"
+      ],
+      "created_at": "2026-11-29T18:07:49+00:00",
+      "updated_at": "2026-11-29T18:07:49+00:00",
+      "last_indexed_at": null,
+      "last_error": null
+    }
+  ],
+  "updated_at": "2026-11-29T18:11:11+00:00"
+}

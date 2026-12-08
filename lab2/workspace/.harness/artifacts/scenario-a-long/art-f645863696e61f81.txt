@@ -1,0 +1,23 @@
+{
+  ok: true
+  tool: read_lines
+  path: data/search/search_systems_handbook.md
+  document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+  content_hash: sha256:4dba6fe136c923eca8b2fb5088871e4becc31ed868f69d4970455b3617b4489c
+  lines: [2 items]
+    [0]: 5333
+    [1]: 5340
+  pages: [2 items]
+    [0]: 311
+    [1]: 311
+  line_count: 9251
+  text: |
+    5333| ## Chapter 11: Caching
+    5334| 
+    5335| ### 11.1 Caching — result caches keyed by normalized query
+    5336| 
+    5337| This section examines how the result cache handles time-to-live tied to index refresh. In the Marten deployment the team documented the approach in design note DN-311-1, which describes the trade-off between hit rate and staleness window and records the decision taken after review.
+    5338| 
+    5339| Experiment E-311-95 measured memory per entry on Tundra-Legal. The baseline reached 0.627 and the variant using result caches keyed by normalized query reached 0.613 (-0.014), averaged over 5 runs with 1850 judged queries. The authors note that the difference was not statistically significant at p < 0.05.
+    5340| 
+  more: true

@@ -1,0 +1,128 @@
+{
+  "document_id": "doc-3f5432d9e9",
+  "path": "data/projects/project_heron_overview.md",
+  "folder": "projects",
+  "title": "Project Heron overview",
+  "description": "Overview of Project Heron, a document-processing agent platform that persists agent state with checkpoints, durable queues, and snapshot libraries.",
+  "summary": "Project Heron is a document-processing agent platform that persists agent state using the Tern snapshot library and stores its write-ahead log in Marlin. It covers checkpoints (coordinated and uncoordinated, atomic writes, incremental checkpoints, retention policies), durable queues, idempotent side effects, recovery procedures, storage backends (SQLite by default, networked database for multiple hosts), operations, and troubleshooting.",
+  "keywords": [
+    "project heron",
+    "checkpoints",
+    "durable queues",
+    "snapshot",
+    "recovery",
+    "sqlite",
+    "write-ahead log",
+    "idempotent side effects"
+  ],
+  "content_hash": "sha256:3f5432d9e973345ad8e72c82897205838471d9890ecee98934dbf4ab404c29a4",
+  "n_lines": 50,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-3f5432d9e9#s01",
+      "title": "Project Heron overview",
+      "start_line": 1,
+      "end_line": 4,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Title and introduction to Project Heron, a document-processing agent platform.",
+      "fragment_ids": [
+        "doc-3f5432d9e9#f001"
+      ]
+    },
+    {
+      "section_id": "doc-3f5432d9e9#s02",
+      "title": "Overview",
+      "start_line": 5,
+      "end_line": 12,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Operators can list, inspect and delete checkpoints. Durable queues complement checkpoints. Idempotent side effects allow safe restarts. Coordinated vs uncoordinated checkpoints. SQLite default storage, networked database for multiple hosts. Recovery compares stored step number with work queue. Checkpoints written after every step, keyed by thread identifier, atomic writes. Project Heron is a docum",
+      "fragment_ids": [
+        "doc-3f5432d9e9#f002"
+      ]
+    },
+    {
+      "section_id": "doc-3f5432d9e9#s03",
+      "title": "What is saved",
+      "start_line": 13,
+      "end_line": 19,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Atomic checkpoint writes, capturing enough state to restart computation, checkpoints keyed by thread identifier, idempotent side effects, recovery procedure, coordinated vs uncoordinated checkpoints, replaying saved message history, durable queues, incremental checkpoints storing deltas, SQLite default storage.",
+      "fragment_ids": [
+        "doc-3f5432d9e9#f003"
+      ]
+    },
+    {
+      "section_id": "doc-3f5432d9e9#s04",
+      "title": "Restore procedure",
+      "start_line": 20,
+      "end_line": 24,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Atomic checkpoint writes, state capture for restart, SQLite default storage, checkpoint frequency trade-off, incremental checkpoints, retention policies (last 16 checkpoints per thread), operator commands, idempotent side effects.",
+      "fragment_ids": [
+        "doc-3f5432d9e9#f004"
+      ]
+    },
+    {
+      "section_id": "doc-3f5432d9e9#s05",
+      "title": "Consistency",
+      "start_line": 25,
+      "end_line": 31,
+      "page_start": null,
+      "page_end": null,
+      "summary": "State capture for restart, atomic writes, retention policies (last 64 checkpoints per thread), durable queues, SQLite default storage, checkpoints keyed by thread identifier, operator commands, replaying saved message history.",
+      "fragment_ids": [
+        "doc-3f5432d9e9#f005"
+      ]
+    },
+    {
+      "section_id": "doc-3f5432d9e9#s06",
+      "title": "Storage backends",
+      "start_line": 32,
+      "end_line": 38,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Replaying saved message history, state capture, incremental checkpoints, atomic writes, durable queues, coordinated vs uncoordinated checkpoints, recovery procedure, retention policies (last 4 checkpoints per thread), SQLite default storage, checkpoint frequency trade-off.",
+      "fragment_ids": [
+        "doc-3f5432d9e9#f006"
+      ]
+    },
+    {
+      "section_id": "doc-3f5432d9e9#s07",
+      "title": "Operations",
+      "start_line": 39,
+      "end_line": 44,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Idempotent side effects, incremental checkpoints, state capture, coordinated vs uncoordinated checkpoints, operator commands, SQLite default storage, checkpoints keyed by thread identifier, replaying saved message history, retention policies (last 64 checkpoints per thread), durable queues, recovery procedure.",
+      "fragment_ids": [
+        "doc-3f5432d9e9#f007"
+      ]
+    },
+    {
+      "section_id": "doc-3f5432d9e9#s08",
+      "title": "Troubleshooting",
+      "start_line": 45,
+      "end_line": 50,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Durable queues, incremental checkpoints, checkpoints keyed by thread identifier, retention policies (last 16 checkpoints per thread), SQLite default storage, state capture for restart.",
+      "fragment_ids": [
+        "doc-3f5432d9e9#f008"
+      ]
+    }
+  ],
+  "n_fragments": 8,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 8,
+    "sections_chosen": 8
+  },
+  "built_at": "2026-12-02T15:15:26+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

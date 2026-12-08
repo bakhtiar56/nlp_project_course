@@ -1,0 +1,9 @@
+[main-exha03] run 1: started
+  → l0_list
+  → l1_open, l1_open, l1_open, l1_open, l1_open, l1_open, l1_open
+  → scope_open
+  → scope_next
+  → record_finding, record_finding, record_finding, record_finding, record_finding
+  → scope_next
+[main-exha03] PAUSED: budget: model calls 6/6 used
+  partial report: reports/main-exha03/partial_report.md

@@ -1,0 +1,66 @@
+{
+  "document_id": "doc-5be61f803c",
+  "path": "data/meetings/kickoff_2026-10-02.md",
+  "folder": "meetings",
+  "title": "Meeting minutes - project kickoff (2026-10-02)",
+  "description": "Meeting minutes from the project kickoff, recording attendees, agenda, decisions, and action items for a semantic search project.",
+  "summary": "Kickoff meeting minutes for a semantic search project over course materials. Attendees were Sara, Omar, Lin, and Bakhtiar. The team decided on the topic (semantic search), assigned roles (Omar: ingestion, Lin: evaluation, Sara: API, Bakhtiar: agent), and chose Elasticsearch 8 in Docker for the prototype. Action items include collecting lecture notes, drafting evaluation queries, and prototyping a ReAct agent. Next meeting: 2026-10-16.",
+  "keywords": [
+    "semantic search",
+    "Elasticsearch",
+    "kickoff",
+    "action items",
+    "ReAct agent",
+    "evaluation queries"
+  ],
+  "content_hash": "sha256:5be61f803c8bae74cc4c8dabd76756896e6ab7eb55ef14f850f5da8b649e9a62",
+  "n_lines": 20,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-5be61f803c#s01",
+      "title": "Title, attendees and Agenda",
+      "start_line": 1,
+      "end_line": 9,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title, attendees (Sara, Omar, Lin, Bakhtiar), and agenda: choose project topic, assign roles, select tooling.",
+      "fragment_ids": [
+        "doc-5be61f803c#f001"
+      ]
+    },
+    {
+      "section_id": "doc-5be61f803c#s02",
+      "title": "Decisions",
+      "start_line": 10,
+      "end_line": 14,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Topic: semantic search over course materials; role assignments; use Elasticsearch 8 in Docker for the first prototype.",
+      "fragment_ids": [
+        "doc-5be61f803c#f002"
+      ]
+    },
+    {
+      "section_id": "doc-5be61f803c#s03",
+      "title": "Action items",
+      "start_line": 15,
+      "end_line": 20,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Omar: collect lecture notes by Oct 9; Lin: draft 20 evaluation queries; Bakhtiar: prototype a ReAct agent with file tools. Next meeting: 2026-10-16.",
+      "fragment_ids": [
+        "doc-5be61f803c#f003"
+      ]
+    }
+  ],
+  "n_fragments": 3,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 4,
+    "sections_chosen": 3
+  },
+  "built_at": "2026-12-02T15:02:26+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

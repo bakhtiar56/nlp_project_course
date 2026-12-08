@@ -1,0 +1,116 @@
+{
+  "document_id": "doc-8ce1cadc98",
+  "path": "data/distributed/partition_tolerance_casebook.txt",
+  "folder": "distributed",
+  "title": "Partition Tolerance Casebook",
+  "description": "Study notes on partition tolerance in distributed systems, covering the system model, replication, elections, network partitions, client semantics, and operations.",
+  "summary": "This casebook covers partition tolerance concepts in distributed systems. It discusses the system model (RPCs, membership changes, replicated logs, snapshots, hinted handoff, idempotency keys, two-phase commit, linearizable reads, quorum reads/writes), replication (heartbeats, vector clocks), elections, network partitions, client semantics, and operations.",
+  "keywords": [
+    "partition tolerance",
+    "distributed systems",
+    "replication",
+    "elections",
+    "quorum",
+    "two-phase commit",
+    "vector clocks",
+    "linearizable reads"
+  ],
+  "content_hash": "sha256:8ce1cadc98bb99106b4afcb69191957644361eba3c3bc902d27148a5c5b752db",
+  "n_lines": 43,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-8ce1cadc98#s01",
+      "title": "Partition Tolerance Casebook",
+      "start_line": 1,
+      "end_line": 4,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Title and introduction to the partition tolerance casebook study notes.",
+      "fragment_ids": [
+        "doc-8ce1cadc98#f001"
+      ]
+    },
+    {
+      "section_id": "doc-8ce1cadc98#s02",
+      "title": "Model",
+      "start_line": 5,
+      "end_line": 11,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Covers RPC retries with exponential backoff and jitter, two-phase membership changes, replicated logs, network partitions, log compaction, hinted handoff, idempotency keys, two-phase commit, linearizable reads, and quorum reads/writes.",
+      "fragment_ids": [
+        "doc-8ce1cadc98#f002"
+      ]
+    },
+    {
+      "section_id": "doc-8ce1cadc98#s03",
+      "title": "Replication",
+      "start_line": 12,
+      "end_line": 18,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Covers leader heartbeats, network partitions, idempotency keys, vector clocks, linearizable reads, log compaction, RPC retries, replicated logs, quorum reads/writes, membership changes, hinted handoff, and two-phase commit.",
+      "fragment_ids": [
+        "doc-8ce1cadc98#f003"
+      ]
+    },
+    {
+      "section_id": "doc-8ce1cadc98#s04",
+      "title": "Elections",
+      "start_line": 19,
+      "end_line": 27,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Covers two-phase commit, log compaction, vector clocks, hinted handoff, linearizable reads, network partitions, RPC retries, replicated logs, idempotency keys, membership changes, quorum reads/writes, and leader heartbeats.",
+      "fragment_ids": [
+        "doc-8ce1cadc98#f004"
+      ]
+    },
+    {
+      "section_id": "doc-8ce1cadc98#s05",
+      "title": "Partitions",
+      "start_line": 28,
+      "end_line": 32,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Covers two-phase commit, replicated logs, log compaction, vector clocks, hinted handoff, and linearizable reads in the context of network partitions.",
+      "fragment_ids": [
+        "doc-8ce1cadc98#f005"
+      ]
+    },
+    {
+      "section_id": "doc-8ce1cadc98#s06",
+      "title": "Client semantics",
+      "start_line": 33,
+      "end_line": 38,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Covers leader heartbeats, vector clocks, replicated logs, log compaction, network partitions, linearizable reads, two-phase commit, and RPC retries from a client perspective.",
+      "fragment_ids": [
+        "doc-8ce1cadc98#f006"
+      ]
+    },
+    {
+      "section_id": "doc-8ce1cadc98#s07",
+      "title": "Operations",
+      "start_line": 39,
+      "end_line": 43,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Covers two-phase commit, replicated logs, network partitions, leader heartbeats, RPC retries, vector clocks, hinted handoff, and linearizable reads from an operations perspective.",
+      "fragment_ids": [
+        "doc-8ce1cadc98#f007"
+      ]
+    }
+  ],
+  "n_fragments": 7,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 7,
+    "sections_chosen": 7
+  },
+  "built_at": "2026-12-02T15:15:26+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

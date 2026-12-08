@@ -1,0 +1,58 @@
+
+== Temporal
+PASS  workflows on task queue lab4-agents: {'TopicReportWorkflow': 4, 'IngestWorkflow': 4}
+PASS  schedule topic-report: every [900.0]s, overlap SKIP, actions 4, skipped by overlap 1
+PASS  activity retried after a worker crash (heartbeat timeout): [('topic-report-2026-12-04T14:45:00Z', 2, 'injected failure after writing the report file (before registration)'), ('ingest-b7a42113dd6', 2, 'activity Heartbeat timeout')]
+
+== Task 1: automatic ingestion
+      batch b7a42113dd6: indexed, 14 files, workflow ingest-b7a42113dd6, harness auto-ingest-b7a42113dd6, events 1
+      batch b0e7bd1276f: indexed, 2 files, workflow ingest-b0e7bd1276f, harness auto-ingest-b0e7bd1276f, events 1
+      batch bf88eb1e9f9: indexed, 1 files, workflow ingest-9b6d46-bf88eb1e9f9, harness auto-ingest-bf88eb1e9f9, events 1
+PASS  3 batches, all indexed
+PASS  no duplicate documents: 21 catalog entries, unique content hashes
+PASS  every ingested file is in data/, has L1 and all L2 fragments in ES []
+PASS  no file left behind in input/ or in staged inbox batches
+PASS  2 repeated ingestion events rejected by workflow id; 1 duplicate-content files kept in inbox/_duplicates (1 files), never re-ingested
+      harness auto-ingest-b7a42113dd6: completed, runs 2, 22 model calls, 406,521 tokens
+      harness auto-ingest-b0e7bd1276f: completed, runs 2, 12 model calls, 113,949 tokens
+      harness auto-ingest-bf88eb1e9f9: completed, runs 1, 11 model calls, 83,269 tokens
+
+== Task 2: scheduled topic reports
+PASS  4 report files = 4 history entries, one per run id
+PASS  every report comes from a Temporal Schedule run (workflow id = schedule id + scheduled time)
+PASS  each report registered once in the catalog (4)
+PASS  reports are L0 documents (kind=report) with L1/L2, in ES lab4-l0
+PASS  L0 latest report pointer -> data/_reports/topics_topic-report-2026-12-04-150000Z.md
+      topic-report-2026-12-04T14:15:00Z: complete, 5 topics, scope 16 docs, harness completed (1 runs, 9 calls)
+PASS  topic-report-2026-12-04T14:15:00Z: generated reports excluded from its scope
+PASS  topic-report-2026-12-04T14:15:00Z: label COMPLETE matches harness state (completed=True, pending 0)
+PASS  topic-report-2026-12-04T14:15:00Z: report file unchanged since registration
+      topic-report-2026-12-04T14:30:00Z: complete, 5 topics, scope 17 docs, harness completed (1 runs, 9 calls)
+PASS  topic-report-2026-12-04T14:30:00Z: generated reports excluded from its scope
+PASS  topic-report-2026-12-04T14:30:00Z: label COMPLETE matches harness state (completed=True, pending 0)
+      new documents vs previous report: ['data/ml/gpu_cluster_energy_efficiency.md']
+PASS  topic-report-2026-12-04T14:30:00Z: report file unchanged since registration
+      topic-report-2026-12-04T14:45:00Z: partial, 0 topics, scope 17 docs, harness paused (1 runs, 4 calls)
+PASS  topic-report-2026-12-04T14:45:00Z: generated reports excluded from its scope
+PASS  topic-report-2026-12-04T14:45:00Z: label PARTIAL matches harness state (completed=False, pending 0)
+PASS  topic-report-2026-12-04T14:45:00Z: report file unchanged since registration
+      topic-report-2026-12-04T15:00:00Z: complete, 6 topics, scope 17 docs, harness completed (1 runs, 9 calls)
+PASS  topic-report-2026-12-04T15:00:00Z: generated reports excluded from its scope
+PASS  topic-report-2026-12-04T15:00:00Z: label COMPLETE matches harness state (completed=True, pending 0)
+PASS  topic-report-2026-12-04T15:00:00Z: report file unchanged since registration
+PASS  the new-topic document appears from report topic-report-2026-12-04T14:30:00Z on (not in the first)
+      publication log: ['14:15:00Z:1', '14:30:00Z:1', '14:45:00Z:1', '14:45:00Z:2', '15:00:00Z:1']
+
+== Harness limits
+PASS  auto-ingest-b7a42113dd6: budget, context window (22 checks) and tool-output caps (82 results) respected
+PASS  auto-ingest-b0e7bd1276f: budget, context window (12 checks) and tool-output caps (18 results) respected
+PASS  topics-topic-report-2026-12-04T141500Z: budget, context window (9 checks) and tool-output caps (25 results) respected
+PASS  auto-ingest-bf88eb1e9f9: budget, context window (11 checks) and tool-output caps (13 results) respected
+PASS  topics-topic-report-2026-12-04T143000Z: budget, context window (9 checks) and tool-output caps (16 results) respected
+PASS  topics-topic-report-2026-12-04T144500Z: budget, context window (4 checks) and tool-output caps (14 results) respected
+PASS  topics-topic-report-2026-12-04T150000Z: budget, context window (9 checks) and tool-output caps (28 results) respected
+
+== Secrets
+PASS  no API keys in traces/data/levels/fixtures []
+
+TOTAL: PASS 34 / FAIL 0

@@ -1,0 +1,203 @@
+{
+  ok: true
+  tool: search_document
+  query: Claim H-
+  scope: data/search
+  total_hits: 87
+  offset: 0
+  hits: [40 items]
+    - {"path": "data/search/retrieval_claims_memo.md", "document_id": "04467d63-fc16-4c06-90f0-13fd6da5c6e1", "page": null, "line": 1, "snippet": "# Retrieval Claims Replication Memo"}
+    [1]:
+      path: data/search/retrieval_claims_memo.md
+      document_id: 04467d63-fc16-4c06-90f0-13fd6da5c6e1
+      page: 9
+      line: 173
+      snippet: Dispute of H-17: our replication found that linear interpolation (alpha = 0.3) beat reciprocal rank fusion on 3 of 7 collections, so the handbook claim that RRF wins on every collection is not supported.
+    [2]:
+      path: data/search/retrieval_claims_memo.md
+      document_id: 04467d63-fc16-4c06-90f0-13fd6da5c6e1
+      page: 21
+      line: 385
+      snippet: Dispute of H-29: on Tundra-Legal, adding query-time expansion to the learned sparse model improved nDCG@10 from 0.412 to 0.447, contradicting the claim that no query-time expansion is needed.
+    - {"path": "data/search/retrieval_claims_memo.md", "document_id": "04467d63-fc16-4c06-90f0-13fd6da5c6e1", "page": 33, "line": 605, "snippet": "Dispute of H-41: doubling M from 16 to 32 increased measured index memory by 38 percent, not 100 percent; neighbour lists are only part of the footprint."}
+    - {"path": "data/search/retrieval_claims_memo.md", "document_id": "04467d63-fc16-4c06-90f0-13fd6da5c6e1", "page": 40, "line": 735, "snippet": "Dispute of H-52: with a 0.92 similarity threshold the semantic cache returned an answer to a different question in 2.1 percent of sampled hits."}
+    [5]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 1
+      line: 11
+      snippet: Experiment E-1-72 measured merge throughput on Basalt-Web. The baseline reached 0.656 and the variant using tiered indexes that keep high-impact postings in memory reached 0.722 (+0.066), averaged over 3 runs with 200 judged queries. The au
+    [6]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 1
+      line: 13
+      snippet: Experiment E-1-22 measured merge throughput on Basalt-Web. The baseline reached 0.352 and the variant using tiered indexes that keep high-impact postings in memory reached 0.329 (-0.023), averaged over 3 runs with 1850 judged queries. The a
+    [7]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 2
+      line: 28
+      snippet: Experiment E-2-80 measured query latency on Lumen-40M. The baseline reached 0.359 and the variant using tiered indexes that keep high-impact postings in memory reached 0.457 (+0.098), averaged over 3 runs with 1850 judged queries. The autho
+    [8]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 2
+      line: 30
+      snippet: Experiment E-2-72 measured merge throughput on Lumen-40M. The baseline reached 0.822 and the variant using tiered indexes that keep high-impact postings in memory reached 0.915 (+0.093), averaged over 7 runs with 1000 judged queries. The au
+    [9]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 2
+      line: 36
+      snippet: Approach in practice: posting lists with delta and variable-byte encoding is enabled by default for new indexes, while tiered indexes that keep high-impact postings in memory remains opt-in because its benefit on Tundra-Legal was inconsiste
+    - {"path": "data/search/search_systems_handbook.md", "document_id": "e12d6066-2aa2-484b-a1ee-1d0d38929e78", "page": 3, "line": 43, "snippet": "### 1.3 Inverted indexes — tiered indexes that keep high-impact postings in memory"}
+    [11]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 3
+      line: 47
+      snippet: Experiment E-3-92 measured merge throughput on Harbor-Code. The baseline reached 0.949 and the variant using tiered indexes that keep high-impact postings in memory reached 0.979 (+0.03), averaged over 5 runs with 1850 judged queries. The a
+    [12]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 3
+      line: 55
+      snippet: Approach in practice: tiered indexes that keep high-impact postings in memory is enabled by default for new indexes, while posting lists with delta and variable-byte encoding remains opt-in because its benefit on Saffron-News was limited to
+    [13]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 4
+      line: 64
+      snippet: This section examines how the inverted index handles tiered indexes that keep high-impact postings in memory. In the Marten deployment the team documented the approach in design note DN-004-4, which describes the trade-off between compressi
+    [14]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 4
+      line: 68
+      snippet: Experiment E-4-10 measured compression ratio on Tundra-Legal. The baseline reached 0.592 and the variant using tiered indexes that keep high-impact postings in memory reached 0.515 (-0.077), averaged over 7 runs with 200 judged queries. The
+    [15]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 5
+      line: 83
+      snippet: This section examines how the inverted index handles tiered indexes that keep high-impact postings in memory. In the Marten deployment the team documented the approach in design note DN-005-5, which describes the trade-off between compressi
+    [16]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 5
+      line: 85
+      snippet: Experiment E-5-20 measured merge throughput on Quill-Support. The baseline reached 0.869 and the variant using tiered indexes that keep high-impact postings in memory reached 0.89 (+0.021), averaged over 7 runs with 500 judged queries. The 
+    [17]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 5
+      line: 87
+      snippet: Experiment E-5-49 measured compression ratio on Quill-Support. The baseline reached 0.809 and the variant using tiered indexes that keep high-impact postings in memory reached 0.912 (+0.103), averaged over 5 runs with 500 judged queries. Th
+    [18]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 5
+      line: 91
+      snippet: Approach in practice: tiered indexes that keep high-impact postings in memory is enabled by default for new indexes, while posting lists with delta and variable-byte encoding remains opt-in because its benefit on Lumen-40M was offset by hig
+    [19]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 6
+      line: 100
+      snippet: Experiment E-6-48 measured compression ratio on Saffron-News. The baseline reached 0.632 and the variant using tiered indexes that keep high-impact postings in memory reached 0.618 (-0.014), averaged over 5 runs with 200 judged queries. The
+    [20]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 6
+      line: 106
+      snippet: Approach in practice: tiered indexes that keep high-impact postings in memory is enabled by default for new indexes, while skip pointers for fast conjunctive intersection remains opt-in because its benefit on Harbor-Code was small.
+    [21]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 7
+      line: 121
+      snippet: Approach in practice: posting lists with delta and variable-byte encoding is enabled by default for new indexes, while tiered indexes that keep high-impact postings in memory remains opt-in because its benefit on Basalt-Web was inconsistent
+    - {"path": "data/search/search_systems_handbook.md", "document_id": "e12d6066-2aa2-484b-a1ee-1d0d38929e78", "page": 8, "line": 128, "snippet": "### 1.8 Inverted indexes — tiered indexes that keep high-impact postings in memory"}
+    [23]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 9
+      line: 153
+      snippet: Experiment E-9-42 measured query latency on Lumen-40M. The baseline reached 0.466 and the variant using tiered indexes that keep high-impact postings in memory reached 0.389 (-0.077), averaged over 3 runs with 200 judged queries. The author
+    - {"path": "data/search/search_systems_handbook.md", "document_id": "e12d6066-2aa2-484b-a1ee-1d0d38929e78", "page": 10, "line": 164, "snippet": "### 1.10 Inverted indexes — tiered indexes that keep high-impact postings in memory"}
+    [25]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 10
+      line: 166
+      snippet: This section examines how the inverted index handles tiered indexes that keep high-impact postings in memory. In the Marten deployment the team documented the approach in design note DN-010-10, which describes the trade-off between compress
+    [26]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 11
+      line: 191
+      snippet: Approach in practice: posting lists with delta and variable-byte encoding is enabled by default for new indexes, while tiered indexes that keep high-impact postings in memory remains opt-in because its benefit on Basalt-Web was inconsistent
+    - {"path": "data/search/search_systems_handbook.md", "document_id": "e12d6066-2aa2-484b-a1ee-1d0d38929e78", "page": 12, "line": 198, "snippet": "### 1.12 Inverted indexes — tiered indexes that keep high-impact postings in memory"}
+    - {"path": "data/search/search_systems_handbook.md", "document_id": "e12d6066-2aa2-484b-a1ee-1d0d38929e78", "page": 13, "line": 215, "snippet": "### 1.13 Inverted indexes — tiered indexes that keep high-impact postings in memory"}
+    [29]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 13
+      line: 219
+      snippet: Experiment E-13-68 measured query latency on Harbor-Code. The baseline reached 0.86 and the variant using tiered indexes that keep high-impact postings in memory reached 0.855 (-0.005), averaged over 7 runs with 1850 judged queries. The aut
+    [30]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 13
+      line: 221
+      snippet: Experiment E-13-90 measured merge throughput on Harbor-Code. The baseline reached 0.677 and the variant using tiered indexes that keep high-impact postings in memory reached 0.635 (-0.042), averaged over 3 runs with 1850 judged queries. The
+    [31]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 13
+      line: 223
+      snippet: Experiment E-13-76 measured compression ratio on Harbor-Code. The baseline reached 0.918 and the variant using tiered indexes that keep high-impact postings in memory reached 1.001 (+0.083), averaged over 3 runs with 500 judged queries. The
+    [32]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 15
+      line: 251
+      snippet: This section examines how the inverted index handles tiered indexes that keep high-impact postings in memory. In the Heron deployment the team documented the approach in design note DN-015-15, which describes the trade-off between compressi
+    [33]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 15
+      line: 261
+      snippet: Approach in practice: posting lists with delta and variable-byte encoding is enabled by default for new indexes, while tiered indexes that keep high-impact postings in memory remains opt-in because its benefit on Basalt-Web was limited to l
+    - {"path": "data/search/search_systems_handbook.md", "document_id": "e12d6066-2aa2-484b-a1ee-1d0d38929e78", "page": 17, "line": 283, "snippet": "### 1.17 Inverted indexes — tiered indexes that keep high-impact postings in memory"}
+    [35]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 18
+      line: 308
+      snippet: Experiment E-18-70 measured merge throughput on Tundra-Legal. The baseline reached 0.719 and the variant using tiered indexes that keep high-impact postings in memory reached 0.722 (+0.003), averaged over 5 runs with 200 judged queries. The
+    - {"path": "data/search/search_systems_handbook.md", "document_id": "e12d6066-2aa2-484b-a1ee-1d0d38929e78", "page": 19, "line": 317, "snippet": "### 1.19 Inverted indexes — tiered indexes that keep high-impact postings in memory"}
+    [37]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 20
+      line: 334
+      snippet: This section examines how the inverted index handles tiered indexes that keep high-impact postings in memory. In the Marten deployment the team documented the approach in design note DN-020-20, which describes the trade-off between compress
+    [38]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 20
+      line: 336
+      snippet: Experiment E-20-42 measured query latency on Orchid-QA. The baseline reached 0.526 and the variant using tiered indexes that keep high-impact postings in memory reached 0.567 (+0.041), averaged over 5 runs with 1000 judged queries. The auth
+    [39]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 20
+      line: 344
+      snippet: Approach in practice: block-max indexes that bound per-block scores is enabled by default for new indexes, while tiered indexes that keep high-impact postings in memory remains opt-in because its benefit on Quill-Support was small.
+  more: 47
+  hits_per_document:
+    data/search/retrieval_claims_memo.md: 5
+    data/search/search_systems_handbook.md: 81
+    data/search/vendor_benchmark_notes.md: 1

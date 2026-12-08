@@ -1,0 +1,53 @@
+{
+  "document_id": "doc-25f1014c4f",
+  "path": "data/search/search_note.md",
+  "folder": "search",
+  "title": "Search note",
+  "description": "Ideas collected while reading about search, covering query expansion, highlighting, phrase queries, and evaluation metrics.",
+  "summary": "Ideas collected while reading about search, including query expansion with synonyms, highlighting matched lines, phrase queries with positional postings, and evaluation with precision@5 and MRR.",
+  "keywords": [
+    "search",
+    "query expansion",
+    "highlighting",
+    "phrase queries",
+    "evaluation"
+  ],
+  "content_hash": "sha256:25f1014c4f5ccd38ee23a3353bc8a09a137463554879d751c56f9c10ccfbd1ad",
+  "n_lines": 7,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-25f1014c4f#s01",
+      "title": "Title and intro",
+      "start_line": 1,
+      "end_line": 2,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-25f1014c4f#f001"
+      ]
+    },
+    {
+      "section_id": "doc-25f1014c4f#s02",
+      "title": "Ideas",
+      "start_line": 3,
+      "end_line": 7,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-25f1014c4f#f002"
+      ]
+    }
+  ],
+  "n_fragments": 2,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 2,
+    "sections_chosen": 2
+  },
+  "built_at": "2026-12-02T15:11:00+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

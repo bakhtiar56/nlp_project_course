@@ -1,0 +1,22 @@
+PROJECT SPEC - Lab Assistant Chatbot (v0.3)
+
+Purpose
+A chatbot that helps students set up lab environments and answers FAQ about deadlines.
+
+Functional requirements
+FR1  Answer questions about lab deadlines from the course calendar.
+FR2  Walk the user through environment setup step by step.
+FR3  Escalate to a teaching assistant when confidence is low.
+
+Non-functional requirements
+NFR1 Response time under 3 seconds for FAQ answers.
+NFR2 No personal data stored beyond the session.
+
+Architecture
+- LLM with tool calling (calendar lookup, FAQ search)
+- ReAct loop: model -> tools -> model until a final answer
+- Logs of every tool call for debugging
+
+Open questions
+- Which LLM provider? Budget is limited.
+- Do we need a web UI or is a CLI enough for the first release?

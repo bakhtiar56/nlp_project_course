@@ -1,0 +1,10 @@
+{
+  "working_context_limit": 48000,
+  "output_reservation": 8192,
+  "max_total_tokens": 1500000,
+  "max_model_calls": 60,
+  "max_tool_calls": 300,
+  "max_wall_seconds": 3000,
+  "max_tool_result_tokens": 3500,
+  "max_step_tool_tokens": 8000
+}

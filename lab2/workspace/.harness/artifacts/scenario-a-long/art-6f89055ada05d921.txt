@@ -1,0 +1,23 @@
+{
+  ok: true
+  tool: read_lines
+  path: data/search/search_systems_handbook.md
+  document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+  content_hash: sha256:4dba6fe136c923eca8b2fb5088871e4becc31ed868f69d4970455b3617b4489c
+  lines: [2 items]
+    [0]: 2677
+    [1]: 2684
+  pages: [2 items]
+    [0]: 156
+    [1]: 156
+  line_count: 9251
+  text: |
+    2677| ## Chapter 6: Approximate nearest neighbour search
+    2678| 
+    2679| ### 6.1 Approximate nearest neighbour search — product quantization of vectors
+    2680| 
+    2681| This section examines how the ANN index handles IVF partitioning with probe counts. In the Marten deployment the team documented the approach in design note DN-156-1, which describes the trade-off between recall@10 and p99 latency and records the decision taken after review.
+    2682| 
+    2683| Experiment E-156-17 measured p99 latency on Saffron-News. The baseline reached 0.598 and the variant using DiskANN-style graphs on SSD reached 0.564 (-0.034), averaged over 3 runs with 200 judged queries. The authors note that the difference was statistically significant at p < 0.05.
+    2684| 
+  more: true

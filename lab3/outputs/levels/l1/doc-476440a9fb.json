@@ -1,0 +1,81 @@
+{
+  "document_id": "doc-476440a9fb",
+  "path": "data/ml/transformers_attention.md",
+  "folder": "ml",
+  "title": "Course notes: Transformers and self-attention",
+  "description": "Course notes on the Transformer architecture and self-attention mechanism, covering scaled dot-product attention, multi-head attention, positional information, and complexity.",
+  "summary": "These notes explain self-attention, where each token builds its representation from all other tokens. They cover scaled dot-product attention (Q, K, V projections, scaling by sqrt(d_k)), multi-head attention (different subspaces, concatenation and projection), positional information (sinusoidal, learned, and RoPE embeddings to handle permutation invariance), and complexity (O(n^2) in sequence length, motivating sparse and linear variants).",
+  "keywords": [
+    "self-attention",
+    "Transformer",
+    "scaled dot-product attention",
+    "multi-head attention",
+    "positional embeddings",
+    "RoPE",
+    "O(n^2)",
+    "sparse attention",
+    "linear attention"
+  ],
+  "content_hash": "sha256:476440a9fb1cb96a35224f22a2d8566309ccc009db547ce28dbbba8a9c9bcbd5",
+  "n_lines": 18,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-476440a9fb#s01",
+      "title": "Title, intro and Scaled dot-product attention",
+      "start_line": 1,
+      "end_line": 9,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title and intro (self-attention lets each token build its representation from all other tokens), plus scaled dot-product attention: Attention(Q, K, V) = softmax(Q K^T / sqrt(d_k)) V; Q, K, V are linear projections of token embeddings; dividing by sqrt(d_k) keeps softmax from saturating.",
+      "fragment_ids": [
+        "doc-476440a9fb#f001"
+      ]
+    },
+    {
+      "section_id": "doc-476440a9fb#s02",
+      "title": "Multi-head attention",
+      "start_line": 10,
+      "end_line": 12,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Several heads attend to different subspaces; their outputs are concatenated and projected.",
+      "fragment_ids": [
+        "doc-476440a9fb#f002"
+      ]
+    },
+    {
+      "section_id": "doc-476440a9fb#s03",
+      "title": "Positional information",
+      "start_line": 13,
+      "end_line": 16,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Attention is permutation-invariant, so positions are added via sinusoidal or learned embeddings, or rotary embeddings (RoPE) in modern LLMs.",
+      "fragment_ids": [
+        "doc-476440a9fb#f003"
+      ]
+    },
+    {
+      "section_id": "doc-476440a9fb#s04",
+      "title": "Complexity",
+      "start_line": 17,
+      "end_line": 18,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Self-attention is O(n^2) in sequence length, which motivates sparse and linear variants.",
+      "fragment_ids": [
+        "doc-476440a9fb#f004"
+      ]
+    }
+  ],
+  "n_fragments": 4,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 5,
+    "sections_chosen": 4
+  },
+  "built_at": "2026-12-02T15:02:26+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

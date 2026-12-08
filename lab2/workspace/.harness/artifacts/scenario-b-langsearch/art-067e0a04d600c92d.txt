@@ -1,0 +1,48 @@
+{
+  ok: true
+  tool: web_fetch
+  url_id: u-6dfc1923
+  cached: false
+  final_url: https://leapnonprofit.org/building-persistent-llm-agents-a-practical-guide-to-memory-and-state-management
+  http_status: 200
+  redirects: 0
+  network_requests: 1
+  retries: 0
+  bytes: 37144
+  truncated_body: false
+  title: Building Persistent LLM Agents: A Practical Guide to Memory and State Management
+  document_path: data/web/leapnonprofit.org/building-persistent-llm-agents-a-practical-guide-t-u-6dfc1923.md
+  document_id: f84c6875-ae6b-425c-82a3-1fd59227f1bd
+  line_count: 247
+  excerpt: |
+    # Building Persistent LLM Agents: A Practical Guide to Memory and State Management
+    
+    Source-URL: https://leapnonprofit.org/building-persistent-llm-agents-a-practical-guide-to-memory-and-state-management
+    Final-URL: https://leapnonprofit.org/building-persistent-llm-agents-a-practical-guide-to-memory-and-state-management
+    HTTP-Status: 200
+    Raw-Artifact: art-d08d2574976a3c86
+    Raw-SHA256: sha256:256f90dd4d5eddcb49b9615f8c419f1ca16dc8e2f69b0dbfc18c2e440e2fe8dd
+    Truncated: false
+    
+    ---
+    
+    Building Persistent LLM Agents: A Practical Guide to Memory and State Management
+    
+    Leap Nonprofit AI Hub
+    
+    # Building Persistent LLM Agents: A Practical Guide to Memory and State Management
+    
+    May, 26 2026
+    
+    Imagine an AI assistant that actually remembers your preferences from last week, learns from its mistakes during a complex coding task, and doesn't just forget everything the moment the chat window closes. That is the p
+  excerpt_is_partial: true
+  links: [8 items]
+    - {"url": "https://leapnonprofit.org/", "text": "Leap Nonprofit AI Hub", "queue": null}
+    - {"url": "https://leapnonprofit.org/tag/llm-agent-memory/", "text": "LLM agent memory", "queue": null}
+    - {"url": "https://leapnonprofit.org/tag/state-management/", "text": "state management", "queue": null}
+    - {"url": "https://leapnonprofit.org/tag/vector-databases/", "text": "vector databases", "queue": null}
+    - {"url": "https://leapnonprofit.org/tag/persistent-agents/", "text": "persistent agents", "queue": null}
+    - {"url": "https://leapnonprofit.org/tag/ai-memory-architecture/", "text": "AI memory architecture", "queue": null}
+    - {"url": "https://leapnonprofit.org/category/ai-machine-learning/", "text": "AI & Machine Learning (254)", "queue": null}
+    - {"url": "https://leapnonprofit.org/category/ai-regulation-compliance/", "text": "AI Regulation & Compliance (49)", "queue": null}
+  read_more: read_lines('data/web/leapnonprofit.org/building-persistent-llm-agents-a-practical-guide-t-u-6dfc1923.md', 1, 150) / search_document(query, path='data/web/leapnonprofit.org/building-persistent-llm-agents-a-practical-guide-t-u-6dfc1923.md')

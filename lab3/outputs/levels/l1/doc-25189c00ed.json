@@ -1,0 +1,118 @@
+{
+  "document_id": "doc-25189c00ed",
+  "path": "data/distributed/idempotent_rpc_patterns.md",
+  "folder": "distributed",
+  "title": "Idempotent RPC patterns",
+  "description": "Study notes on idempotent RPC patterns, covering replicated logs, quorum reads/writes, two-phase commit, network partitions, elections, vector clocks, hinted handoff, and client semantics.",
+  "summary": "This document covers idempotent RPC patterns in distributed systems. It discusses the system model (membership changes, log compaction, idempotency keys, replicated logs, quorum reads/writes, two-phase commit, network partitions, heartbeats), replication, elections, partitions, client semantics (linearizable reads, hinted handoff, gateway retries with exponential backoff and jitter), and operations (log compaction, hinted handoff, vector clocks, heartbeats, membership changes, two-phase commit, network partitions, linearizable reads, replicated logs, idempotency keys, quorum reads/writes, gateway retries).",
+  "keywords": [
+    "idempotent RPC",
+    "distributed systems",
+    "replicated log",
+    "quorum",
+    "two-phase commit",
+    "network partition",
+    "election",
+    "vector clock",
+    "hinted handoff",
+    "idempotency key"
+  ],
+  "content_hash": "sha256:25189c00ed114cde7fe8c56848e61a2bb032b33f9f9b193a092f37556a5d955d",
+  "n_lines": 41,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-25189c00ed#s01",
+      "title": "Title and overview",
+      "start_line": 1,
+      "end_line": 4,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title and brief description of idempotent RPC patterns.",
+      "fragment_ids": [
+        "doc-25189c00ed#f001"
+      ]
+    },
+    {
+      "section_id": "doc-25189c00ed#s02",
+      "title": "Model",
+      "start_line": 5,
+      "end_line": 10,
+      "page_start": null,
+      "page_end": null,
+      "summary": "System model: membership changes in two phases, log compaction, idempotency keys, replicated logs, quorum reads/writes, two-phase commit, network partitions, and heartbeats.",
+      "fragment_ids": [
+        "doc-25189c00ed#f002"
+      ]
+    },
+    {
+      "section_id": "doc-25189c00ed#s03",
+      "title": "Replication",
+      "start_line": 11,
+      "end_line": 15,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Replication: replicated logs, membership changes, vector clocks, quorum reads/writes, idempotency keys, and network partitions.",
+      "fragment_ids": [
+        "doc-25189c00ed#f003"
+      ]
+    },
+    {
+      "section_id": "doc-25189c00ed#s04",
+      "title": "Elections",
+      "start_line": 16,
+      "end_line": 20,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Elections: two-phase commit, replicated logs, quorum reads/writes, network partitions, log compaction, and gateway retries with exponential backoff and jitter.",
+      "fragment_ids": [
+        "doc-25189c00ed#f004"
+      ]
+    },
+    {
+      "section_id": "doc-25189c00ed#s05",
+      "title": "Partitions",
+      "start_line": 21,
+      "end_line": 26,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Partitions: heartbeats, linearizable reads, vector clocks, membership changes, hinted handoff, idempotency keys, log compaction, and gateway retries.",
+      "fragment_ids": [
+        "doc-25189c00ed#f005"
+      ]
+    },
+    {
+      "section_id": "doc-25189c00ed#s06",
+      "title": "Client semantics",
+      "start_line": 27,
+      "end_line": 34,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Client semantics: membership changes, log compaction, vector clocks, two-phase commit, replicated logs, linearizable reads, quorum reads/writes, hinted handoff, idempotency keys, network partitions, gateway retries, and heartbeats.",
+      "fragment_ids": [
+        "doc-25189c00ed#f006"
+      ]
+    },
+    {
+      "section_id": "doc-25189c00ed#s07",
+      "title": "Operations",
+      "start_line": 35,
+      "end_line": 41,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Operations: log compaction, hinted handoff, vector clocks, heartbeats, membership changes, two-phase commit, network partitions, linearizable reads, replicated logs, idempotency keys, quorum reads/writes, and gateway retries.",
+      "fragment_ids": [
+        "doc-25189c00ed#f007"
+      ]
+    }
+  ],
+  "n_fragments": 7,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 7,
+    "sections_chosen": 7
+  },
+  "built_at": "2026-12-02T15:06:53+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

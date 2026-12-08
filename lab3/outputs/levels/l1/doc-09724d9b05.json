@@ -1,0 +1,128 @@
+{
+  "document_id": "doc-09724d9b05",
+  "path": "data/checkpointing/checkpoint_troubleshooting.md",
+  "folder": "checkpointing",
+  "title": "Checkpoint troubleshooting guide",
+  "description": "Study notes on checkpoint troubleshooting, covering overview, what is saved, restore procedure, consistency, storage backends, operations, and troubleshooting including error ERR-CKPT-4471.",
+  "summary": "This document is a troubleshooting guide for checkpoints. It covers listing, inspecting, and deleting checkpoints via the administrative command line, restoring checkpoints by replaying message history, coordinated vs uncoordinated checkpoints, retention policies, idempotent side effects, durable queues, atomic checkpoint writes, SQLite storage with networked database options, and the error ERR-CKPT-4471 which indicates a schema version mismatch requiring worker upgrade or migration.",
+  "keywords": [
+    "checkpointing",
+    "troubleshooting",
+    "recovery",
+    "SQLite",
+    "coordinated checkpoints",
+    "retention policies",
+    "ERR-CKPT-4471",
+    "idempotent side effects"
+  ],
+  "content_hash": "sha256:09724d9b0548f4a6418b0d07f7d0608b85c6ec6450da3124d823a6adc1d8bf6e",
+  "n_lines": 50,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-09724d9b05#s01",
+      "title": "Title and introduction",
+      "start_line": 1,
+      "end_line": 3,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title and brief description of checkpoint troubleshooting guide study notes.",
+      "fragment_ids": [
+        "doc-09724d9b05#f001"
+      ]
+    },
+    {
+      "section_id": "doc-09724d9b05#s02",
+      "title": "Overview",
+      "start_line": 5,
+      "end_line": 9,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Administrative command line for checkpoints, message history replay on restore, coordinated vs uncoordinated checkpoints, retention policies keeping last 32 checkpoints per thread, idempotent side effects, durable queues.",
+      "fragment_ids": [
+        "doc-09724d9b05#f002"
+      ]
+    },
+    {
+      "section_id": "doc-09724d9b05#s03",
+      "title": "What is saved",
+      "start_line": 10,
+      "end_line": 16,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Administrative command line, SQLite storage with networked database option, recovery procedure comparing step numbers with work queue, idempotent side effects, atomic writes, retention policies keeping last 8 checkpoints, message history replay, state capture, schema version migration.",
+      "fragment_ids": [
+        "doc-09724d9b05#f003"
+      ]
+    },
+    {
+      "section_id": "doc-09724d9b05#s04",
+      "title": "Restore procedure",
+      "start_line": 17,
+      "end_line": 23,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Administrative command line, recovery procedure comparing step numbers, atomic writes, SQLite storage with networked database option, idempotent side effects, state capture, coordinated vs uncoordinated checkpoints, durable queues, checkpoint frequency trade-offs, thread-identifier keying, message history replay, schema version migration.",
+      "fragment_ids": [
+        "doc-09724d9b05#f004"
+      ]
+    },
+    {
+      "section_id": "doc-09724d9b05#s05",
+      "title": "Consistency",
+      "start_line": 24,
+      "end_line": 29,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Recovery procedure comparing step numbers, administrative command line, checkpoint frequency trade-offs, thread-identifier keying, durable queues, SQLite storage, schema version migration, coordinated vs uncoordinated checkpoints.",
+      "fragment_ids": [
+        "doc-09724d9b05#f005"
+      ]
+    },
+    {
+      "section_id": "doc-09724d9b05#s06",
+      "title": "Storage backends",
+      "start_line": 30,
+      "end_line": 33,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Coordinated vs uncoordinated checkpoints, idempotent side effects, thread-identifier keying, atomic writes, message history replay, incremental checkpoints.",
+      "fragment_ids": [
+        "doc-09724d9b05#f006"
+      ]
+    },
+    {
+      "section_id": "doc-09724d9b05#s07",
+      "title": "Operations",
+      "start_line": 34,
+      "end_line": 41,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Durable queues, atomic writes, retention policies keeping last 4 checkpoints, administrative command line, checkpoint frequency trade-offs, recovery procedure, state capture, incremental checkpoints, coordinated vs uncoordinated checkpoints, schema version migration, SQLite storage, thread-identifier keying.",
+      "fragment_ids": [
+        "doc-09724d9b05#f007"
+      ]
+    },
+    {
+      "section_id": "doc-09724d9b05#s08",
+      "title": "Troubleshooting",
+      "start_line": 42,
+      "end_line": 50,
+      "page_start": null,
+      "page_end": null,
+      "summary": "State capture, idempotent side effects, durable queues, atomic writes, administrative command line, checkpoint frequency trade-offs, message history replay, recovery procedure, retention policies keeping last 64 checkpoints, coordinated vs uncoordinated checkpoints, error ERR-CKPT-4471 for schema version mismatch.",
+      "fragment_ids": [
+        "doc-09724d9b05#f008"
+      ]
+    }
+  ],
+  "n_fragments": 8,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 8,
+    "sections_chosen": 8
+  },
+  "built_at": "2026-12-02T15:03:56+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

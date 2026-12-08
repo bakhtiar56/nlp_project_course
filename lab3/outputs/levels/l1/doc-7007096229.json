@@ -1,0 +1,122 @@
+{
+  "document_id": "doc-7007096229",
+  "path": "data/ml/lecture09_tokenization.md",
+  "folder": "ml",
+  "title": "Lecture 9: tokenization",
+  "description": "Study notes on tokenization covering agents, tokenizers, RAG, evaluation, prompt templates, self-attention, context window, embeddings, transformer block, learning-rate warmup, beam search, and fine-tuning.",
+  "summary": "Lecture 9 covers tokenization: tokenizers split text into subword units so rare words remain representable. Related concepts include agents that alternate reasoning and tool calls, RAG supplying retrieved passages as context, evaluation on held-out splits estimating generalization, prompt templates fixing instructions for easier parsing, self-attention letting every token attend to every other token, context windows limiting tokens per call, embeddings mapping text to dense vectors, transformer blocks combining multi-head attention with feed-forward layers and residual connections, learning-rate warmup avoiding unstable updates, beam search keeping multiple candidate sequences, and fine-tuning adapting pretrained models to smaller labelled datasets.",
+  "keywords": [
+    "tokenization",
+    "tokenizers",
+    "subword units",
+    "agents",
+    "RAG",
+    "evaluation",
+    "prompt templates",
+    "self-attention",
+    "context window",
+    "embeddings",
+    "transformer",
+    "learning-rate warmup",
+    "beam search",
+    "fine-tuning"
+  ],
+  "content_hash": "sha256:70070962294ba58d1dfecc6a5db39faa24aa5bd494c15ce7d163e696474e0f75",
+  "n_lines": 41,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-7007096229#s01",
+      "title": "Title and description",
+      "start_line": 1,
+      "end_line": 4,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title and one-line description of the tokenization lecture notes.",
+      "fragment_ids": [
+        "doc-7007096229#f001"
+      ]
+    },
+    {
+      "section_id": "doc-7007096229#s02",
+      "title": "Introduction",
+      "start_line": 5,
+      "end_line": 11,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Introduction to tokenization and related concepts: agents, tokenizers, RAG, evaluation, prompt templates, self-attention, context window, embeddings, transformer block, and learning-rate warmup.",
+      "fragment_ids": [
+        "doc-7007096229#f002"
+      ]
+    },
+    {
+      "section_id": "doc-7007096229#s03",
+      "title": "Architecture",
+      "start_line": 12,
+      "end_line": 19,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Self-attention, transformer block, context window, tokenizers, embeddings, learning-rate warmup, beam search, fine-tuning, RAG, prompt templates, evaluation, and agents.",
+      "fragment_ids": [
+        "doc-7007096229#f003"
+      ]
+    },
+    {
+      "section_id": "doc-7007096229#s04",
+      "title": "Training",
+      "start_line": 20,
+      "end_line": 24,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Agents, self-attention, learning-rate warmup, tokenizers, embeddings, and RAG in the training context.",
+      "fragment_ids": [
+        "doc-7007096229#f004"
+      ]
+    },
+    {
+      "section_id": "doc-7007096229#s05",
+      "title": "Inference",
+      "start_line": 25,
+      "end_line": 32,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Prompt templates, tokenizers, RAG, learning-rate warmup, context window, beam search, self-attention, fine-tuning, evaluation, embeddings, agents, and transformer block during inference.",
+      "fragment_ids": [
+        "doc-7007096229#f005"
+      ]
+    },
+    {
+      "section_id": "doc-7007096229#s06",
+      "title": "Evaluation",
+      "start_line": 33,
+      "end_line": 37,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Evaluation on held-out splits, context window, fine-tuning, learning-rate warmup, tokenizers, and agents for assessing model generalization.",
+      "fragment_ids": [
+        "doc-7007096229#f006"
+      ]
+    },
+    {
+      "section_id": "doc-7007096229#s07",
+      "title": "Exercises",
+      "start_line": 38,
+      "end_line": 41,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Practice exercises covering self-attention, RAG, context window, tokenizers, fine-tuning, and evaluation.",
+      "fragment_ids": [
+        "doc-7007096229#f007"
+      ]
+    }
+  ],
+  "n_fragments": 7,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 7,
+    "sections_chosen": 7
+  },
+  "built_at": "2026-12-02T15:13:34+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

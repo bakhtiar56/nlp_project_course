@@ -1,0 +1,228 @@
+{
+  "status": "completed",
+  "assignment": "Check every document in the data/storage/ folder and list every limitation or drawback it mentions, with exact quotes, line numbers, and source citations (document_id, fragment_id, lines). Report coverage: how many documents, how many fragments, how many findings, and confirm nothing was missed.",
+  "answer": "## Exhaustive Limitation/Drawback Report — data/storage/\n\n### Coverage\n- **Documents enumerated:** 7 (all in data/storage/)\n- **Fragments visited:** 87 / 87 (100%, done=true)\n- **Findings recorded:** 17 (all kind=limitation)\n- **Nothing missed:** every fragment in scope was read via scope_next; no unvisited fragments remain.\n\n### Complete Findings List (with exact quotes, line numbers, and source citations)\n\n| # | Document | Fragment | Lines | Quote | Finding |\n|---|----------|----------|-------|-------|---------|\n| E001 | btree_page_layout.md | doc-e506baf30d#f003 | 17-17 | \"Known limitation (LIM-05): in-place page updates require a doublewrite buffer; without it a torn page can corrupt the tree.\" | In-place page updates require a doublewrite buffer; without it a torn page can corrupt the tree. |\n| E002 | btree_page_layout.md | doc-e506baf30d#f009 | 54-54 | \"One drawback worth noting is that sequential inserts of random UUID keys fragment the leaf pages and inflate the tree by about forty percent.\" | Sequential inserts of random UUID keys fragment leaf pages and inflate the tree by ~40%. |\n| E003 | heron_wal_benchmark.md | doc-94bb99dde6#f003 | 15-15 | \"Known limitation (LIM-11): group commit adds up to 3 ms latency at low load because the writer waits for a batch.\" | Group commit adds up to 3 ms latency at low load because the writer waits for a batch. |\n| E004 | kestrel_kv_architecture.md | doc-818e689eef#f004 | 19-19 | \"Known limitation (LIM-02): range scans over more than 10,000 keys cannot use the bloom filters and fall back to full file iteration.\" | Range scans over >10,000 keys cannot use bloom filters and fall back to full file iteration. |\n| E005 | kestrel_kv_architecture.md | doc-818e689eef#f005 | 28-28 | \"Known limitation (LIM-01): Kestrel KV uses size-tiered compaction, so a full compaction temporarily needs up to twice the live data size in free disk space.\" | Full compaction temporarily needs up to 2x live data size in free disk space. |\n| E006 | kestrel_ops_manual.md | doc-d388254069#f005 | p.7 L60-60 | \"Known limitation (LIM-12): the compaction scheduler ignores per-tenant quotas.\" | Compaction scheduler ignores per-tenant quotas. |\n| E007 | kestrel_ops_manual.md | doc-d388254069#f013 | p.23 L193-193 | \"Known limitation (LIM-13): online schema changes are not supported for tables with secondary indexes.\" | Online schema changes not supported for tables with secondary indexes. |\n| E008 | kestrel_ops_manual.md | doc-d388254069#f022 | p.41 L344-344 | \"Known limitation (LIM-14): snapshot export throughput is capped at one stream per node.\" | Snapshot export throughput capped at one stream per node. |\n| E009 | kestrel_ops_manual.md | doc-d388254069#f026 | p.49 L411-411 | \"Be aware that the cache warmer only loads the first level, so cold reads stay slow for hours after a restart.\" | Cache warmer only loads the first level; cold reads stay slow for hours after restart. |\n| E010 | kestrel_ops_manual.md | doc-d388254069#f030 | p.57 L478-478 | \"Known limitation (LIM-15): the repair command cannot run while a compaction is in progress on the same table.\" | Repair command cannot run while compaction is in progress on the same table. |\n| E011 | kestrel_ops_manual.md | doc-d388254069#f032 | p.61 L519-519 | \"Known limitation (LIM-16): encryption at rest does not cover the write-ahead log.\" | Encryption at rest does not cover the write-ahead log. |\n| E012 | lsm_tuning_guide.txt | doc-1943f6eed8#f006 | 36-36 | \"Known limitation (LIM-06): raising the memtable size beyond 256 MB lengthens recovery because the whole log must be replayed.\" | Raising memtable size beyond 256 MB lengthens recovery because the whole log must be replayed. |\n| E013 | lsm_tuning_guide.txt | doc-1943f6eed8#f007 | 44-44 | \"Known limitation (LIM-07): write stalls are reported only after 5 seconds, so short stalls are invisible in the dashboard.\" | Write stalls reported only after 5 seconds; short stalls invisible in dashboard. |\n| E014 | marlin_log_store.md | doc-283b77b79a#f008 | 53-53 | \"Known limitation (LIM-03): Marlin cannot recover a segment whose header checksum is corrupted; the segment must be restored from a replica.\" | Marlin cannot recover a segment with corrupted header checksum; must restore from replica. |\n| E015 | marlin_log_store.md | doc-283b77b79a#f009 | 61-61 | \"Known limitation (LIM-04): segment files larger than 2 GiB are rejected on 32-bit builds.\" | Marlin segment files >2 GiB rejected on 32-bit builds. |\n| E016 | osprey_columnar_format.md | doc-97efd4def5#f004 | 26-26 | \"Known limitation (LIM-08): Osprey files cannot be appended to; every batch produces a new file.\" | Osprey files cannot be appended to; every batch produces a new file. |\n| E017 | osprey_columnar_format.md | doc-97efd4def5#f006 | 38-38 | \"Known limitation (LIM-09): dictionary encoding is disabled for columns with more than 65,536 distinct values.\" | Osprey dictionary encoding disabled for columns with >65,536 distinct values. |\n\n### Documents with no limitations found\nNone — every document in data/storage/ contained at least one limitation or drawback mention.\n\n### Confirmation\nAll 87 fragments across all 7 documents were read exhaustively via scope_next. All 17 limitation/drawback quotes were verified against L2 source text and recorded with record_finding. No sources were invented; every conclusion cites L2 evidence (document_id, fragment_id, lines).",
+  "findings": [
+    {
+      "evidence_id": "E001",
+      "document_id": "doc-e506baf30d",
+      "fragment_id": "doc-e506baf30d#f003",
+      "path": "data/storage/btree_page_layout.md",
+      "lines": "17-17",
+      "page": null,
+      "kind": "limitation",
+      "claim": "Limitation: in-place page updates require a doublewrite buffer; without it a torn page can corrupt the tree.",
+      "quote": "Known limitation (LIM-05): in-place page updates require a doublewrite buffer; without it a torn page can corrupt the tree."
+    },
+    {
+      "evidence_id": "E002",
+      "document_id": "doc-e506baf30d",
+      "fragment_id": "doc-e506baf30d#f009",
+      "path": "data/storage/btree_page_layout.md",
+      "lines": "54-54",
+      "page": null,
+      "kind": "limitation",
+      "claim": "Drawback: sequential inserts of random UUID keys fragment leaf pages and inflate the tree by about forty percent.",
+      "quote": "One drawback worth noting is that sequential inserts of random UUID keys fragment the leaf pages and inflate the tree by about forty percent."
+    },
+    {
+      "evidence_id": "E003",
+      "document_id": "doc-94bb99dde6",
+      "fragment_id": "doc-94bb99dde6#f003",
+      "path": "data/storage/heron_wal_benchmark.md",
+      "lines": "15-15",
+      "page": null,
+      "kind": "limitation",
+      "claim": "Limitation: group commit adds up to 3 ms latency at low load because the writer waits for a batch.",
+      "quote": "Known limitation (LIM-11): group commit adds up to 3 ms latency at low load because the writer waits for a batch."
+    },
+    {
+      "evidence_id": "E004",
+      "document_id": "doc-818e689eef",
+      "fragment_id": "doc-818e689eef#f004",
+      "path": "data/storage/kestrel_kv_architecture.md",
+      "lines": "19-19",
+      "page": null,
+      "kind": "limitation",
+      "claim": "Limitation: range scans over more than 10,000 keys cannot use bloom filters and fall back to full file iteration.",
+      "quote": "Known limitation (LIM-02): range scans over more than 10,000 keys cannot use the bloom filters and fall back to full file iteration."
+    },
+    {
+      "evidence_id": "E005",
+      "document_id": "doc-818e689eef",
+      "fragment_id": "doc-818e689eef#f005",
+      "path": "data/storage/kestrel_kv_architecture.md",
+      "lines": "28-28",
+      "page": null,
+      "kind": "limitation",
+      "claim": "Limitation: size-tiered compaction means a full compaction temporarily needs up to twice the live data size in free disk space.",
+      "quote": "Known limitation (LIM-01): Kestrel KV uses size-tiered compaction, so a full compaction temporarily needs up to twice the live data size in free disk space."
+    },
+    {
+      "evidence_id": "E006",
+      "document_id": "doc-d388254069",
+      "fragment_id": "doc-d388254069#f005",
+      "path": "data/storage/kestrel_ops_manual.md",
+      "lines": "60-60",
+      "page": 7,
+      "kind": "limitation",
+      "claim": "Limitation: the compaction scheduler ignores per-tenant quotas.",
+      "quote": "Known limitation (LIM-12): the compaction scheduler ignores per-tenant quotas."
+    },
+    {
+      "evidence_id": "E007",
+      "document_id": "doc-d388254069",
+      "fragment_id": "doc-d388254069#f013",
+      "path": "data/storage/kestrel_ops_manual.md",
+      "lines": "193-193",
+      "page": 23,
+      "kind": "limitation",
+      "claim": "Limitation: online schema changes are not supported for tables with secondary indexes.",
+      "quote": "Known limitation (LIM-13): online schema changes are not supported for tables with secondary indexes."
+    },
+    {
+      "evidence_id": "E008",
+      "document_id": "doc-d388254069",
+      "fragment_id": "doc-d388254069#f022",
+      "path": "data/storage/kestrel_ops_manual.md",
+      "lines": "344-344",
+      "page": 41,
+      "kind": "limitation",
+      "claim": "Limitation: snapshot export throughput is capped at one stream per node.",
+      "quote": "Known limitation (LIM-14): snapshot export throughput is capped at one stream per node."
+    },
+    {
+      "evidence_id": "E009",
+      "document_id": "doc-d388254069",
+      "fragment_id": "doc-d388254069#f026",
+      "path": "data/storage/kestrel_ops_manual.md",
+      "lines": "411-411",
+      "page": 49,
+      "kind": "limitation",
+      "claim": "Limitation: the cache warmer only loads the first level, so cold reads stay slow for hours after a restart.",
+      "quote": "Be aware that the cache warmer only loads the first level, so cold reads stay slow for hours after a restart."
+    },
+    {
+      "evidence_id": "E010",
+      "document_id": "doc-d388254069",
+      "fragment_id": "doc-d388254069#f030",
+      "path": "data/storage/kestrel_ops_manual.md",
+      "lines": "478-478",
+      "page": 57,
+      "kind": "limitation",
+      "claim": "Limitation: the repair command cannot run while a compaction is in progress on the same table.",
+      "quote": "Known limitation (LIM-15): the repair command cannot run while a compaction is in progress on the same table."
+    },
+    {
+      "evidence_id": "E011",
+      "document_id": "doc-d388254069",
+      "fragment_id": "doc-d388254069#f032",
+      "path": "data/storage/kestrel_ops_manual.md",
+      "lines": "519-519",
+      "page": 61,
+      "kind": "limitation",
+      "claim": "Limitation: encryption at rest does not cover the write-ahead log.",
+      "quote": "Known limitation (LIM-16): encryption at rest does not cover the write-ahead log."
+    },
+    {
+      "evidence_id": "E012",
+      "document_id": "doc-1943f6eed8",
+      "fragment_id": "doc-1943f6eed8#f006",
+      "path": "data/storage/lsm_tuning_guide.txt",
+      "lines": "36-36",
+      "page": null,
+      "kind": "limitation",
+      "claim": "Limitation: raising the memtable size beyond 256 MB lengthens recovery because the whole log must be replayed.",
+      "quote": "Known limitation (LIM-06): raising the memtable size beyond 256 MB lengthens recovery because the whole log must be replayed."
+    },
+    {
+      "evidence_id": "E013",
+      "document_id": "doc-1943f6eed8",
+      "fragment_id": "doc-1943f6eed8#f007",
+      "path": "data/storage/lsm_tuning_guide.txt",
+      "lines": "44-44",
+      "page": null,
+      "kind": "limitation",
+      "claim": "Limitation: write stalls are reported only after 5 seconds, so short stalls are invisible in the dashboard.",
+      "quote": "Known limitation (LIM-07): write stalls are reported only after 5 seconds, so short stalls are invisible in the dashboard."
+    },
+    {
+      "evidence_id": "E014",
+      "document_id": "doc-283b77b79a",
+      "fragment_id": "doc-283b77b79a#f008",
+      "path": "data/storage/marlin_log_store.md",
+      "lines": "53-53",
+      "page": null,
+      "kind": "limitation",
+      "claim": "Limitation: Marlin cannot recover a segment whose header checksum is corrupted; the segment must be restored from a replica.",
+      "quote": "Known limitation (LIM-03): Marlin cannot recover a segment whose header checksum is corrupted; the segment must be restored from a replica."
+    },
+    {
+      "evidence_id": "E015",
+      "document_id": "doc-283b77b79a",
+      "fragment_id": "doc-283b77b79a#f009",
+      "path": "data/storage/marlin_log_store.md",
+      "lines": "61-61",
+      "page": null,
+      "kind": "limitation",
+      "claim": "Limitation: Marlin segment files larger than 2 GiB are rejected on 32-bit builds.",
+      "quote": "Known limitation (LIM-04): segment files larger than 2 GiB are rejected on 32-bit builds."
+    },
+    {
+      "evidence_id": "E016",
+      "document_id": "doc-97efd4def5",
+      "fragment_id": "doc-97efd4def5#f004",
+      "path": "data/storage/osprey_columnar_format.md",
+      "lines": "26-26",
+      "page": null,
+      "kind": "limitation",
+      "claim": "Limitation: Osprey files cannot be appended to; every batch produces a new file.",
+      "quote": "Known limitation (LIM-08): Osprey files cannot be appended to; every batch produces a new file."
+    },
+    {
+      "evidence_id": "E017",
+      "document_id": "doc-97efd4def5",
+      "fragment_id": "doc-97efd4def5#f006",
+      "path": "data/storage/osprey_columnar_format.md",
+      "lines": "38-38",
+      "page": null,
+      "kind": "limitation",
+      "claim": "Limitation: Osprey dictionary encoding is disabled for columns with more than 65,536 distinct values.",
+      "quote": "Known limitation (LIM-09): dictionary encoding is disabled for columns with more than 65,536 distinct values."
+    }
+  ],
+  "scope": {
+    "folder": "data/storage",
+    "document_ids": null
+  },
+  "coverage": {
+    "total": 87,
+    "visited": 87,
+    "pending": 0,
+    "documents": 7,
+    "documents_complete": 7
+  },
+  "covered_documents": [
+    "data/storage/btree_page_layout.md",
+    "data/storage/heron_wal_benchmark.md",
+    "data/storage/kestrel_kv_architecture.md",
+    "data/storage/kestrel_ops_manual.md",
+    "data/storage/lsm_tuning_guide.txt",
+    "data/storage/marlin_log_store.md",
+    "data/storage/osprey_columnar_format.md"
+  ],
+  "uncovered": [],
+  "traversals": [],
+  "task_id": "main-exha04",
+  "kind": "exhaustive",
+  "parent_task_id": "main",
+  "usage": {
+    "model_calls": 17,
+    "tool_calls": 33,
+    "tokens": 252117,
+    "compactions": 2,
+    "search_rounds": 0,
+    "embed_calls": 0,
+    "runs": 1
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "report": "## Ingestion Report: new_files → corpus\n\n### Files organized (4 total)\n\n| Source file | Destination | Topic folder | document_id |\n|---|---|---|---|\n| new_files/checkpoint_postmortem_2026-11.md | data/checkpointing/checkpoint_postmortem_2026-11.md | checkpointing | doc-fa60f02bad |\n| new_files/lecture07_query_processing.md | data/search/lecture07_query_processing.md | search | doc-5c280cfcbe |\n| new_files/lecture08_vector_search.md | data/search/lecture08_vector_search.md | search | doc-88f8ab4532 |\n| new_files/meeting_2026-11-13_retro.md | data/meetings/meeting_2026-11-13_retro.md | meetings | doc-86e845f2dd |\n\n### Classification decisions\n- **checkpoint_postmortem_2026-11.md** → `data/checkpointing/`: content is entirely about checkpoint restore failure, incremental checkpoints, durable queues, SQLite backends, and error ERR-CKPT-5120. Reused existing `data/checkpointing/` folder.\n- **lecture07_query_processing.md** → `data/search/`: NLP & IR lecture on query parsing, expansion, spelling correction, phrase/proximity queries. Reused existing `data/search/` folder.\n- **lecture08_vector_search.md** → `data/search/`: Lecture on vector search (BM25, HNSW, dense retrieval, hybrid retrieval, evaluation). Reused existing `data/search/` folder.\n- **meeting_2026-11-13_retro.md** → `data/meetings/`: Retrospective meeting notes with attendees, what went well, improvements, and actions. Reused existing `data/meetings/` folder.\n\n### Structure decisions (examples)\n1. **checkpoint_postmortem**: Sectioned by the document's own H2 headings (Overview, What is saved, Restore procedure, Consistency, Storage backends, Operations, Troubleshooting), plus a title/intro section covering lines 1-4. All 52 lines covered across 8 sections.\n2. **lecture07_query_processing**: Sectioned by H2 headings (Query parsing, Query expansion, Spelling correction, Phrase and proximity queries), plus a title/header section. All 15 lines covered across 5 sections.\n3. **lecture08_vector_search**: Sectioned by H2 headings (Motivation, Indexing, Query processing, Scoring, Vector retrieval, Evaluation, Practical advice), plus a title/intro section. All 51 lines covered across 8 sections.\n4. **meeting_retro**: Sectioned by H2 headings (What went well, What to improve, Actions), plus a header/attendees section. All 14 lines covered across 4 sections.\n\n### Elasticsearch indexing\nAll 4 documents indexed successfully: L0 (1 record each), L1 (1 record each), L2 fragments (8 + 5 + 8 + 4 = 25 total fragments). No errors. `ingest_status` confirms 0 files left in source, 0 todo documents.\n\n### Ambiguities\nNone — all four files were clearly classifiable by content into existing topic folders.",
+  "ingest": {
+    "source_folder": "new_files",
+    "files_left_in_source": [],
+    "batch_documents": 4,
+    "done": 4,
+    "empty": 0,
+    "documents": [
+      {
+        "document_id": "doc-fa60f02bad",
+        "path": "data/checkpointing/checkpoint_postmortem_2026-11.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 8
+      },
+      {
+        "document_id": "doc-86e845f2dd",
+        "path": "data/meetings/meeting_2026-11-13_retro.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 4
+      },
+      {
+        "document_id": "doc-5c280cfcbe",
+        "path": "data/search/lecture07_query_processing.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 5
+      },
+      {
+        "document_id": "doc-88f8ab4532",
+        "path": "data/search/lecture08_vector_search.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 8
+      }
+    ]
+  },
+  "es_counts": {
+    "l0": 47,
+    "l1": 47,
+    "l2": 341
+  },
+  "task_id": "ingest-new-files",
+  "kind": "ingest",
+  "parent_task_id": null,
+  "usage": {
+    "model_calls": 10,
+    "tool_calls": 30,
+    "tokens": 127281,
+    "compactions": 0,
+    "search_rounds": 0,
+    "embed_calls": 0,
+    "runs": 1
+  }
+}

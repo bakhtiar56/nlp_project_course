@@ -1,0 +1,251 @@
+{
+  ok: true
+  tool: search_document
+  query: Limitation:
+  scope: data/search/search_systems_handbook.md
+  total_hits: 540
+  offset: 0
+  hits: [40 items]
+    [0]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 1
+      line: 17
+      snippet: Limitation: Phrase queries need positional data that triples index size. Operators reported this in incident review IR-448 and the mitigation adopted was to monitor merge throughput.
+    [1]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 2
+      line: 34
+      snippet: Limitation: Posting lists for frequent terms dominate disk reads. Operators reported this in incident review IR-937 and the mitigation adopted was to monitor merge throughput.
+    [2]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 3
+      line: 53
+      snippet: Limitation: Updates require segment merges that cause write amplification. Operators reported this in incident review IR-623 and the mitigation adopted was to cap the configuration.
+    [3]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 4
+      line: 72
+      snippet: Limitation: Phrase queries need positional data that triples index size. Operators reported this in incident review IR-875 and the mitigation adopted was to schedule periodic rebuilds.
+    [4]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 5
+      line: 89
+      snippet: Limitation: Phrase queries need positional data that triples index size. Operators reported this in incident review IR-926 and the mitigation adopted was to add a regression test.
+    [5]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 6
+      line: 104
+      snippet: Limitation: Updates require segment merges that cause write amplification. Operators reported this in incident review IR-738 and the mitigation adopted was to schedule periodic rebuilds.
+    [6]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 7
+      line: 119
+      snippet: Limitation: Updates require segment merges that cause write amplification. Operators reported this in incident review IR-645 and the mitigation adopted was to cap the configuration.
+    [7]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 8
+      line: 138
+      snippet: Limitation: Phrase queries need positional data that triples index size. Operators reported this in incident review IR-869 and the mitigation adopted was to document the behaviour in the runbook.
+    [8]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 9
+      line: 155
+      snippet: Limitation: Posting lists for frequent terms dominate disk reads. Operators reported this in incident review IR-340 and the mitigation adopted was to monitor merge throughput.
+    [9]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 10
+      line: 174
+      snippet: Limitation: Phrase queries need positional data that triples index size. Operators reported this in incident review IR-120 and the mitigation adopted was to document the behaviour in the runbook.
+    [10]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 11
+      line: 189
+      snippet: Limitation: Posting lists for frequent terms dominate disk reads. Operators reported this in incident review IR-287 and the mitigation adopted was to document the behaviour in the runbook.
+    [11]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 12
+      line: 206
+      snippet: Limitation: Phrase queries need positional data that triples index size. Operators reported this in incident review IR-348 and the mitigation adopted was to cap the configuration.
+    [12]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 13
+      line: 225
+      snippet: Limitation: Posting lists for frequent terms dominate disk reads. Operators reported this in incident review IR-406 and the mitigation adopted was to schedule periodic rebuilds.
+    [13]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 14
+      line: 240
+      snippet: Limitation: Phrase queries need positional data that triples index size. Operators reported this in incident review IR-706 and the mitigation adopted was to add a regression test.
+    [14]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 15
+      line: 259
+      snippet: Limitation: Updates require segment merges that cause write amplification. Operators reported this in incident review IR-596 and the mitigation adopted was to monitor merge throughput.
+    [15]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 16
+      line: 274
+      snippet: Limitation: Updates require segment merges that cause write amplification. Operators reported this in incident review IR-618 and the mitigation adopted was to document the behaviour in the runbook.
+    [16]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 17
+      line: 293
+      snippet: Limitation: Phrase queries need positional data that triples index size. Operators reported this in incident review IR-510 and the mitigation adopted was to cap the configuration.
+    [17]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 18
+      line: 310
+      snippet: Limitation: Posting lists for frequent terms dominate disk reads. Operators reported this in incident review IR-875 and the mitigation adopted was to add a regression test.
+    [18]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 19
+      line: 325
+      snippet: Limitation: Posting lists for frequent terms dominate disk reads. Operators reported this in incident review IR-681 and the mitigation adopted was to cap the configuration.
+    [19]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 20
+      line: 342
+      snippet: Limitation: Updates require segment merges that cause write amplification. Operators reported this in incident review IR-983 and the mitigation adopted was to monitor merge throughput.
+    [20]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 21
+      line: 359
+      snippet: Limitation: Posting lists for frequent terms dominate disk reads. Operators reported this in incident review IR-672 and the mitigation adopted was to schedule periodic rebuilds.
+    [21]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 22
+      line: 378
+      snippet: Limitation: Updates require segment merges that cause write amplification. Operators reported this in incident review IR-796 and the mitigation adopted was to cap the configuration.
+    [22]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 23
+      line: 395
+      snippet: Limitation: Posting lists for frequent terms dominate disk reads. Operators reported this in incident review IR-648 and the mitigation adopted was to cap the configuration.
+    [23]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 24
+      line: 410
+      snippet: Limitation: Phrase queries need positional data that triples index size. Operators reported this in incident review IR-749 and the mitigation adopted was to schedule periodic rebuilds.
+    [24]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 25
+      line: 427
+      snippet: Limitation: Updates require segment merges that cause write amplification. Operators reported this in incident review IR-403 and the mitigation adopted was to monitor merge throughput.
+    [25]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 26
+      line: 442
+      snippet: Limitation: Phrase queries need positional data that triples index size. Operators reported this in incident review IR-977 and the mitigation adopted was to schedule periodic rebuilds.
+    [26]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 27
+      line: 459
+      snippet: Limitation: Phrase queries need positional data that triples index size. Operators reported this in incident review IR-576 and the mitigation adopted was to add a regression test.
+    [27]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 28
+      line: 478
+      snippet: Limitation: Phrase queries need positional data that triples index size. Operators reported this in incident review IR-962 and the mitigation adopted was to document the behaviour in the runbook.
+    [28]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 29
+      line: 495
+      snippet: Limitation: Phrase queries need positional data that triples index size. Operators reported this in incident review IR-750 and the mitigation adopted was to document the behaviour in the runbook.
+    [29]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 30
+      line: 510
+      snippet: Limitation: Phrase queries need positional data that triples index size. Operators reported this in incident review IR-771 and the mitigation adopted was to add a regression test.
+    [30]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 31
+      line: 527
+      snippet: Limitation: Phrase queries need positional data that triples index size. Operators reported this in incident review IR-358 and the mitigation adopted was to add a regression test.
+    [31]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 32
+      line: 547
+      snippet: Limitation: Synonym expansion at index time requires full reindexing. Operators reported this in incident review IR-723 and the mitigation adopted was to schedule periodic rebuilds.
+    [32]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 33
+      line: 564
+      snippet: Limitation: Aggressive stemming conflates unrelated words. Operators reported this in incident review IR-318 and the mitigation adopted was to schedule periodic rebuilds.
+    [33]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 34
+      line: 581
+      snippet: Limitation: Synonym expansion at index time requires full reindexing. Operators reported this in incident review IR-273 and the mitigation adopted was to cap the configuration.
+    [34]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 35
+      line: 598
+      snippet: Limitation: Aggressive stemming conflates unrelated words. Operators reported this in incident review IR-341 and the mitigation adopted was to add a regression test.
+    [35]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 36
+      line: 615
+      snippet: Limitation: CJK text needs dictionary segmentation that misses new terms. Operators reported this in incident review IR-254 and the mitigation adopted was to cap the configuration.
+    [36]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 37
+      line: 630
+      snippet: Limitation: Aggressive stemming conflates unrelated words. Operators reported this in incident review IR-559 and the mitigation adopted was to cap the configuration.
+    [37]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 38
+      line: 647
+      snippet: Limitation: CJK text needs dictionary segmentation that misses new terms. Operators reported this in incident review IR-886 and the mitigation adopted was to document the behaviour in the runbook.
+    [38]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 39
+      line: 666
+      snippet: Limitation: CJK text needs dictionary segmentation that misses new terms. Operators reported this in incident review IR-444 and the mitigation adopted was to cap the configuration.
+    [39]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 40
+      line: 683
+      snippet: Limitation: Synonym expansion at index time requires full reindexing. Operators reported this in incident review IR-493 and the mitigation adopted was to schedule periodic rebuilds.
+  more: 500
+  hits_per_document:
+    data/search/search_systems_handbook.md: 540

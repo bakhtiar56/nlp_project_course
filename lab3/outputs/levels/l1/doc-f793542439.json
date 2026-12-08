@@ -1,0 +1,125 @@
+{
+  "document_id": "doc-f793542439",
+  "path": "data/checkpointing/tern_snapshot_library.md",
+  "folder": "checkpointing",
+  "title": "Tern snapshot library",
+  "description": "Study notes on tern snapshot library covering checkpointing concepts including overview, what is saved, restore procedure, consistency, storage backends, operations, and troubleshooting.",
+  "summary": "Study notes on the Tern snapshot library covering checkpoints, what is saved, restore procedure, consistency, storage backends, operations, and troubleshooting. The document explains how checkpoints capture enough state to restart a computation without repeating completed work, and discusses incremental checkpoints, atomic writes, retention policies, and recovery procedures.",
+  "keywords": [
+    "checkpointing",
+    "snapshot",
+    "tern",
+    "recovery",
+    "storage backends"
+  ],
+  "content_hash": "sha256:f793542439d5c5e603dad76ab454b5ecff03d1b20574e671d0292d179981b79b",
+  "n_lines": 43,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-f793542439#s01",
+      "title": "Title and intro",
+      "start_line": 1,
+      "end_line": 4,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-f793542439#f001"
+      ]
+    },
+    {
+      "section_id": "doc-f793542439#s02",
+      "title": "Overview",
+      "start_line": 5,
+      "end_line": 10,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-f793542439#f002"
+      ]
+    },
+    {
+      "section_id": "doc-f793542439#s03",
+      "title": "What is saved",
+      "start_line": 11,
+      "end_line": 15,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-f793542439#f003"
+      ]
+    },
+    {
+      "section_id": "doc-f793542439#s04",
+      "title": "Restore procedure",
+      "start_line": 16,
+      "end_line": 21,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-f793542439#f004"
+      ]
+    },
+    {
+      "section_id": "doc-f793542439#s05",
+      "title": "Consistency",
+      "start_line": 22,
+      "end_line": 27,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-f793542439#f005"
+      ]
+    },
+    {
+      "section_id": "doc-f793542439#s06",
+      "title": "Storage backends",
+      "start_line": 28,
+      "end_line": 32,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-f793542439#f006"
+      ]
+    },
+    {
+      "section_id": "doc-f793542439#s07",
+      "title": "Operations",
+      "start_line": 33,
+      "end_line": 38,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-f793542439#f007"
+      ]
+    },
+    {
+      "section_id": "doc-f793542439#s08",
+      "title": "Troubleshooting",
+      "start_line": 39,
+      "end_line": 43,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-f793542439#f008"
+      ]
+    }
+  ],
+  "n_fragments": 8,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 8,
+    "sections_chosen": 8
+  },
+  "built_at": "2026-12-02T15:10:18+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

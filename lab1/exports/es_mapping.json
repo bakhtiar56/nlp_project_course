@@ -1,0 +1,56 @@
+{
+  "mappings": {
+    "dynamic": "strict",
+    "properties": {
+      "category": {
+        "type": "keyword"
+      },
+      "content_hash": {
+        "type": "keyword"
+      },
+      "current_path": {
+        "type": "keyword",
+        "fields": {
+          "text": {
+            "type": "text"
+          }
+        }
+      },
+      "document_id": {
+        "type": "keyword"
+      },
+      "end_line": {
+        "type": "integer"
+      },
+      "excerpt_id": {
+        "type": "keyword"
+      },
+      "indexed_at": {
+        "type": "date"
+      },
+      "start_line": {
+        "type": "integer"
+      },
+      "summary": {
+        "type": "text",
+        "analyzer": "english"
+      },
+      "tags": {
+        "type": "keyword"
+      },
+      "text": {
+        "type": "text",
+        "analyzer": "english"
+      },
+      "title": {
+        "type": "text",
+        "fields": {
+          "raw": {
+            "type": "keyword"
+          }
+        },
+        "analyzer": "english"
+      }
+    }
+  }
+}

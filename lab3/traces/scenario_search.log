@@ -1,0 +1,173 @@
+
+>>> What does error ERR-CKPT-4471 mean?
+[main] run 1: started
+  → search_grep, search_fulltext
+  → l2_read
+  agent: Error **ERR-CKPT-4471** means the stored checkpoint was written by a newer schema version than the running worker. To resolve it, upgrade the worker or run the migration tool before resuming.
+
+Sources:
+- doc-09724d9b05 doc-09724d9b05#f008 L50
+[main] turn finished (idle, waiting for the next user message)
+
+>>> And what should an operator do about it?
+[main] run 2: resumed with 7 checkpointed messages
+  agent: The operator should either **upgrade the worker** to a version that supports the checkpoint's schema, or **run the migration tool** before resuming.
+
+Sources:
+- doc-09724d9b05 doc-09724d9b05#f008 L50
+[main] turn finished (idle, waiting for the next user message)
+
+>>> Do confirmed writes persist if the machine unexpectedly shuts down?
+[main] run 3: resumed with 9 checkpointed messages
+  → search_fulltext, search_vector
+  → l2_read, search_grep
+  agent: Yes. According to the Marlin Log Store design, the journal is flushed to stable media before a write is acknowledged, so acknowledged (confirmed) writes survive a sudden loss of power.
+
+Sources:
+- doc-283b77b79a doc-283b77b79a#f003 L16
+[main] turn finished (idle, waiting for the next user message)
+
+>>> Under which license is Kestrel KV released?
+[main] run 4: resumed with 17 checkpointed messages
+  → search_fulltext, search_grep
+  → search_grep, search_vector
+  → search_grep, search_fulltext
+  agent: I searched the entire corpus for any mention of a license for Kestrel KV (including "license", "licence", "Apache", "MIT", "GPL", "BSD", and "released under"), but found no results. The Kestrel KV architecture notes and operations manual describe its design and operations but do not state a license.…[+112 chars]
+[main] turn finished (idle, waiting for the next user message)
+
+>>> What caused the outage with error ERR-CKPT-5120?
+[main] run 5: resumed with 28 checkpointed messages
+  → l2_read
+  agent: The outage was caused by **ERR-CKPT-5120**, which occurred when a checkpoint's parent pointer referenced a pruned snapshot. As a result, restores now verify the parent chain before loading.
+
+Sources:
+- doc-fa60f02bad doc-fa60f02bad#f008 L52
+[main] turn finished (idle, waiting for the next user message)
+
+>>> For a demo of the search tools: find what the corpus says about hybrid search and RFC-0042 using full-text, grep and vector search, each on L1 and on L2, then open the best L2 fragment and answer with citations.
+[main] run 6: resumed with 32 checkpointed messages
+  → search_fulltext, search_fulltext, search_grep, search_grep, search_vector, search_vector
+  → search_grep, search_grep, l2_read
+  agent: Here is what the corpus says about hybrid search and RFC-0042, found using each search method on both levels:
+
+**Full-text (BM25)**
+- L1: Top hit is `doc-d778716962` — "RFC-0042: hybrid search for the course portal" — plus `doc-25f1014c4f` (Search note) and `doc-3a82fc9deb` (Semantic search project …[+1400 chars]
+[main] turn finished (idle, waiting for the next user message)
+
+>>> Investigate checkpoint approaches in this corpus, compare their limitations and cite evidence.
+[main] run 7: resumed with 45 checkpointed messages
+  → delegate_deep_search
+  agent: I've started a deep-search investigation into checkpoint approaches across the corpus. The task is running in the background with ID **main-deep01**.
+
+I'll check on its progress and report back once it's finished. You can also ask me to check the status at any time.
+[main] turn finished (idle, waiting for the next user message)
+
+>>> While that runs: what happens when the leader of a Raft cluster disappears?
+[main] run 8: resumed with 49 checkpointed messages
+  → search_fulltext, search_grep, search_vector
+  → delegate_deep_search
+  agent: I've started a deep-search investigation into checkpoint approaches across the corpus. The task is running in the background with ID **main-deep01**.
+
+I'll check on its progress and report back once it's finished. You can also ask me to check the status at any time.
+  → search_fulltext, search_grep, search_vector
+  → l2_read
+  agent: When the leader of a Raft cluster disappears, the remaining followers stop hearing its heartbeats and elect a successor within roughly two heartbeat intervals, so the cluster keeps serving requests.
+
+**Source:** `data/distributed/raft_consensus_lecture.md`, section "Elections" — "When the current le…[+271 chars]
+[main] turn finished (idle, waiting for the next user message)
+
+>>> Is the checkpoint investigation finished yet?
+[main] run 9: resumed with 12 checkpointed messages
+  → subtask_status
+  agent: The checkpoint investigation is still running (task `main-deep01`). It has gathered 8 pieces of evidence so far but hasn't finished yet. I'll check again shortly — you can also ask me to check at any time.
+[main] turn finished (idle, waiting for the next user message)
+
+>>> Summarize the result of the checkpoint investigation with its sources.
+[main] run 10: resumed with 16 checkpointed messages
+  → subtask_result
+  → l2_read
+  → subtask_result
+  → l1_open
+  → l1_open, l1_open, l1_open, l1_open
+  → l2_read, l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read, l2_read
+  → record_evidence
+  agent: I now have comprehensive L2 evidence from all four checkpoint documents plus the Raft lecture. Here is my analysis and comparison of checkpoint approaches across the corpus.
+
+---
+
+## Checkpoint Approach Comparison
+
+### Overview of Approaches Covered
+
+| Document | Approach / System | Key Citation |
+|…[+8868 chars]
+[main] turn finished (idle, waiting for the next user message)
+
+>>> Read every storage document and list all limitations with sources.
+[main] run 11: resumed with 24 checkpointed messages
+  → l0_list
+  → l1_open, l1_open, l1_open, l1_open, l1_open, l1_open, l1_open
+  → l1_open, l1_open, l1_open, l1_open, l1_open, l1_open, l1_open
+  → l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read
+  → record_evidence
+  → l2_read
+  → l2_read
+  → l2_read
+  → l2_read
+  → search_grep, search_fulltext
+  → delegate_deep_search
+  → subtask_status
+  → subtask_status
+  → subtask_status
+  → subtask_status
+  → subtask_result
+  → read_artifact
+  → read_artifact
+  agent: I now have complete results from the deep search task. Here is the comprehensive compilation of all limitations across the 7 storage documents:
+
+---
+
+## Storage Engine Limitations — Complete Inventory
+
+All 7 documents in `data/storage/` were searched. **16 limitations** were found (15 with formal `L…[+4624 chars]
+[main] turn finished (idle, waiting for the next user message)
+
+>>> Meanwhile, what does Project Heron use to persist agent state, and what happens if a worker crashes mid-step?
+[main] run 12: resumed with 59 checkpointed messages
+  → search_fulltext, search_vector, search_grep
+  → read_artifact
+  agent: I now have complete results from the deep search task. Here is the comprehensive compilation of all limitations across the 7 storage documents:
+
+---
+
+## Storage Engine Limitations — Complete Inventory
+
+All 7 documents in `data/storage/` were searched. **16 limitations** were found (15 with formal `L…[+4624 chars]
+  → search_fulltext, search_vector, search_grep
+  → l2_read, l2_read, l2_read, l2_read
+  agent: Based on the Project Heron overview document, here are the answers:
+
+## Agent State Persistence
+
+Project Heron persists agent state using two components:
+
+1. **Tern snapshot library** — used to persist agent state itself.
+2. **Marlin** — used to store the write-ahead log.
+
+Checkpoints are stored in …[+1333 chars]
+[main] turn finished (idle, waiting for the next user message)
+
+>>> Give me the complete list of storage limitations from the exhaustive search, with sources and coverage.
+[main] run 13: resumed with 15 checkpointed messages
+  agent: Here is the complete list of storage engine limitations found across all 7 documents in `data/storage/`. This was compiled from a deep search that read every storage document (all 7 were L1-opened; all fragments of the B-tree document were L2-read).
+
+## Complete Storage Limitations Inventory
+
+**Scop…[+5302 chars]
+[main] turn finished (idle, waiting for the next user message)

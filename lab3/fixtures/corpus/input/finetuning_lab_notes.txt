@@ -1,0 +1,43 @@
+FINE-TUNING LAB NOTES
+
+Study notes on fine-tuning lab notes.
+
+Introduction:
+Prompt templates fix the instructions so that outputs are easier to parse. Agents alternate between reasoning steps and tool calls until they can answer.
+Embeddings map text to dense vectors whose distances reflect semantic similarity. Beam search keeps several candidate sequences while greedy decoding keeps only one.
+Evaluation on a held-out split estimates how the model generalizes. Tokenizers split text into subword units so that rare words are still representable.
+Fine-tuning adapts a pretrained model to a task with a smaller labelled dataset. The transformer block combines multi-head attention, a feed-forward layer and residual connections.
+Retrieval-augmented generation supplies retrieved passages as additional context. Learning-rate warmup avoids unstable updates at the start of training.
+
+Architecture:
+The transformer block combines multi-head attention, a feed-forward layer and residual connections. Retrieval-augmented generation supplies retrieved passages as additional context.
+Self-attention lets every token attend to every other token in the sequence. Prompt templates fix the instructions so that outputs are easier to parse.
+Learning-rate warmup avoids unstable updates at the start of training. Agents alternate between reasoning steps and tool calls until they can answer.
+Beam search keeps several candidate sequences while greedy decoding keeps only one. Tokenizers split text into subword units so that rare words are still representable.
+Fine-tuning adapts a pretrained model to a task with a smaller labelled dataset. Embeddings map text to dense vectors whose distances reflect semantic similarity.
+Evaluation on a held-out split estimates how the model generalizes. The context window limits how many tokens a model can process in one call.
+
+Training:
+Beam search keeps several candidate sequences while greedy decoding keeps only one. Embeddings map text to dense vectors whose distances reflect semantic similarity.
+Learning-rate warmup avoids unstable updates at the start of training. The context window limits how many tokens a model can process in one call.
+Retrieval-augmented generation supplies retrieved passages as additional context. Fine-tuning adapts a pretrained model to a task with a smaller labelled dataset.
+Evaluation on a held-out split estimates how the model generalizes. Tokenizers split text into subword units so that rare words are still representable.
+Self-attention lets every token attend to every other token in the sequence. Agents alternate between reasoning steps and tool calls until they can answer.
+
+Inference:
+Agents alternate between reasoning steps and tool calls until they can answer. Embeddings map text to dense vectors whose distances reflect semantic similarity.
+Retrieval-augmented generation supplies retrieved passages as additional context. Learning-rate warmup avoids unstable updates at the start of training.
+Fine-tuning adapts a pretrained model to a task with a smaller labelled dataset. The context window limits how many tokens a model can process in one call.
+Self-attention lets every token attend to every other token in the sequence. Tokenizers split text into subword units so that rare words are still representable.
+The transformer block combines multi-head attention, a feed-forward layer and residual connections. Beam search keeps several candidate sequences while greedy decoding keeps only one.
+
+Evaluation:
+Evaluation on a held-out split estimates how the model generalizes. Beam search keeps several candidate sequences while greedy decoding keeps only one.
+The transformer block combines multi-head attention, a feed-forward layer and residual connections. Prompt templates fix the instructions so that outputs are easier to parse.
+Agents alternate between reasoning steps and tool calls until they can answer. Self-attention lets every token attend to every other token in the sequence.
+
+Exercises:
+Embeddings map text to dense vectors whose distances reflect semantic similarity. Agents alternate between reasoning steps and tool calls until they can answer.
+The context window limits how many tokens a model can process in one call. Evaluation on a held-out split estimates how the model generalizes.
+Learning-rate warmup avoids unstable updates at the start of training. Prompt templates fix the instructions so that outputs are easier to parse.
+Beam search keeps several candidate sequences while greedy decoding keeps only one. Tokenizers split text into subword units so that rare words are still representable.

@@ -1,0 +1,19 @@
+{
+  "write_l1_outcomes": {
+    "unchanged": 47
+  },
+  "es_counts_before": {
+    "l0": 47,
+    "l1": 47,
+    "l2": 341
+  },
+  "es_counts_after": {
+    "l0": 47,
+    "l1": 47,
+    "l2": 341
+  },
+  "l2_ids_identical": true,
+  "embedding_api_calls": 0,
+  "embedding_cache_hits": 388,
+  "verdict": "PASS"
+}

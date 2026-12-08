@@ -1,0 +1,140 @@
+{
+  "document_id": "doc-8f371bcc8e",
+  "path": "data/search/navigational_index_notes.md",
+  "folder": "search",
+  "title": "Notes on navigational indexes",
+  "description": "Notes on navigational indexes covering motivation, indexing, query processing, scoring, vector retrieval, evaluation, and practical advice for information retrieval systems.",
+  "summary": "Notes on navigational indexes cover information retrieval concepts: BM25 scores documents by term frequency, inverse document frequency, and length normalization. Hybrid retrieval combines lexical and vector scores via reciprocal rank fusion. Query expansion adds related terms (may improve recall, hurt precision). Phrase queries need positional postings. Keyword fields serve exact-match search better than embeddings. Inverted indexes map terms to documents. Dense retrieval embeds queries and passages into the same vector space using cosine similarity. HNSW approximate nearest neighbour graphs trade recall for latency. Navigational indexes store document summaries and tables of contents next to passages. Pagination with search-after cursors avoids skipping or repeating results. Analyzers lowercase, tokenize, and stem terms. Chunking improves vector search but loses document-level context. Highlighting returns matching fragments. Evaluation uses judged queries and precision at k.",
+  "keywords": [
+    "navigational index",
+    "BM25",
+    "hybrid retrieval",
+    "reciprocal rank fusion",
+    "query expansion",
+    "phrase queries",
+    "positional postings",
+    "keyword fields",
+    "inverted index",
+    "dense retrieval",
+    "cosine similarity",
+    "HNSW",
+    "approximate nearest neighbour",
+    "pagination",
+    "search-after",
+    "analyzers",
+    "chunking",
+    "highlighting",
+    "evaluation",
+    "precision at k"
+  ],
+  "content_hash": "sha256:8f371bcc8e9d11316507a33c70b8312011d6dbffa11d50eec104c4ce726da9f3",
+  "n_lines": 48,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-8f371bcc8e#s01",
+      "title": "Title and description",
+      "start_line": 1,
+      "end_line": 4,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title and one-line description of the navigational index notes.",
+      "fragment_ids": [
+        "doc-8f371bcc8e#f001"
+      ]
+    },
+    {
+      "section_id": "doc-8f371bcc8e#s02",
+      "title": "Motivation",
+      "start_line": 5,
+      "end_line": 11,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Motivation for navigational indexes: BM25 scoring, hybrid retrieval, query expansion, phrase queries, keyword fields, inverted indexes, evaluation, dense retrieval, pagination, and analyzers.",
+      "fragment_ids": [
+        "doc-8f371bcc8e#f002"
+      ]
+    },
+    {
+      "section_id": "doc-8f371bcc8e#s03",
+      "title": "Indexing",
+      "start_line": 12,
+      "end_line": 17,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Indexing: dense retrieval, HNSW, evaluation, BM25, navigational index structure, pagination, keyword fields, and phrase queries.",
+      "fragment_ids": [
+        "doc-8f371bcc8e#f003"
+      ]
+    },
+    {
+      "section_id": "doc-8f371bcc8e#s04",
+      "title": "Query processing",
+      "start_line": 18,
+      "end_line": 24,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Query processing: keyword fields, analyzers, highlighting, chunking, query expansion, HNSW, phrase queries, BM25, hybrid retrieval, and evaluation.",
+      "fragment_ids": [
+        "doc-8f371bcc8e#f004"
+      ]
+    },
+    {
+      "section_id": "doc-8f371bcc8e#s05",
+      "title": "Scoring",
+      "start_line": 25,
+      "end_line": 30,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Scoring: dense retrieval, phrase queries, BM25, analyzers, HNSW, pagination, inverted indexes, and chunking.",
+      "fragment_ids": [
+        "doc-8f371bcc8e#f005"
+      ]
+    },
+    {
+      "section_id": "doc-8f371bcc8e#s06",
+      "title": "Vector retrieval",
+      "start_line": 31,
+      "end_line": 37,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Vector retrieval: chunking, analyzers, navigational index, evaluation, HNSW, hybrid retrieval, keyword fields, BM25, inverted indexes, dense retrieval, phrase queries, and highlighting.",
+      "fragment_ids": [
+        "doc-8f371bcc8e#f006"
+      ]
+    },
+    {
+      "section_id": "doc-8f371bcc8e#s07",
+      "title": "Evaluation",
+      "start_line": 38,
+      "end_line": 43,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Evaluation: query expansion, HNSW, phrase queries, pagination, keyword fields, and hybrid retrieval using judged queries and precision at k.",
+      "fragment_ids": [
+        "doc-8f371bcc8e#f007"
+      ]
+    },
+    {
+      "section_id": "doc-8f371bcc8e#s08",
+      "title": "Practical advice",
+      "start_line": 44,
+      "end_line": 48,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Practical advice: keyword fields, pagination, navigational index, phrase queries, BM25, HNSW, evaluation, and inverted indexes.",
+      "fragment_ids": [
+        "doc-8f371bcc8e#f008"
+      ]
+    }
+  ],
+  "n_fragments": 8,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 8,
+    "sections_chosen": 8
+  },
+  "built_at": "2026-12-02T15:13:34+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

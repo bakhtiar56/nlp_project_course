@@ -1,0 +1,10 @@
+[mcp_es] index=lab3-excerpts es=http://localhost:9200 workspace=D:\fall26\nlp\lab3\workspace
+created ingestion task ingest-initial for folder input
+[ingest-initial] run 1: started
+  → load_skill
+  → ingest_status, ls, load_skill
+  → inspect_document, inspect_document, inspect_document, inspect_document, inspect_document
+  → cat, cat, cat, cat, cat
+  → move, move, move, move, move
+[ingest-initial] PAUSED: pause requested by user; in-flight call cancelled
+  partial report: reports/ingest-initial/partial_report.md

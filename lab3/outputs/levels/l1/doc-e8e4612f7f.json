@@ -1,0 +1,127 @@
+{
+  "document_id": "doc-e8e4612f7f",
+  "path": "data/search/lecture06_dense_retrieval.md",
+  "folder": "search",
+  "title": "Lecture 6: dense retrieval",
+  "description": "Study notes on dense retrieval covering search concepts including motivation, indexing, query processing, scoring, vector retrieval, evaluation, and practical advice.",
+  "summary": "Study notes on dense retrieval covering motivation, indexing, query processing, scoring, vector retrieval, evaluation, and practical advice. The document explains how dense retrieval embeds queries and passages into the same vector space and compares them by cosine similarity, and discusses related concepts like inverted indexes, analyzers, hybrid retrieval, and approximate nearest neighbour graphs.",
+  "keywords": [
+    "dense retrieval",
+    "search",
+    "indexing",
+    "query processing",
+    "scoring",
+    "vector retrieval",
+    "evaluation"
+  ],
+  "content_hash": "sha256:e8e4612f7fbaa303306186bb22a6162980968ce6ffeb9bf2fc720b3b4694bab3",
+  "n_lines": 46,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-e8e4612f7f#s01",
+      "title": "Title and intro",
+      "start_line": 1,
+      "end_line": 4,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-e8e4612f7f#f001"
+      ]
+    },
+    {
+      "section_id": "doc-e8e4612f7f#s02",
+      "title": "Motivation",
+      "start_line": 5,
+      "end_line": 10,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-e8e4612f7f#f002"
+      ]
+    },
+    {
+      "section_id": "doc-e8e4612f7f#s03",
+      "title": "Indexing",
+      "start_line": 11,
+      "end_line": 15,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-e8e4612f7f#f003"
+      ]
+    },
+    {
+      "section_id": "doc-e8e4612f7f#s04",
+      "title": "Query processing",
+      "start_line": 16,
+      "end_line": 21,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-e8e4612f7f#f004"
+      ]
+    },
+    {
+      "section_id": "doc-e8e4612f7f#s05",
+      "title": "Scoring",
+      "start_line": 22,
+      "end_line": 28,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-e8e4612f7f#f005"
+      ]
+    },
+    {
+      "section_id": "doc-e8e4612f7f#s06",
+      "title": "Vector retrieval",
+      "start_line": 29,
+      "end_line": 35,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-e8e4612f7f#f006"
+      ]
+    },
+    {
+      "section_id": "doc-e8e4612f7f#s07",
+      "title": "Evaluation",
+      "start_line": 36,
+      "end_line": 41,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-e8e4612f7f#f007"
+      ]
+    },
+    {
+      "section_id": "doc-e8e4612f7f#s08",
+      "title": "Practical advice",
+      "start_line": 42,
+      "end_line": 46,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-e8e4612f7f#f008"
+      ]
+    }
+  ],
+  "n_fragments": 8,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 8,
+    "sections_chosen": 8
+  },
+  "built_at": "2026-12-02T15:10:18+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

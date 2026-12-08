@@ -1,0 +1,43 @@
+PARTITION TOLERANCE CASEBOOK
+
+Study notes on partition tolerance casebook.
+
+Model:
+The service retries failed RPCs with exponential backoff and jitter. Membership changes are applied in two phases to avoid two disjoint majorities.
+A replicated log is agreed on by a majority of nodes before an entry is considered committed. Network partitions can leave a minority side that is unable to make progress.
+Log compaction replaces a prefix of the log with a snapshot of the state machine. Hinted handoff stores writes for an unavailable replica and replays them when it returns.
+Idempotency keys let a server recognise a retried request and return the original result. Two-phase commit blocks if the coordinator fails after the prepare phase.
+Linearizable reads must either go through the leader or use a lease that bounds clock drift. Quorum reads and writes guarantee overlap when R + W is greater than N.
+
+Replication:
+Heartbeats from the leader reset the election timers on the followers. Network partitions can leave a minority side that is unable to make progress.
+Idempotency keys let a server recognise a retried request and return the original result. Vector clocks detect concurrent updates that need to be reconciled.
+Linearizable reads must either go through the leader or use a lease that bounds clock drift. Log compaction replaces a prefix of the log with a snapshot of the state machine.
+The service retries failed RPCs with exponential backoff and jitter. A replicated log is agreed on by a majority of nodes before an entry is considered committed.
+Quorum reads and writes guarantee overlap when R + W is greater than N. Membership changes are applied in two phases to avoid two disjoint majorities.
+Hinted handoff stores writes for an unavailable replica and replays them when it returns. Two-phase commit blocks if the coordinator fails after the prepare phase.
+
+Elections:
+Two-phase commit blocks if the coordinator fails after the prepare phase. Log compaction replaces a prefix of the log with a snapshot of the state machine.
+Vector clocks detect concurrent updates that need to be reconciled. Hinted handoff stores writes for an unavailable replica and replays them when it returns.
+Linearizable reads must either go through the leader or use a lease that bounds clock drift. Network partitions can leave a minority side that is unable to make progress.
+The service retries failed RPCs with exponential backoff and jitter. A replicated log is agreed on by a majority of nodes before an entry is considered committed.
+Idempotency keys let a server recognise a retried request and return the original result. Membership changes are applied in two phases to avoid two disjoint majorities.
+Quorum reads and writes guarantee overlap when R + W is greater than N. Heartbeats from the leader reset the election timers on the followers.
+
+Partitions:
+Two-phase commit blocks if the coordinator fails after the prepare phase. A replicated log is agreed on by a majority of nodes before an entry is considered committed.
+Log compaction replaces a prefix of the log with a snapshot of the state machine. Vector clocks detect concurrent updates that need to be reconciled.
+Hinted handoff stores writes for an unavailable replica and replays them when it returns. Linearizable reads must either go through the leader or use a lease that bounds clock drift.
+
+Client semantics:
+Heartbeats from the leader reset the election timers on the followers. Vector clocks detect concurrent updates that need to be reconciled.
+A replicated log is agreed on by a majority of nodes before an entry is considered committed. Log compaction replaces a prefix of the log with a snapshot of the state machine.
+Network partitions can leave a minority side that is unable to make progress. Linearizable reads must either go through the leader or use a lease that bounds clock drift.
+Two-phase commit blocks if the coordinator fails after the prepare phase. The service retries failed RPCs with exponential backoff and jitter.
+
+Operations:
+Two-phase commit blocks if the coordinator fails after the prepare phase. A replicated log is agreed on by a majority of nodes before an entry is considered committed.
+Network partitions can leave a minority side that is unable to make progress. Heartbeats from the leader reset the election timers on the followers.
+The service retries failed RPCs with exponential backoff and jitter. Vector clocks detect concurrent updates that need to be reconciled.
+Hinted handoff stores writes for an unavailable replica and replays them when it returns. Linearizable reads must either go through the leader or use a lease that bounds clock drift.

@@ -1,0 +1,13 @@
+{
+  "working_context_limit": 64000,
+  "max_total_tokens": 6000000,
+  "max_model_calls": 220,
+  "max_tool_calls": 1200,
+  "max_wall_seconds": 14400,
+  "max_tool_result_tokens": 3000,
+  "max_step_tool_tokens": 9000,
+  "reads_without_progress_notice": 40,
+  "reads_without_progress_block": 70,
+  "reads_without_progress_stop": 120,
+  "output_reservation": 8192
+}

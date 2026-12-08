@@ -1,0 +1,2 @@
+PASS 253  FAIL 0
+catalog: 16 docs, categories ['courses', 'instructions', 'meetings', 'projects', 'search', 'unsorted']; index: 12 excerpts, 5 documents

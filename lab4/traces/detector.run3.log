@@ -1,0 +1,3 @@
+[detector] started ingest-9b6d46-bf88eb1e9f9 (restart recovery)
+[detector] watching D:\fall26\nlp\lab4\workspace\input every 5.0s (stable after 2 scans)
+[detector] raft_notes_copy.md: duplicate of doc-5e531cfb51 -> inbox/_duplicates (not re-ingested)

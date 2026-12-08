@@ -1,0 +1,23 @@
+{
+  ok: true
+  tool: read_lines
+  path: data/search/search_systems_handbook.md
+  document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+  content_hash: sha256:4dba6fe136c923eca8b2fb5088871e4becc31ed868f69d4970455b3617b4489c
+  lines: [2 items]
+    [0]: 4801
+    [1]: 4808
+  pages: [2 items]
+    [0]: 280
+    [1]: 280
+  line_count: 9251
+  text: |
+    4801| ## Chapter 10: Query understanding
+    4802| 
+    4803| ### 10.1 Query understanding — query rewriting with session context
+    4804| 
+    4805| This section examines how the query parser handles spelling correction with edit-distance candidates. In the Kestrel deployment the team documented the approach in design note DN-280-1, which describes the trade-off between correction precision and classification accuracy and records the decision taken after review.
+    4806| 
+    4807| Experiment E-280-14 measured rewrite rate on Harbor-Code. The baseline reached 0.562 and the variant using spelling correction with edit-distance candidates reached 0.67 (+0.108), averaged over 3 runs with 1000 judged queries. The authors note that the difference was statistically significant at p < 0.05.
+    4808| 
+  more: true

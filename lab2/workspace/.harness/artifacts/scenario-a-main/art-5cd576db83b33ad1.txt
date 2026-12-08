@@ -1,0 +1,316 @@
+{
+  ok: true
+  tool: list_evidence
+  total: 72
+  offset: 0
+  evidence: [40 items]
+    [0]:
+      evidence_id: E001
+      kind: fact
+      claim: Ch9 experiment E-249-99 inter-annotator agreement Saffron-News baseline 0.423 variant 0.496 (+0.073) significant p<0.05 1000 judged queries
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 249
+      start_line: 4277
+      end_line: 4277
+      pinned: 1
+    [1]:
+      evidence_id: E002
+      kind: fact
+      claim: Ch10 experiment E-280-14 rewrite rate Harbor-Code baseline 0.562 variant 0.67 (+0.108) significant p<0.05 1000 judged queries
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 280
+      start_line: 4807
+      end_line: 4807
+      pinned: 1
+    [2]:
+      evidence_id: E003
+      kind: fact
+      claim: Ch11 experiment E-311-95 memory per entry Tundra-Legal baseline 0.627 variant 0.613 (-0.014) not significant p<0.05 1850 judged queries
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 311
+      start_line: 5339
+      end_line: 5339
+      pinned: 1
+    [3]:
+      evidence_id: E004
+      kind: fact
+      claim: Ch12 experiment E-342-11 query fan-out Orchid-QA baseline 0.81 variant 0.777 (-0.033) significant p<0.05 1850 judged queries
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 342
+      start_line: 5867
+      end_line: 5867
+      pinned: 1
+    [4]:
+      evidence_id: E005
+      kind: fact
+      claim: Ch13 experiment E-373-54 conflict rate Basalt-Web baseline 0.56 variant 0.619 (+0.059) significant p<0.05 1850 judged queries
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 373
+      start_line: 6397
+      end_line: 6397
+      pinned: 1
+    [5]:
+      evidence_id: E006
+      kind: fact
+      claim: Ch14 experiment E-404-69 context tokens Tundra-Legal baseline 0.306 variant 0.258 (-0.048) significant p<0.05 200 judged queries
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 404
+      start_line: 6917
+      end_line: 6917
+      pinned: 1
+    [6]:
+      evidence_id: E007
+      kind: fact
+      claim: Ch15 experiment E-435-48 context tokens Orchid-QA baseline 0.936 variant 0.896 (-0.04) significant p<0.05 1000 judged queries
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 435
+      start_line: 7445
+      end_line: 7445
+      pinned: 1
+    [7]:
+      evidence_id: E008
+      kind: fact
+      claim: Ch16 experiment E-466-85 audit volume Basalt-Web baseline 0.908 variant 0.923 (+0.015) not significant p<0.05 1850 judged queries
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 466
+      start_line: 7965
+      end_line: 7965
+      pinned: 1
+    [8]:
+      evidence_id: E009
+      kind: fact
+      claim: Ch17 experiment E-497-51 cost per thousand queries Quill-Support baseline 0.533 variant 0.541 (+0.008) not significant p<0.05 500 judged queries
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 497
+      start_line: 8499
+      end_line: 8499
+      pinned: 1
+    [9]:
+      evidence_id: E010
+      kind: fact
+      claim: Ch18 experiment E-528-22 release cadence Harbor-Code baseline 0.524 variant 0.51 (-0.014) not significant p<0.05 200 judged queries
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 528
+      start_line: 9035
+      end_line: 9035
+      pinned: 1
+    [10]:
+      evidence_id: E011
+      kind: limitation
+      claim: Ch9 limitation: Click metrics confound position and relevance; mitigation was periodic rebuilds (incident review IR-309).
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 249
+      start_line: 4281
+      end_line: 4281
+      pinned: 1
+    [11]:
+      evidence_id: E012
+      kind: limitation
+      claim: Ch11 limitation: Semantic caches can return answers for a different question; mitigation was to cap the configuration (incident review IR-955).
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 311
+      start_line: 5343
+      end_line: 5343
+      pinned: 1
+    [12]:
+      evidence_id: E013
+      kind: limitation
+      claim: Ch15 limitation: Unbounded histories exceed the model context window; mitigation was to document behaviour in the runbook (incident review IR-733).
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 435
+      start_line: 7449
+      end_line: 7449
+      pinned: 1
+    [13]:
+      evidence_id: E014
+      kind: limitation
+      claim: Ch10 limitation: Over-correction rewrites rare but valid terms; mitigation was to cap the configuration (incident review IR-542).
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 280
+      start_line: 4813
+      end_line: 4813
+      pinned: 1
+    [14]:
+      evidence_id: E015
+      kind: limitation
+      claim: Ch12 limitation: Too many small shards waste heap and file handles; mitigation was to cap the configuration (incident review IR-250).
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 342
+      start_line: 5873
+      end_line: 5873
+      pinned: 1
+    [15]:
+      evidence_id: E016
+      kind: limitation
+      claim: Ch13 limitation: Out-of-order events overwrite newer versions; mitigation was to monitor conflict rate (incident review IR-667).
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 373
+      start_line: 6403
+      end_line: 6403
+      pinned: 1
+    [16]:
+      evidence_id: E017
+      kind: limitation
+      claim: Ch14 limitation: Models cite passages that do not support the claim; mitigation was to add a regression test (incident review IR-814).
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 404
+      start_line: 6921
+      end_line: 6921
+      pinned: 1
+    [17]:
+      evidence_id: E018
+      kind: limitation
+      claim: Ch16 limitation: Audit logs grow faster than the index; mitigation was to monitor audit volume (incident review IR-470).
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 466
+      start_line: 7971
+      end_line: 7971
+      pinned: 1
+    [18]:
+      evidence_id: E019
+      kind: limitation
+      claim: Ch17 limitation: Snapshots of large indexes take hours; mitigation was to schedule periodic rebuilds (incident review IR-281).
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 497
+      start_line: 8505
+      end_line: 8505
+      pinned: 1
+    [19]:
+      evidence_id: E020
+      kind: limitation
+      claim: Ch18 limitation: Ownership changes leave suites unmaintained; mitigation was to schedule periodic rebuilds (incident review IR-141).
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 528
+      start_line: 9041
+      end_line: 9041
+      pinned: 1
+    - {"evidence_id": "E021", "kind": "key_fact", "claim": "K7 KEY FACT: replication used 7 test collections and 1,850 judged queries in total", "source_path": "data/search/retrieval_claims_memo.md", "url": null, "page": 2, "start_line": 37, "end_line": 37, "pinned": 1}
+    - {"evidence_id": "E022", "kind": "key_fact", "claim": "K8 KEY FACT: vendor quote is valid until 30 June 2027 and licensing is per 1 million stored documents", "source_path": "data/search/vendor_benchmark_notes.md", "url": null, "page": 18, "start_line": 333, "end_line": 333, "pinned": 1}
+    - {"evidence_id": "E023", "kind": "disputed", "claim": "V-3 vendor latency claim: 12 ms p99 at 10M vectors, but measured 31 ms p99 — DISPUTED", "source_path": "data/search/vendor_benchmark_notes.md", "url": null, "page": 5, "start_line": 95, "end_line": 95, "pinned": 1}
+    [23]:
+      evidence_id: E024
+      kind: key_fact
+      claim: Handbook has 18 chapters: Ch1 Inverted indexes (L5), Ch2 Tokenization and analysis (L535), Ch3 BM25 ranking (L1059), Ch4 Learned sparse retrieval (L1601), Ch5 Dense retrieval (L2135), Ch6 Approximate nearest neighbour search (L2677), Ch7 Hybrid retrieval (L3209), Ch8 Re-ranking (L3741), Ch9 Evaluation methodology (L4271), Ch10 Query understanding (L4801), Ch11 Caching (L5333), Ch12 Sharding and replication (L5861), Ch13 Freshness and updates (L6391), Ch14 Retrieval-augmented generation (L6911), Ch15 Agent memory and state (L7439), Ch16 Security and access control (L7959), Ch17 Operations and c
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 1
+      start_line: 5
+      end_line: 44
+      pinned: 1
+    [24]:
+      evidence_id: E025
+      kind: fact
+      claim: Ch1 Inverted indexes: Limitation = phrase queries need positional data that triples index size (IR-448 L17); updates require segment merges causing write amplification (IR-623 L53). KEY FACT K1: Kestrel runs 7 primary shards with 2 replicas each = 21 shard copies (L76).
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 1
+      start_line: 17
+      end_line: 56
+      pinned: 1
+    [25]:
+      evidence_id: E026
+      kind: fact
+      claim: Ch2 Tokenization and analysis: Limitation = synonym expansion at index time requires full reindexing (IR-723 L547); aggressive stemming conflates unrelated words (IR-318 L564).
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 32
+      start_line: 547
+      end_line: 564
+      pinned: 1
+    - {"evidence_id": "E027", "kind": "fact", "claim": "Ch3 BM25 ranking: Limitation = parameters tuned on one collection transfer poorly (IR-541).", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 63, "start_line": 1071, "end_line": 1071, "pinned": 1}
+    - {"evidence_id": "E028", "kind": "key_fact", "claim": "KEY FACT K1: reference deployment 'Kestrel' runs 7 primary shards with 2 replicas each, i.e. 21 shard copies", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 4, "start_line": 76, "end_line": 76, "pinned": 1}
+    - {"evidence_id": "E029", "kind": "key_fact", "claim": "KEY FACT K2: raw query logs are retained for exactly 45 days before anonymized aggregation", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 12, "start_line": 210, "end_line": 210, "pinned": 1}
+    [29]:
+      evidence_id: E030
+      kind: limitation
+      claim: Ch1 limitation: phrase queries need positional data that triples index size; mitigation: periodic rebuilds (IR-875)
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 4
+      start_line: 72
+      end_line: 72
+      pinned: 1
+    - {"evidence_id": "E031", "kind": "key_fact", "claim": "KEY FACT K1: The reference deployment 'Kestrel' runs 7 primary shards with 2 replicas each, i.e. 21 shard copies.", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 4, "start_line": 76, "end_line": 76, "pinned": 1}
+    - {"evidence_id": "E032", "kind": "key_fact", "claim": "KEY FACT K2: Raw query logs are retained for exactly 45 days before anonymized aggregation.", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 12, "start_line": 210, "end_line": 210, "pinned": 1}
+    [32]:
+      evidence_id: E033
+      kind: key_fact
+      claim: KEY FACT K3: On the Lumen-40M benchmark, HNSW recall@10 fell from 0.962 to 0.904 when ef_search was lowered from 128 to 32.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 268
+      start_line: 4608
+      end_line: 4608
+      pinned: 1
+    [33]:
+      evidence_id: E034
+      kind: key_fact
+      claim: KEY FACT K4: The production hybrid ranker fuses BM25 and dense lists with reciprocal rank fusion using the constant k = 60.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 275
+      start_line: 4727
+      end_line: 4727
+      pinned: 1
+    - {"evidence_id": "E035", "kind": "key_fact", "claim": "KEY FACT K5: The index freeze for release 9.4 is scheduled for 14 March 2027.", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 531, "start_line": 9098, "end_line": 9098, "pinned": 1}
+    - {"evidence_id": "E036", "kind": "key_fact", "claim": "KEY FACT K6: The relevance evaluation suite is owned by the Search Quality Guild (on-call alias sqg-oncall).", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 538, "start_line": 9217, "end_line": 9217, "pinned": 1}
+    [36]:
+      evidence_id: E037
+      kind: limitation
+      claim: Ch1 limitation: Phrase queries need positional data that triples index size. Operators reported this in incident review IR-875 and the mitigation adopted was to schedule periodic rebuilds.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 4
+      start_line: 72
+      end_line: 72
+      pinned: 1
+    [37]:
+      evidence_id: E038
+      kind: fact
+      claim: Ch1 approach in practice: skip pointers for fast conjunctive intersection is enabled by default for new indexes, while posting lists with delta and variable-byte encoding remains opt-in because its benefit on Basalt-Web was offset by higher latency.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 4
+      start_line: 74
+      end_line: 74
+      pinned: 1
+    [38]:
+      evidence_id: E039
+      kind: limitation
+      claim: Ch2 limitation: Phrase queries need positional data that triples index size. Operators reported this in incident review IR-348 and the mitigation adopted was to cap the configuration.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 12
+      start_line: 206
+      end_line: 206
+      pinned: 1
+    [39]:
+      evidence_id: E040
+      kind: fact
+      claim: Ch2 approach in practice: posting lists with delta and variable-byte encoding is enabled by default for new indexes, while skip pointers for fast conjunctive intersection remains opt-in because its benefit on Harbor-Code was inconsistent.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 12
+      start_line: 208
+      end_line: 208
+      pinned: 1

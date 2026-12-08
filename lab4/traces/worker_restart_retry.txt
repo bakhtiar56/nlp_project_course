@@ -1,0 +1,8 @@
+  State                 Scheduled
+  Attempt               2
+  MaximumAttempts       3
+  LastFailure           {"message":"activity Heartbeat timeout","source":"Server","timeoutFailureInfo":{"timeoutType":"TIMEOUT_TYPE_HEARTBEAT"}}
+  LastHeartbeatDetails  [{"attempt":1,"llm_calls":6,"task_id":"auto-ingest-b7a42113dd6"}]
+auto-ingest-b7a42113dd6 [ingest] status=running runs=2
+run_start {'previous_status': 'running', 'usage_before': {'llm_calls': 6, 'tool_calls': 20, 'llm_input_tokens': 44326}}
+restored {'checkpoint_messages': 26, 'first_message': '[harness] Process restarted (run 2); state restored from the checkpoint and task store. Previous status: running (-). Files still in the source folder: [\'inbox/b7a42113dd6/lecture03_inverted_index.md\', \'inbox/b7a42113dd6/lecture05_bm25_deep_dive.md\', \'inbox/b7a42113dd6/lecture09_tokenization.md\', \'inbox/b7a42113dd6/lsm_tuning_guide.txt\

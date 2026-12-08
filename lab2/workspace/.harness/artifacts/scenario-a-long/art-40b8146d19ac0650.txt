@@ -1,0 +1,23 @@
+{
+  ok: true
+  tool: read_lines
+  path: data/search/search_systems_handbook.md
+  document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+  content_hash: sha256:4dba6fe136c923eca8b2fb5088871e4becc31ed868f69d4970455b3617b4489c
+  lines: [2 items]
+    [0]: 1601
+    [1]: 1608
+  pages: [2 items]
+    [0]: 94
+    [1]: 94
+  line_count: 9251
+  text: |
+    1601| ## Chapter 4: Learned sparse retrieval
+    1602| 
+    1603| ### 4.1 Learned sparse retrieval — pruning of low-weight expansion terms
+    1604| 
+    1605| This section examines how the learned sparse model handles pruning of low-weight expansion terms. In the Heron deployment the team documented the approach in design note DN-094-1, which describes the trade-off between index size and nDCG@10 and records the decision taken after review.
+    1606| 
+    1607| Experiment E-94-99 measured index size on Tundra-Legal. The baseline reached 0.321 and the variant using inverted-index serving of neural weights reached 0.25 (-0.071), averaged over 7 runs with 1850 judged queries. The authors note that the difference was statistically significant at p < 0.05.
+    1608| 
+  more: true

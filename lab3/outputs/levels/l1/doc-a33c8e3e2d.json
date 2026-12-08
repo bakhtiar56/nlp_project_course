@@ -1,0 +1,146 @@
+{
+  "document_id": "doc-a33c8e3e2d",
+  "path": "data/checkpointing/stream_checkpoint_comparison.txt",
+  "folder": "checkpointing",
+  "title": "Comparison of stream checkpoint approaches",
+  "description": "Study notes comparing stream checkpoint approaches across frameworks, covering overview, what is saved, restore procedure, consistency, storage backends, operations, and troubleshooting.",
+  "summary": "Comparison of stream checkpoint approaches: durable queues, idempotent side effects, checkpoint keyed by thread identifier, schema version migration, SQLite and networked database backends, retention policies, coordinated vs uncoordinated checkpoints, incremental checkpoints, atomic writes, aligned vs unaligned barriers, exactly-once state, checkpoint frequency trade-off, recovery procedure, and administrative command line operations.",
+  "keywords": [
+    "checkpoint",
+    "stream processing",
+    "durable queues",
+    "idempotent side effects",
+    "coordinated checkpoint",
+    "uncoordinated checkpoint",
+    "incremental checkpoint",
+    "atomic write",
+    "SQLite",
+    "retention policy",
+    "exactly-once",
+    "aligned barrier",
+    "recovery procedure",
+    "schema version"
+  ],
+  "content_hash": "sha256:a33c8e3e2da11b1187d6c8e4ff067f28e80b8624d5b3881dcca997a467faa1da",
+  "n_lines": 50,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-a33c8e3e2d#s01",
+      "title": "Title",
+      "start_line": 1,
+      "end_line": 1,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title: COMPARISON OF STREAM CHECKPOINT APPROACHES.",
+      "fragment_ids": [
+        "doc-a33c8e3e2d#f001"
+      ]
+    },
+    {
+      "section_id": "doc-a33c8e3e2d#s02",
+      "title": "Introduction",
+      "start_line": 3,
+      "end_line": 3,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Introductory line describing the document as study notes on comparison of stream checkpoint approaches.",
+      "fragment_ids": [
+        "doc-a33c8e3e2d#f002"
+      ]
+    },
+    {
+      "section_id": "doc-a33c8e3e2d#s03",
+      "title": "Overview",
+      "start_line": 5,
+      "end_line": 12,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Durable queues, idempotent side effects, checkpoint keyed by thread identifier, schema version, SQLite and networked database, retention policies (64 checkpoints), coordinated vs uncoordinated checkpoints, incremental checkpoints, atomic writes, checkpoint frequency trade-off, aligned vs unaligned barriers.",
+      "fragment_ids": [
+        "doc-a33c8e3e2d#f003"
+      ]
+    },
+    {
+      "section_id": "doc-a33c8e3e2d#s04",
+      "title": "What is saved",
+      "start_line": 14,
+      "end_line": 18,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Administrative command line, atomic writes, idempotent side effects, recovery procedure, retention policies (8 checkpoints), checkpoint captures state, SQLite and networked database, restoring replays message history.",
+      "fragment_ids": [
+        "doc-a33c8e3e2d#f004"
+      ]
+    },
+    {
+      "section_id": "doc-a33c8e3e2d#s05",
+      "title": "Restore procedure",
+      "start_line": 20,
+      "end_line": 25,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Incremental checkpoints, restoring replays message history, administrative command line, checkpoint keyed by thread identifier, atomic writes, SQLite and networked database, idempotent side effects, recovery procedure, retention policies (4 checkpoints), durable queues.",
+      "fragment_ids": [
+        "doc-a33c8e3e2d#f005"
+      ]
+    },
+    {
+      "section_id": "doc-a33c8e3e2d#s06",
+      "title": "Consistency",
+      "start_line": 27,
+      "end_line": 31,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Restoring replays message history, retention policies (16 checkpoints), checkpoint frequency trade-off, atomic writes, SQLite and networked database, administrative command line, checkpoint captures state, incremental checkpoints.",
+      "fragment_ids": [
+        "doc-a33c8e3e2d#f006"
+      ]
+    },
+    {
+      "section_id": "doc-a33c8e3e2d#s07",
+      "title": "Storage backends",
+      "start_line": 33,
+      "end_line": 38,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Coordinated vs uncoordinated checkpoints, SQLite and networked database, checkpoint captures state, checkpoint frequency trade-off, atomic writes, idempotent side effects, durable queues, checkpoint keyed by thread identifier, recovery procedure, retention policies (8 checkpoints).",
+      "fragment_ids": [
+        "doc-a33c8e3e2d#f007"
+      ]
+    },
+    {
+      "section_id": "doc-a33c8e3e2d#s08",
+      "title": "Operations",
+      "start_line": 40,
+      "end_line": 45,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Recovery procedure, checkpoint captures state, checkpoint frequency trade-off, schema version migration, retention policies (8 checkpoints), checkpoint keyed by thread identifier, incremental checkpoints, administrative command line, restoring replays message history.",
+      "fragment_ids": [
+        "doc-a33c8e3e2d#f008"
+      ]
+    },
+    {
+      "section_id": "doc-a33c8e3e2d#s09",
+      "title": "Troubleshooting",
+      "start_line": 47,
+      "end_line": 50,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Durable queues, coordinated vs uncoordinated checkpoints, idempotent side effects, SQLite and networked database, checkpoint keyed by thread identifier, schema version migration.",
+      "fragment_ids": [
+        "doc-a33c8e3e2d#f009"
+      ]
+    }
+  ],
+  "n_fragments": 9,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 8,
+    "sections_chosen": 9
+  },
+  "built_at": "2026-12-02T15:19:22+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

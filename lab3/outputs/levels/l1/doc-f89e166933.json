@@ -1,0 +1,101 @@
+{
+  "document_id": "doc-f89e166933",
+  "path": "data/projects/chatbot_project_spec.txt",
+  "folder": "projects",
+  "title": "Lab Assistant Chatbot project spec",
+  "description": "Project specification for a Lab Assistant Chatbot covering purpose, functional requirements, non-functional requirements, architecture, and open questions.",
+  "summary": "Project specification for a Lab Assistant Chatbot that helps students set up lab environments and answers FAQ about deadlines. Covers purpose, functional requirements (FR1-FR3), non-functional requirements (NFR1-NFR2), architecture with LLM tool calling and ReAct loop, and open questions about LLM provider and UI.",
+  "keywords": [
+    "chatbot",
+    "project spec",
+    "requirements",
+    "architecture",
+    "llm"
+  ],
+  "content_hash": "sha256:f89e1669331c6db8c239617c17bf4eefdcbff970d0973b9e14e4ff7acb4b691f",
+  "n_lines": 22,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-f89e166933#s01",
+      "title": "Title and intro",
+      "start_line": 1,
+      "end_line": 2,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-f89e166933#f001"
+      ]
+    },
+    {
+      "section_id": "doc-f89e166933#s02",
+      "title": "Purpose",
+      "start_line": 3,
+      "end_line": 4,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-f89e166933#f002"
+      ]
+    },
+    {
+      "section_id": "doc-f89e166933#s03",
+      "title": "Functional requirements",
+      "start_line": 6,
+      "end_line": 9,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-f89e166933#f003"
+      ]
+    },
+    {
+      "section_id": "doc-f89e166933#s04",
+      "title": "Non-functional requirements",
+      "start_line": 11,
+      "end_line": 13,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-f89e166933#f004"
+      ]
+    },
+    {
+      "section_id": "doc-f89e166933#s05",
+      "title": "Architecture",
+      "start_line": 15,
+      "end_line": 18,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-f89e166933#f005"
+      ]
+    },
+    {
+      "section_id": "doc-f89e166933#s06",
+      "title": "Open questions",
+      "start_line": 20,
+      "end_line": 22,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-f89e166933#f006"
+      ]
+    }
+  ],
+  "n_fragments": 6,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 0,
+    "sections_chosen": 6
+  },
+  "built_at": "2026-12-02T15:11:00+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

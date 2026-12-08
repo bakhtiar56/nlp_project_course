@@ -1,0 +1,40 @@
+{
+  ok: true
+  tool: web_fetch
+  url_id: u-9de2e346
+  cached: false
+  final_url: http://127.0.0.1:8765/articles/sqlite-checkpoints-limitations.html
+  http_status: 200
+  redirects: 0
+  network_requests: 1
+  retries: 0
+  bytes: 2510
+  truncated_body: false
+  title: SQLite checkpointing for single-process agents — limitations
+  document_path: data/web/127.0.0.1-8765/sqlite-checkpointing-for-single-process-agents-lim-u-9de2e346.md
+  document_id: 3cbf0d08-0401-4316-991e-b364e7a19fb1
+  line_count: 30
+  excerpt: |
+    # SQLite checkpointing for single-process agents — limitations
+    
+    Source-URL: http://127.0.0.1:8765/articles/sqlite-checkpoints-limitations.html
+    Final-URL: http://127.0.0.1:8765/articles/sqlite-checkpoints-limitations.html
+    HTTP-Status: 200
+    Raw-Artifact: art-446a59ff68ade972
+    Raw-SHA256: sha256:90295f8b06c1ffab63ea9a999f5d14a9accf079880a08ec7765537aeb05fcfc2
+    Truncated: false
+    Discovered-By: query #1
+    
+    ---
+    
+    SQLite checkpointing for single-process agents — limitations
+    # SQLite checkpointing for single-process agents (limitations)
+    This limitations article discusses sqlite checkpointing for single-process agents. In this approach the graph state is serialized after each step into a local SQLite file.
+    In a test with 5 long-running tasks, teams measured resume success of 94 percent and an average of 53k context tokens per step. The authors argue that the graph state is serialized after each step int
+  excerpt_is_partial: true
+  links: [4 items]
+    - {"url": "http://127.0.0.1:8765/", "text": "Home", "queue": null}
+    - {"url": "http://127.0.0.1:8765/articles/postgres-checkpoints-overview.html", "text": "PostgreSQL checkpointers for production agents (overview)", "queue": "u-d6dd7eed:running"}
+    - {"url": "http://127.0.0.1:8765/articles/task-ledgers-benchmarks.html", "text": "Structured task ledgers and progress tracking (benchmarks)", "queue": null}
+    - {"url": "http://127.0.0.1:8765/articles/task-ledgers-overview.html", "text": "Structured task ledgers and progress tracking (overview)", "queue": null}
+  read_more: read_lines('data/web/127.0.0.1-8765/sqlite-checkpointing-for-single-process-agents-lim-u-9de2e346.md', 1, 150) / search_document(query, path='data/web/127.0.0.1-8765/sqlite-checkpointing-for-single-process-agents-lim-u-9de2e346.md')

@@ -1,0 +1,50 @@
+COMPARISON OF STREAM CHECKPOINT APPROACHES
+
+Study notes on comparison of stream checkpoint approaches.
+
+Overview:
+Durable queues complement checkpoints by remembering which external requests were already sent. Idempotent side effects allow a restarted worker to repeat the last action safely.
+Each framework writes a checkpoint after every completed step and keys it by thread identifier. Restoring a checkpoint replays the saved message history and reattaches pending tool calls.
+Each saved snapshot records the schema version so that old checkpoints can be migrated. Each framework stores checkpoints in SQLite by default and can switch to a networked database for multiple hosts.
+Retention policies keep the last 64 checkpoints per thread and archive older ones. Coordinated checkpoints pause all workers at a barrier, while uncoordinated ones risk inconsistent cuts.
+Incremental checkpoints store only the delta since the previous snapshot, which keeps them small. A checkpoint must be written atomically: readers either see the previous version or the new one.
+A checkpoint captures enough state to restart a computation without repeating completed work. Checkpoint frequency is a trade-off between lost work after a crash and the overhead of saving.
+Aligned barriers give exactly-once state but add latency under backpressure; unaligned checkpoints store in-flight buffers instead.
+
+What is saved:
+Operators can list, inspect and delete checkpoints with the administrative command line. A checkpoint must be written atomically: readers either see the previous version or the new one.
+Idempotent side effects allow a restarted worker to repeat the last action safely. The recovery procedure compares the stored step number with the work queue before continuing.
+Retention policies keep the last 8 checkpoints per thread and archive older ones. A checkpoint captures enough state to restart a computation without repeating completed work.
+Each framework stores checkpoints in SQLite by default and can switch to a networked database for multiple hosts. Restoring a checkpoint replays the saved message history and reattaches pending tool calls.
+
+Restore procedure:
+Incremental checkpoints store only the delta since the previous snapshot, which keeps them small. Restoring a checkpoint replays the saved message history and reattaches pending tool calls.
+Operators can list, inspect and delete checkpoints with the administrative command line. Each framework writes a checkpoint after every completed step and keys it by thread identifier.
+A checkpoint must be written atomically: readers either see the previous version or the new one. Each framework stores checkpoints in SQLite by default and can switch to a networked database for multiple hosts.
+Idempotent side effects allow a restarted worker to repeat the last action safely. The recovery procedure compares the stored step number with the work queue before continuing.
+Retention policies keep the last 4 checkpoints per thread and archive older ones. Durable queues complement checkpoints by remembering which external requests were already sent.
+
+Consistency:
+Restoring a checkpoint replays the saved message history and reattaches pending tool calls. Retention policies keep the last 16 checkpoints per thread and archive older ones.
+Checkpoint frequency is a trade-off between lost work after a crash and the overhead of saving. A checkpoint must be written atomically: readers either see the previous version or the new one.
+Each framework stores checkpoints in SQLite by default and can switch to a networked database for multiple hosts. Operators can list, inspect and delete checkpoints with the administrative command line.
+A checkpoint captures enough state to restart a computation without repeating completed work. Incremental checkpoints store only the delta since the previous snapshot, which keeps them small.
+
+Storage backends:
+Coordinated checkpoints pause all workers at a barrier, while uncoordinated ones risk inconsistent cuts. Each framework stores checkpoints in SQLite by default and can switch to a networked database for multiple hosts.
+A checkpoint captures enough state to restart a computation without repeating completed work. Checkpoint frequency is a trade-off between lost work after a crash and the overhead of saving.
+A checkpoint must be written atomically: readers either see the previous version or the new one. Idempotent side effects allow a restarted worker to repeat the last action safely.
+Durable queues complement checkpoints by remembering which external requests were already sent. Each framework writes a checkpoint after every completed step and keys it by thread identifier.
+The recovery procedure compares the stored step number with the work queue before continuing. Retention policies keep the last 8 checkpoints per thread and archive older ones.
+
+Operations:
+The recovery procedure compares the stored step number with the work queue before continuing. A checkpoint captures enough state to restart a computation without repeating completed work.
+A checkpoint must be written atomically: readers either see the previous version or the new one. Checkpoint frequency is a trade-off between lost work after a crash and the overhead of saving.
+Each saved snapshot records the schema version so that old checkpoints can be migrated. Retention policies keep the last 8 checkpoints per thread and archive older ones.
+Each framework writes a checkpoint after every completed step and keys it by thread identifier. Incremental checkpoints store only the delta since the previous snapshot, which keeps them small.
+Operators can list, inspect and delete checkpoints with the administrative command line. Restoring a checkpoint replays the saved message history and reattaches pending tool calls.
+
+Troubleshooting:
+Durable queues complement checkpoints by remembering which external requests were already sent. Coordinated checkpoints pause all workers at a barrier, while uncoordinated ones risk inconsistent cuts.
+Idempotent side effects allow a restarted worker to repeat the last action safely. Each framework stores checkpoints in SQLite by default and can switch to a networked database for multiple hosts.
+Each framework writes a checkpoint after every completed step and keys it by thread identifier. Each saved snapshot records the schema version so that old checkpoints can be migrated.

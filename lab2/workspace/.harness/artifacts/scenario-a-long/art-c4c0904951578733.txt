@@ -1,0 +1,23 @@
+{
+  ok: true
+  tool: read_lines
+  path: data/search/search_systems_handbook.md
+  document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+  content_hash: sha256:4dba6fe136c923eca8b2fb5088871e4becc31ed868f69d4970455b3617b4489c
+  lines: [2 items]
+    [0]: 6391
+    [1]: 6398
+  pages: [2 items]
+    [0]: 373
+    [1]: 373
+  line_count: 9251
+  text: |
+    6391| ## Chapter 13: Freshness and updates
+    6392| 
+    6393| ### 13.1 Freshness and updates — partial updates of single fields
+    6394| 
+    6395| This section examines how the update pipeline handles near-real-time refresh intervals. In the Kestrel deployment the team documented the approach in design note DN-373-1, which describes the trade-off between indexing lag and refresh interval and records the decision taken after review.
+    6396| 
+    6397| Experiment E-373-54 measured conflict rate on Basalt-Web. The baseline reached 0.56 and the variant using partial updates of single fields reached 0.619 (+0.059), averaged over 5 runs with 1850 judged queries. The authors note that the difference was statistically significant at p < 0.05.
+    6398| 
+  more: true

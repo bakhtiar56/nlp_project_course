@@ -1,0 +1,38 @@
+{
+  ok: true
+  tool: doc_outline
+  path: data/search/vendor_benchmark_notes.md
+  document_id: 0a084635-7429-477b-9d3a-c2f4b2df9eb4
+  content_hash: sha256:f6c35a3561d17d1bbfe731a5a8b9625792b27b5d884cb9e16ff3d551f7fe2180
+  size_bytes: 38075
+  line_count: 435
+  page_count: 24
+  has_page_markers: true
+  headings_total: 25
+  headings: [25 items]
+    - {"line": 1, "page": null, "heading": "Vendor Benchmark Notes: managed vector search offerings"}
+    - {"line": 5, "page": 1, "heading": "Notes 1: Approximate nearest neighbour search"}
+    - {"line": 25, "page": 2, "heading": "Notes 2: Hybrid retrieval"}
+    - {"line": 45, "page": 3, "heading": "Notes 3: Operations and cost"}
+    - {"line": 65, "page": 4, "heading": "Notes 4: Approximate nearest neighbour search"}
+    - {"line": 83, "page": 5, "heading": "Notes 5: Hybrid retrieval"}
+    - {"line": 101, "page": 6, "heading": "Notes 6: Operations and cost"}
+    - {"line": 119, "page": 7, "heading": "Notes 7: Approximate nearest neighbour search"}
+    - {"line": 137, "page": 8, "heading": "Notes 8: Hybrid retrieval"}
+    - {"line": 157, "page": 9, "heading": "Notes 9: Operations and cost"}
+    - {"line": 173, "page": 10, "heading": "Notes 10: Approximate nearest neighbour search"}
+    - {"line": 191, "page": 11, "heading": "Notes 11: Hybrid retrieval"}
+    - {"line": 209, "page": 12, "heading": "Notes 12: Operations and cost"}
+    - {"line": 225, "page": 13, "heading": "Notes 13: Approximate nearest neighbour search"}
+    - {"line": 245, "page": 14, "heading": "Notes 14: Hybrid retrieval"}
+    - {"line": 263, "page": 15, "heading": "Notes 15: Operations and cost"}
+    - {"line": 279, "page": 16, "heading": "Notes 16: Approximate nearest neighbour search"}
+    - {"line": 297, "page": 17, "heading": "Notes 17: Hybrid retrieval"}
+    - {"line": 317, "page": 18, "heading": "Notes 18: Operations and cost"}
+    - {"line": 339, "page": 19, "heading": "Notes 19: Approximate nearest neighbour search"}
+    - {"line": 355, "page": 20, "heading": "Notes 20: Hybrid retrieval"}
+    - {"line": 373, "page": 21, "heading": "Notes 21: Operations and cost"}
+    - {"line": 389, "page": 22, "heading": "Notes 22: Approximate nearest neighbour search"}
+    - {"line": 407, "page": 23, "heading": "Notes 23: Hybrid retrieval"}
+    - {"line": 423, "page": 24, "heading": "Notes 24: Operations and cost"}
+  more_headings: 0

@@ -1,0 +1,43 @@
+[main-deep01] run 1: started
+  → l0_list, search_fulltext, search_vector
+  → l0_list, l1_open, l1_open, l1_open, l1_open, l1_open, l1_open, l1_open, l1_open
+  → l0_list, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read
+  → cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence
+  → l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read
+  → cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence
+  → l2_read, l2_read
+  → cite_evidence, cite_evidence
+  → l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read
+  → cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence
+  → l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read
+  → l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read, l2_read
+  → cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence
+  → l2_read, l2_read, l2_read, l2_read, l2_read
+  → cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence
+  → update_progress
+  → cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence, cite_evidence
+  → update_progress
+  agent: Now I have all the evidence compiled. Let me provide the final answer.
+
+  → finish_investigation
+  agent: The investigation is complete. All 8 checkpoint-related documents were read, 46 evidence records were recorded with exact L2 quotes and line numbers, and the final comparison has been compiled and saved to artifact `art-ebd4b74c7aa13406`.
+
+**Summary of findings:**
+
+- **8 approaches covered:** Stream…[+1181 chars]
+  → finish_investigation
+  agent: The investigation is complete. All 8 checkpoint-related documents were read, 46 evidence records were recorded with exact L2 quotes and line numbers, and the final comparison has been saved to artifact `art-48420ea303f43768`.
+
+**Summary of findings:**
+
+- **8 approaches covered:** Stream checkpoint c…[+1168 chars]
+[main-deep01] PAUSED: agent ended its turn without completing the task (missing: call finish_investigation)
+  partial report: reports/main-deep01/partial_report.md

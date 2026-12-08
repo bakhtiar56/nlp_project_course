@@ -1,0 +1,9 @@
+L0 latest report -> doc-7ff3c70832 data/_reports/topics_topic-report-2026-12-04-150000Z.md (kind=report, ES l0 record: yes)
+L1 -> Corpus topic report topic-report-2026-12-04T15:00:00Z: doc-7ff3c70832#s01 Corpus topic report - topic-report-2026-12-04T15:00:00Z; doc-7ff3c70832#s02 Summary; doc-7ff3c70832#s03 Topics; doc-7ff3c70832#s04 1. Checkpointing long-running agents; doc-7ff3c70832#s05 Documents (4); doc-7ff3c70832#s06 Evidence (L2); doc-7ff3c70832#s07 2. Distributed consensus and quorum replication; doc-7ff3c70832#s08 Documents (2); doc-7ff3c70832#s09 Evidence (L2); doc-7ff3c70832#s10 3. GPU cluster energy efficiency; doc-7ff3c70832#s11 Documents (1); doc-7ff3c70832#s12 Evidence (L2)
+L2 -> doc-7ff3c70832#f001 lines 1-6:
+# Corpus topic report - topic-report-2026-12-04T15:00:00Z
+
+- **Status:** COMPLETE
+- **Run id:** `topic-report-2026-12-04T15:00:00Z` (Temporal workflow `topic-report-2026-12-04T15:00:00Z`, scheduled for 2026-12-04T15:00:00+00:00)
+- **Corpus snapshot:** 17 documents frozen from L0 at 2026-12-04T15:00:01+00:00 (folder `_reports` excluded); L1 read for 17/17
+- **Analysis task:** harness task `topics-topic-report-2026-12-04T150000Z` (1 process run(s), 9 model calls, 122,804 tokens, finished 2026-12-04T15:01:02+00:00)

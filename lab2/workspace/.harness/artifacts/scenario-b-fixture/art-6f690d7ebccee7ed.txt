@@ -1,0 +1,40 @@
+{
+  ok: true
+  tool: web_fetch
+  url_id: u-b8800a29
+  cached: false
+  final_url: http://127.0.0.1:8765/articles/crdt-shared-state-limitations.html
+  http_status: 200
+  redirects: 0
+  network_requests: 1
+  retries: 0
+  bytes: 2453
+  truncated_body: false
+  title: CRDTs for shared multi-agent state — limitations
+  document_path: data/web/127.0.0.1-8765/crdts-for-shared-multi-agent-state-limitations-u-b8800a29.md
+  document_id: 8894ac3b-10e9-4bd3-bbde-273f7d3e1baf
+  line_count: 30
+  excerpt: |
+    # CRDTs for shared multi-agent state — limitations
+    
+    Source-URL: http://127.0.0.1:8765/articles/crdt-shared-state-limitations.html
+    Final-URL: http://127.0.0.1:8765/articles/crdt-shared-state-limitations.html
+    HTTP-Status: 200
+    Raw-Artifact: art-d374e7a55f955174
+    Raw-SHA256: sha256:55f407a9bfe3239db88c7d12f3d2dd5f5ba2574487c31e2b8323dcc825aa2dd1
+    Truncated: false
+    Discovered-By: query #1
+    
+    ---
+    
+    CRDTs for shared multi-agent state — limitations
+    # CRDTs for shared multi-agent state (limitations)
+    This limitations article discusses crdts for shared multi-agent state. In this approach conflict-free replicated data types merge concurrent updates from several agents.
+    In a test with 40 long-running tasks, teams measured resume success of 56 percent and an average of 12k context tokens per step. The authors argue that conflict-free replicated data types merge concurrent updates from several agents works b
+  excerpt_is_partial: true
+  links: [4 items]
+    - {"url": "http://127.0.0.1:8765/", "text": "Home", "queue": null}
+    - {"url": "http://127.0.0.1:8765/articles/event-sourcing-benchmarks.html", "text": "Event sourcing for agent runs (benchmarks)", "queue": null}
+    - {"url": "http://127.0.0.1:8765/articles/sqlite-checkpoints-benchmarks.html", "text": "SQLite checkpointing for single-process agents (benchmarks)", "queue": "u-0d5f6ebe:discovered"}
+    - {"url": "http://127.0.0.1:8765/articles/episodic-memory-limitations.html", "text": "Episodic memory of past tasks (limitations)", "queue": null}
+  read_more: read_lines('data/web/127.0.0.1-8765/crdts-for-shared-multi-agent-state-limitations-u-b8800a29.md', 1, 150) / search_document(query, path='data/web/127.0.0.1-8765/crdts-for-shared-multi-agent-state-limitations-u-b8800a29.md')

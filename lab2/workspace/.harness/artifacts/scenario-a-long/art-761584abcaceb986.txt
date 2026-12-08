@@ -1,0 +1,23 @@
+{
+  ok: true
+  tool: read_lines
+  path: data/search/search_systems_handbook.md
+  document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+  content_hash: sha256:4dba6fe136c923eca8b2fb5088871e4becc31ed868f69d4970455b3617b4489c
+  lines: [2 items]
+    [0]: 7959
+    [1]: 7966
+  pages: [2 items]
+    [0]: 466
+    [1]: 466
+  line_count: 9251
+  text: |
+    7959| ## Chapter 16: Security and access control
+    7960| 
+    7961| ### 16.1 Security and access control — query-time permission joins
+    7962| 
+    7963| This section examines how the access-control layer handles document-level security filters. In the Kestrel deployment the team documented the approach in design note DN-466-1, which describes the trade-off between filter overhead and leak incidents and records the decision taken after review.
+    7964| 
+    7965| Experiment E-466-85 measured audit volume on Basalt-Web. The baseline reached 0.908 and the variant using document-level security filters reached 0.923 (+0.015), averaged over 7 runs with 1850 judged queries. The authors note that the difference was not statistically significant at p < 0.05.
+    7966| 
+  more: true

@@ -1,0 +1,473 @@
+created scenario-a-main (status queued, thread thread-scenario-a-main)
+== run 1 (a separate process requests pause after 300s)
+[mcp_es] index=lab2-excerpts es=http://localhost:9200 workspace=D:\fall26\nlp\lab2\workspace
+[scenario-a-main] run 1: started
+  → load_skill, task_status
+  → ls, doc_outline
+  → read_artifact
+  → read_artifact
+  → grep_artifact
+  → grep, doc_outline, doc_outline
+  → grep, cat, cat, cat
+  → update_progress
+  → read_pages, search_document, search_document
+  → read_pages, search_document, search_document
+  → search_document, search_document, search_document, search_document, search_document
+  → search_document, search_document, search_document, search_document
+  → read_pages, read_pages, read_pages
+  → read_pages, read_pages, read_pages, read_pages
+  → read_pages, read_pages, read_pages, read_pages
+  → read_pages
+  → grep
+  → grep
+  → grep
+  → read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines
+[scenario-a-main] PAUSED: no progress: 44 read/search calls without recording evidence or writing the overview
+  partial report: reports/scenario-a-main/partial_report.md
+task is paused; nothing to pause
+scenario-a-main [local] status=paused (no progress: 44 read/search calls without recording evidence or writing the overview) runs=1
+  goal: Study the documents about search in workspace/data/search, identify approaches, limitations and disputed claims, save evidence and build an overview incremental
+  evidence=0 sections=[] compactions=2 queue={}
+  coverage data/search/search_systems_handbook.md: 31 pages / 416 lines
+  budget: tokens=270878/4000000, model_calls=18/40, tool_calls=48/600, search_calls=0/15, http_requests=0/60, download_bytes=0/12000000, wall_seconds=109/9000
+  plan: [done] Orient: list docs, outline handbook, identify 18 chapters; [doing] Read each chapter: extract approach + limitation per chapter; [todo] Find all KEY FACT boxes (K1-K8) with exact values; [todo] Find all Claim H-... and vendor claim V-... and cross-check; [todo] Read supporting docs (memo, vendor notes, bm25 notes, lecture, ops notes); [todo] Record evidence (>=40), write overview sections incrementally; [todo] Complete task
+== run 2 (new process: resume from checkpoint; stops at the model-call budget)
+[mcp_es] index=lab2-excerpts es=http://localhost:9200 workspace=D:\fall26\nlp\lab2\workspace
+[scenario-a-main] run 2: resumed with 25 checkpointed messages
+  → read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines
+  → read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines
+  → read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines
+  → read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines
+  → read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines
+  → record_evidence, record_evidence, record_evidence
+  → read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines
+  → read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → record_evidence
+  → grep, grep, grep
+  → read_artifact, grep, grep
+  → read_artifact, grep
+  → read_artifact, grep
+  → read_artifact, doc_outline
+  → read_artifact
+  → grep_artifact
+  → read_artifact
+  → grep_artifact
+  → grep_artifact
+  → read_artifact
+[scenario-a-main] PAUSED: budget: model calls 40/40 used
+  partial report: reports/scenario-a-main/partial_report.md
+scenario-a-main [local] status=paused (budget: model calls 40/40 used) runs=2
+  goal: Study the documents about search in workspace/data/search, identify approaches, limitations and disputed claims, save evidence and build an overview incremental
+  evidence=20 sections=[] compactions=7 queue={}
+  coverage data/search/search_systems_handbook.md: 38 pages / 568 lines
+  budget: tokens=711884/4000000, model_calls=40/40, tool_calls=132/600, search_calls=0/15, http_requests=0/60, download_bytes=0/12000000, wall_seconds=373/9000
+  plan: [done] Orient: list docs, outline handbook, identify 18 chapters; [doing] Read each chapter: extract approach + limitation per chapter; [todo] Find all KEY FACT boxes (K1-K8) with exact values; [todo] Find all Claim H-... and vendor claim V-... and cross-check; [todo] Read supporting docs (memo, vendor notes, bm25 notes, lecture, ops notes); [todo] Record evidence (>=40), write overview sections incrementally; [todo] Complete task
+== raise limits (usage is kept) and resume in run 3
+limits updated (accumulated usage is kept):
+scenario-a-main [local] status=paused (budget: model calls 40/40 used) runs=2
+  goal: Study the documents about search in workspace/data/search, identify approaches, limitations and disputed claims, save evidence and build an overview incremental
+  evidence=20 sections=[] compactions=7 queue={}
+  coverage data/search/search_systems_handbook.md: 38 pages / 568 lines
+  budget: tokens=711884/4000000, model_calls=40/160, tool_calls=132/600, search_calls=0/15, http_requests=0/60, download_bytes=0/12000000, wall_seconds=373/9000
+  plan: [done] Orient: list docs, outline handbook, identify 18 chapters; [doing] Read each chapter: extract approach + limitation per chapter; [todo] Find all KEY FACT boxes (K1-K8) with exact values; [todo] Find all Claim H-... and vendor claim V-... and cross-check; [todo] Read supporting docs (memo, vendor notes, bm25 notes, lecture, ops notes); [todo] Record evidence (>=40), write overview sections incrementally; [todo] Complete task
+[mcp_es] index=lab2-excerpts es=http://localhost:9200 workspace=D:\fall26\nlp\lab2\workspace
+[scenario-a-main] run 3: resumed with 19 checkpointed messages
+  → read_artifact
+  → grep_artifact
+  → grep_artifact
+  → read_artifact
+  → task_status
+  → read_artifact, read_artifact
+  → record_evidence, record_evidence, record_evidence
+  → record_evidence
+  → read_artifact, read_artifact
+  → read_artifact, read_artifact
+  → grep_artifact
+  → read_artifact
+  → grep_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → grep_artifact
+  → read_artifact
+  → read_artifact
+  → grep_artifact
+  → grep
+  → grep
+  → grep
+  → grep
+  → grep, grep
+  → record_evidence
+  → record_evidence
+  → read_lines
+  → read_lines
+  → record_evidence
+  → record_evidence
+  → record_evidence
+  → record_evidence
+  → record_evidence
+  → record_evidence
+  → record_evidence
+  → record_evidence
+  → read_lines
+  → record_evidence
+  → record_evidence
+  → record_evidence
+  → read_lines
+  → read_lines
+  → read_lines
+  → record_evidence
+  → record_evidence
+  → record_evidence
+  → record_evidence
+  → record_evidence
+  → read_lines
+  → read_lines
+  → read_lines
+  → read_lines
+  → read_lines
+  → read_lines
+  → read_lines
+  → read_lines
+  → record_evidence, record_evidence, record_evidence, record_evidence
+  → record_evidence, record_evidence, record_evidence, record_evidence
+  → record_evidence, record_evidence
+  → read_lines
+  → read_lines
+  → read_lines
+  → read_lines
+  → read_lines
+  → read_lines
+  → read_lines
+  → read_lines
+  → read_lines
+  → read_lines
+  → read_lines
+  → search_document, search_document, search_document, search_document, search_document
+  → read_lines, read_lines, read_lines, read_lines, read_lines, read_lines
+  → read_lines, read_lines, read_lines, read_lines, read_lines, read_lines
+  → search_document, search_document, search_document
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → search_document, search_document, search_document
+  → search_document, search_document, search_document
+  → read_artifact, read_artifact, read_artifact
+  → grep_artifact, grep_artifact, grep_artifact
+  → grep_artifact, grep_artifact, grep_artifact
+  → read_artifact, read_artifact, read_artifact
+  → cat
+  → doc_outline
+  → read_lines, read_lines, read_lines, read_lines, read_lines
+  → read_lines, read_lines, read_lines, read_lines, read_lines
+  → read_lines, read_lines, read_lines, read_lines, read_lines
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → record_evidence, read_lines, read_lines, read_lines, read_lines, read_lines
+  → record_evidence, read_lines, read_lines, read_lines, read_lines, read_lines
+  → search_document, search_document, search_document
+  → read_artifact, read_artifact, read_artifact
+  → read_artifact, read_artifact, read_artifact
+  → read_artifact, read_artifact, read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → search_document, search_document
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines
+  → write_section
+  → read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines
+  → read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → read_lines, read_lines, read_lines, read_lines, grep, grep
+  → grep, grep, read_lines, read_lines, read_lines
+  → grep, grep, read_lines, read_lines, read_lines
+  → read_lines, read_lines, read_lines, read_lines
+  → read_lines, grep, grep, grep, grep
+  → grep, grep, grep
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → read_lines
+  → record_evidence
+  → task_status, search_document, search_document, search_document
+  → read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, search_document
+  → read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, search_document
+  → read_artifact
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → read_artifact
+  → read_lines
+  → read_artifact
+  → read_lines
+  → record_evidence, search_document, search_document
+  → read_artifact, read_artifact
+  → grep_artifact, grep_artifact
+  → grep_artifact, grep_artifact
+  → grep_artifact, grep_artifact
+  → read_artifact, read_artifact
+  → grep_artifact, grep_artifact
+  → grep_artifact, grep_artifact
+  → read_artifact, read_artifact
+  → read_artifact
+  → search_document, search_document
+  → list_evidence, doc_outline
+  → read_artifact, read_artifact
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → read_artifact, read_artifact
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → read_artifact, read_artifact
+  → read_artifact, read_artifact
+  → record_evidence, record_evidence, record_evidence, record_evidence, search_document
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → search_document, grep
+  → read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → grep, grep
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → grep, grep
+  → read_lines, read_lines, read_lines, read_lines, read_lines
+  → grep
+  → read_lines, read_lines, read_lines, read_lines
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+[scenario-a-main] PAUSED: budget: model calls 160/160 used
+  partial report: reports/scenario-a-main/partial_report.md
+scenario-a-main [local] status=paused (budget: model calls 160/160 used) runs=3
+  goal: Study the documents about search in workspace/data/search, identify approaches, limitations and disputed claims, save evidence and build an overview incremental
+  evidence=90 sections=['progress'] compactions=30 queue={}
+  coverage data/search/search_systems_handbook.md: 99 pages / 1404 lines
+  coverage data/search/retrieval_claims_memo.md: 29 pages / 408 lines
+  coverage data/search/vendor_benchmark_notes.md: 3 pages / 18 lines
+  budget: tokens=2922179/4000000, model_calls=160/160, tool_calls=430/600, search_calls=0/15, http_requests=0/60, download_bytes=0/12000000, wall_seconds=1454/9000
+  plan: [done] Orient: list docs, outline handbook, identify 18 chapters; [doing] Read each chapter: extract approach + limitation per chapter; [todo] Find all KEY FACT boxes (K1-K8) with exact values; [todo] Find all Claim H-... and vendor claim V-... and cross-check; [todo] Read supporting docs (memo, vendor notes, bm25 notes, lecture, ops notes); [todo] Record evidence (>=40), write overview sections incrementally; [todo] Complete task
+== run 4 (raised limits again, new process)
+[mcp_es] index=lab2-excerpts es=http://localhost:9200 workspace=D:\fall26\nlp\lab2\workspace
+[scenario-a-main] run 4: resumed with 36 checkpointed messages
+  → task_status, list_evidence
+  → task_status, list_evidence
+  → read_artifact, ls
+  → read_artifact, ls
+  → read_artifact, cat, cat
+  → read_artifact, cat, cat
+  → read_artifact, read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → list_evidence
+  → search_document, search_document, search_document
+  → doc_outline
+  → read_artifact
+  → grep_artifact
+  → grep_artifact
+  → record_evidence, record_evidence, record_evidence
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → doc_outline
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → doc_outline
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → doc_outline
+  → read_artifact
+  → read_artifact
+  → grep
+  → grep
+  → grep
+  → grep
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → record_evidence
+  → grep
+  → grep
+  → grep
+  → record_evidence, record_evidence
+  → grep, grep
+  → read_lines, read_lines, read_lines, read_lines, read_lines
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → search_document, search_document, search_document, search_document
+  → record_evidence, record_evidence, record_evidence
+  → search_document, search_document, search_document
+  → record_evidence, record_evidence
+  → list_evidence
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → list_evidence
+  → list_evidence
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → task_status
+  → list_evidence
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → list_evidence
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_lines, read_lines, read_lines
+[scenario-a-main] PAUSED: budget: model calls 230/230 used
+  partial report: reports/scenario-a-main/partial_report.md
+scenario-a-main [local] status=paused (budget: model calls 230/230 used) runs=4
+  goal: Study the documents about search in workspace/data/search, identify approaches, limitations and disputed claims, save evidence and build an overview incremental
+  evidence=108 sections=['progress'] compactions=41 queue={}
+  coverage data/search/search_systems_handbook.md: 99 pages / 1421 lines
+  coverage data/search/retrieval_claims_memo.md: 29 pages / 408 lines
+  coverage data/search/vendor_benchmark_notes.md: 3 pages / 23 lines
+  budget: tokens=4166598/5000000, model_calls=230/230, tool_calls=534/600, search_calls=0/15, http_requests=0/60, download_bytes=0/12000000, wall_seconds=2006/9000
+  plan: [done] Orient: list docs, outline handbook, identify 18 chapters; [doing] Read each chapter: extract approach + limitation per chapter; [todo] Find all KEY FACT boxes (K1-K8) with exact values; [todo] Find all Claim H-... and vendor claim V-... and cross-check; [todo] Read supporting docs (memo, vendor notes, bm25 notes, lecture, ops notes); [todo] Record evidence (>=40), write overview sections incrementally; [todo] Complete task
+== run 5 (ledger with completion status; new process)
+[mcp_es] index=lab2-excerpts es=http://localhost:9200 workspace=D:\fall26\nlp\lab2\workspace
+[scenario-a-main] run 5: resumed with 11 checkpointed messages
+  → write_section
+  → read_lines, read_lines, read_lines
+  → record_evidence, record_evidence, record_evidence
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → task_status, list_evidence
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → grep, grep, grep
+  → read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines
+  → read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → read_lines, read_lines, read_lines, read_lines, read_lines
+  → grep, grep, grep, grep
+  → read_lines, read_lines, read_lines, read_lines
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → list_evidence
+  → read_artifact
+  → read_artifact
+[scenario-a-main] PAUSED: budget: tool calls 600/600 used
+  partial report: reports/scenario-a-main/partial_report.md
+scenario-a-main [local] status=paused (budget: tool calls 600/600 used) runs=5
+  goal: Study the documents about search in workspace/data/search, identify approaches, limitations and disputed claims, save evidence and build an overview incremental
+  evidence=121 sections=['progress'] compactions=44 queue={}
+  coverage data/search/search_systems_handbook.md: 99 pages / 1421 lines
+  coverage data/search/retrieval_claims_memo.md: 29 pages / 408 lines
+  coverage data/search/vendor_benchmark_notes.md: 3 pages / 23 lines
+  budget: tokens=4550353/5000000, model_calls=249/300, tool_calls=600/600, search_calls=0/15, http_requests=0/60, download_bytes=0/12000000, wall_seconds=2186/9000
+  plan: [done] Orient: list docs, outline handbook, identify 18 chapters; [doing] Read each chapter: extract approach + limitation per chapter; [todo] Find all KEY FACT boxes (K1-K8) with exact values; [todo] Find all Claim H-... and vendor claim V-... and cross-check; [todo] Read supporting docs (memo, vendor notes, bm25 notes, lecture, ops notes); [todo] Record evidence (>=40), write overview sections incrementally; [todo] Complete task
+== run 6 (user turn: write the overview from recorded evidence)
+[mcp_es] index=lab2-excerpts es=http://localhost:9200 workspace=D:\fall26\nlp\lab2\workspace
+[scenario-a-main] run 6: resumed with 17 checkpointed messages
+  → list_evidence
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → task_status
+  → ls, list_evidence
+  → ls, list_evidence
+  → ls, list_evidence
+  → cat, cat
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact, ls
+  → ls, ls, ls
+  → cat, cat, cat
+  → read_artifact, task_status
+  → read_lines, read_lines, read_lines, read_lines
+  → record_evidence, record_evidence, record_evidence, record_evidence
+  → record_evidence, record_evidence, record_evidence
+  → read_lines, read_lines, read_lines, read_lines
+  → record_evidence, record_evidence, record_evidence
+  → read_lines, read_lines, read_lines, read_lines
+  → record_evidence, record_evidence
+  → ls, task_status
+  → ls, ls, ls
+  → cat, cat, cat
+  → read_artifact, cat
+  → read_artifact, cat
+  → read_artifact, cat
+  → read_artifact, cat
+  → read_artifact, cat
+  → task_status, list_evidence
+  → read_artifact
+  → read_artifact
+  → read_artifact, list_evidence
+  → read_artifact, list_evidence
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → list_evidence
+  → list_evidence
+  → read_artifact
+  → record_evidence, record_evidence, record_evidence
+  → read_lines, read_lines, read_lines
+  → record_evidence, record_evidence, record_evidence
+  → read_artifact
+  → read_artifact
+  → list_evidence
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → list_evidence
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → task_status
+  → list_evidence
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → read_artifact
+  → search_document, search_document, search_document
+  → read_lines, read_lines, read_lines, read_lines
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → search_document, search_document, search_document, search_document, search_document, search_document
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → search_document, search_document, search_document, search_document, search_document, search_document
+  → doc_outline
+[scenario-a-main] PAUSED: budget: next call needs a reservation of 22420 tokens but only 6872 remain
+  partial report: reports/scenario-a-main/partial_report.md
+scenario-a-main [local] status=paused (budget: next call needs a reservation of 22420 tokens but only 6872 remain) runs=6
+  goal: Study the documents about search in workspace/data/search, identify approaches, limitations and disputed claims, save evidence and build an overview incremental
+  evidence=128 sections=['progress'] compactions=57 queue={}
+  coverage data/search/search_systems_handbook.md: 99 pages / 1421 lines
+  coverage data/search/retrieval_claims_memo.md: 29 pages / 408 lines
+  coverage data/search/vendor_benchmark_notes.md: 3 pages / 23 lines
+  budget: tokens=5793128/5800000, model_calls=317/330, tool_calls=707/760, search_calls=0/15, http_requests=0/60, download_bytes=0/12000000, wall_seconds=2788/9000
+  plan: [done] Orient: list docs, outline handbook, identify 18 chapters; [doing] Read each chapter: extract approach + limitation per chapter; [todo] Find all KEY FACT boxes (K1-K8) with exact values; [todo] Find all Claim H-... and vendor claim V-... and cross-check; [todo] Read supporting docs (memo, vendor notes, bm25 notes, lecture, ops notes); [todo] Record evidence (>=40), write overview sections incrementally; [todo] Complete task

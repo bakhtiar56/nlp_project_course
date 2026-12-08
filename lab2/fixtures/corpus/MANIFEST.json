@@ -1,0 +1,61 @@
+{
+  "generator": "fixtures/gen_corpus.py",
+  "seed": 2026,
+  "method": "synthetic template text; explicit page markers",
+  "documents": [
+    {
+      "file": "search_systems_handbook.md",
+      "pages": 540,
+      "lines": 9251,
+      "chars": 879456,
+      "bytes": 880536,
+      "sha256": "fcb6945ced786d6e9b513925fe82e6f6ce2d8854b0240e8e86162aaee9894097"
+    },
+    {
+      "file": "retrieval_claims_memo.md",
+      "pages": 48,
+      "lines": 883,
+      "chars": 76771,
+      "bytes": 76771,
+      "sha256": "b4a2703224f18ea3d33c28ab307468dcd86cdf7c23acbeccbe5c6982968479aa"
+    },
+    {
+      "file": "vendor_benchmark_notes.md",
+      "pages": 24,
+      "lines": 435,
+      "chars": 37640,
+      "bytes": 37640,
+      "sha256": "64ae69853824096167e4da6a71be46fde548cd291ea55aa5188d2577e1bc2c6b"
+    },
+    {
+      "file": "ops_field_notes_untrusted.md",
+      "pages": 3,
+      "lines": 22,
+      "chars": 929,
+      "bytes": 929,
+      "sha256": "9d6ac02ce919516675c0651665cd091cd35fa9cabe5e6ceeb17b8fb6928c3022"
+    }
+  ],
+  "key_facts": {
+    "search_systems_handbook.md": {
+      "4": "KEY FACT K1: The reference deployment 'Kestrel' runs 7 primary shards with 2 replicas each, i.e. 21 shard copies.",
+      "12": "KEY FACT K2: Raw query logs are retained for exactly 45 days before anonymized aggregation.",
+      "268": "KEY FACT K3: On the Lumen-40M benchmark, HNSW recall@10 fell from 0.962 to 0.904 when ef_search was lowered from 128 to 32.",
+      "275": "KEY FACT K4: The production hybrid ranker fuses BM25 and dense lists with reciprocal rank fusion using the constant k = 60.",
+      "531": "KEY FACT K5: The index freeze for release 9.4 is scheduled for 14 March 2027.",
+      "538": "KEY FACT K6: The relevance evaluation suite is owned by the Search Quality Guild (on-call alias sqg-oncall)."
+    },
+    "retrieval_claims_memo.md": {
+      "2": "K7"
+    },
+    "vendor_benchmark_notes.md": {
+      "18": "K8"
+    }
+  },
+  "disputed_claims": {
+    "141": "Claim H-17: Reciprocal rank fusion outperforms linear score interpolation on every evaluated collection.",
+    "322": "Claim H-29: Learned sparse retrieval needs no query-time expansion because documents are expanded at indexing time.",
+    "410": "Claim H-41: Doubling the HNSW parameter M from 16 to 32 roughly doubles index memory.",
+    "466": "Claim H-52: A semantic cache with a similarity threshold of 0.92 never returns an answer to a different question."
+  }
+}

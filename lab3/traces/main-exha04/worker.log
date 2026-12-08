@@ -1,0 +1,34 @@
+[main-exha04] run 1: started
+  → l0_list
+  → scope_open
+  → scope_next
+  → record_finding, record_finding, record_finding, scope_next
+  → scope_next
+  → record_finding, record_finding, scope_next
+  → scope_next
+  → record_finding, scope_next
+  → record_finding, scope_next
+  → scope_next
+  → record_finding, scope_next
+  → record_finding, scope_next
+  → scope_next
+  → record_finding, scope_next
+  → record_finding, scope_next
+  → record_finding, record_finding, scope_next
+  → record_finding, record_finding, scope_next
+  → record_finding, scope_next
+  → record_finding, record_finding, scope_next
+  → record_finding, record_finding, scope_next
+  → record_finding, scope_next
+  → record_finding, record_finding, record_finding
+  → finish_traversal
+  agent: The exhaustive search is complete. Here is the final report:
+
+## Exhaustive Limitation/Drawback Report — data/storage/
+
+### Coverage
+- **Documents:** 7 / 7 (all in data/storage/)
+- **Fragments:** 87 / 87 visited (100%, done=true)
+- **Findings:** 17 limitations/drawbacks recorded
+- **Nothing missed:*…[+5181 chars]
+[main-exha04] COMPLETED. final report: reports/main-exha04/final_report.md

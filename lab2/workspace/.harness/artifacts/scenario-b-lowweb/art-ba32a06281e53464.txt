@@ -1,0 +1,128 @@
+{
+  ok: true
+  tool: queue_status
+  counts:
+    discovered: 5
+    done: 4
+    error: 1
+    selected: 8
+  queries: [3 items]
+    - {"query": "LLM agent state storage approaches memory persistence", "provider": "fixture", "page": 1, "results": 8, "new_urls": 8}
+    - {"query": "state management for LLM agents limitations comparison", "provider": "fixture", "page": 1, "results": 8, "new_urls": 8}
+    - {"query": "LangGraph state management checkpointer agent state persistence", "provider": "fixture", "page": 1, "results": 8, "new_urls": 1}
+  entries: [15 items]
+    [0]:
+      url_id: u-04501c64
+      url: http://127.0.0.1:8765/articles/rolling-summaries-overview.html
+      title: Rolling summaries as agent memory (overview)
+      status: done
+      reason: Rolling summaries as agent memory overview - summary-based state approach
+      snippet: Older turns are periodically replaced by a model-written summary. Limitations: details dropped by a summary cannot be recovered.
+      final_url: http://127.0.0.1:8765/articles/rolling-summaries-overview.html
+      http_status: 200
+      document_path: data/web/127.0.0.1-8765/rolling-summaries-as-agent-memory-overview-u-04501c64.md
+      error: null
+    [1]:
+      url_id: u-0d5f6ebe
+      url: http://127.0.0.1:8765/articles/sqlite-checkpoints-benchmarks.html
+      title: SQLite checkpointing for single-process agents (benchmarks)
+      status: discovered
+      reason: null
+      snippet: The graph state is serialized after each step into a local SQLite file. Limitations: single writer limits concurrency.
+    [2]:
+      url_id: u-2a22a923
+      url: http://127.0.0.1:8765/articles/sqlite-checkpoints-overview.html
+      title: SQLite checkpointing for single-process agents (overview)
+      status: done
+      reason: SQLite checkpointing overview - local file-based state persistence
+      snippet: The graph state is serialized after each step into a local SQLite file. Limitations: single writer limits concurrency.
+      final_url: http://127.0.0.1:8765/articles/sqlite-checkpoints-overview.html
+      http_status: 200
+      document_path: data/web/127.0.0.1-8765/sqlite-checkpointing-for-single-process-agents-ove-u-2a22a923.md
+      error: null
+    [3]:
+      url_id: u-51d95895
+      url: http://127.0.0.1:8765/articles/redis-state-overview.html
+      title: Redis for fast ephemeral agent state (overview)
+      status: done
+      reason: Redis ephemeral agent state overview - need approach description and limitations
+      snippet: In-memory keys hold the working state with optional persistence. Limitations: data loss on crash without AOF persistence.
+      final_url: http://127.0.0.1:8765/articles/redis-state-overview.html
+      http_status: 200
+      document_path: data/web/127.0.0.1-8765/redis-for-fast-ephemeral-agent-state-overview-u-51d95895.md
+      error: null
+    - {"url_id": "u-76a7755d", "url": "http://127.0.0.1:8765/articles/full-benchmark-dump.html", "title": "Full benchmark dump: agent memory stores (6 MB)", "status": "discovered", "reason": null, "snippet": "Raw benchmark tables comparing agent state storage approaches."}
+    [5]:
+      url_id: u-86280246
+      url: http://127.0.0.1:8765/articles/full-context-history-overview.html
+      title: Keeping the full conversation history in context (overview)
+      status: done
+      reason: Full conversation history in context overview - simplest state store approach
+      snippet: The simplest state store is the prompt itself: every turn is replayed. Limitations: cost grows linearly with every turn.
+      final_url: http://127.0.0.1:8765/articles/full-context-history-overview.html
+      http_status: 200
+      document_path: data/web/127.0.0.1-8765/keeping-the-full-conversation-history-in-context-o-u-86280246.md
+      error: null
+    [6]:
+      url_id: u-9de2e346
+      url: http://127.0.0.1:8765/articles/sqlite-checkpoints-limitations.html
+      title: SQLite checkpointing for single-process agents (limitations)
+      status: selected
+      reason: Overview + limitations pages for 6 state-storage approaches: Redis (ephemeral), full context history, rolling summaries, SQLite checkpoints, PostgreSQL checkpointers, CRDTs. Needed to compare limitations side by side.
+      snippet: The graph state is serialized after each step into a local SQLite file. Limitations: single writer limits concurrency.
+    [7]:
+      url_id: u-a9d0a049
+      url: http://127.0.0.1:8765/articles/full-context-history-limitations.html
+      title: Keeping the full conversation history in context (limitations)
+      status: selected
+      reason: Overview + limitations pages for 6 state-storage approaches: Redis (ephemeral), full context history, rolling summaries, SQLite checkpoints, PostgreSQL checkpointers, CRDTs. Needed to compare limitations side by side.
+      snippet: The simplest state store is the prompt itself: every turn is replayed. Limitations: cost grows linearly with every turn.
+    [8]:
+      url_id: u-af043afd
+      url: http://127.0.0.1:8765/articles/redis-state-limitations.html
+      title: Redis for fast ephemeral agent state (limitations)
+      status: selected
+      reason: Overview + limitations pages for 6 state-storage approaches: Redis (ephemeral), full context history, rolling summaries, SQLite checkpoints, PostgreSQL checkpointers, CRDTs. Needed to compare limitations side by side.
+      snippet: In-memory keys hold the working state with optional persistence. Limitations: data loss on crash without AOF persistence.
+    [9]:
+      url_id: u-d262c6e8
+      url: http://127.0.0.1:8765/articles/redis-state-benchmarks.html
+      title: Redis for fast ephemeral agent state (benchmarks)
+      status: discovered
+      reason: null
+      snippet: In-memory keys hold the working state with optional persistence. Limitations: data loss on crash without AOF persistence.
+    [10]:
+      url_id: u-e631203b
+      url: http://127.0.0.1:8765/articles/full-context-history-benchmarks.html
+      title: Keeping the full conversation history in context (benchmarks)
+      status: discovered
+      reason: null
+      snippet: The simplest state store is the prompt itself: every turn is replayed. Limitations: cost grows linearly with every turn.
+    [11]:
+      url_id: u-607972ad
+      url: http://127.0.0.1:8765/articles/rolling-summaries-limitations.html
+      title: Rolling summaries as agent memory (limitations)
+      status: selected
+      reason: Overview + limitations pages for 6 state-storage approaches: Redis (ephemeral), full context history, rolling summaries, SQLite checkpoints, PostgreSQL checkpointers, CRDTs. Needed to compare limitations side by side.
+      snippet: Older turns are periodically replaced by a model-written summary. Limitations: details dropped by a summary cannot be recovered.
+    [12]:
+      url_id: u-ac538d3b
+      url: http://127.0.0.1:8765/articles/crdt-shared-state-overview.html
+      title: CRDTs for shared multi-agent state (overview)
+      status: selected
+      reason: Overview + limitations pages for 6 state-storage approaches: Redis (ephemeral), full context history, rolling summaries, SQLite checkpoints, PostgreSQL checkpointers, CRDTs. Needed to compare limitations side by side.
+      snippet: Conflict-free replicated data types merge concurrent updates from several agents. Limitations: limited data types.
+    [13]:
+      url_id: u-b8800a29
+      url: http://127.0.0.1:8765/articles/crdt-shared-state-limitations.html
+      title: CRDTs for shared multi-agent state (limitations)
+      status: selected
+      reason: Overview + limitations pages for 6 state-storage approaches: Redis (ephemeral), full context history, rolling summaries, SQLite checkpoints, PostgreSQL checkpointers, CRDTs. Needed to compare limitations side by side.
+      snippet: Conflict-free replicated data types merge concurrent updates from several agents. Limitations: limited data types.
+    [14]:
+      url_id: u-d6dd7eed
+      url: http://127.0.0.1:8765/articles/postgres-checkpoints-overview.html
+      title: PostgreSQL checkpointers for production agents (overview)
+      status: selected
+      reason: Overview + limitations pages for 6 state-storage approaches: Redis (ephemeral), full context history, rolling summaries, SQLite checkpoints, PostgreSQL checkpointers, CRDTs. Needed to compare limitations side by side.
+      snippet: A relational database stores checkpoints for many threads and workers. Limitations: operational overhead of a database.

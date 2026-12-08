@@ -1,0 +1,31 @@
+[worker] pid 5108 task_queue=lab4-agents temporal=localhost:7233
+Completing activity as failed ({'activity_id': '3', 'activity_type': 'publish_report', 'attempt': 1, 'namespace': 'default', 'task_queue': 'lab4-agents', 'workflow_id': 'topic-report-2026-12-04T14:45:00Z', 'workflow_run_id': '01a24184-02df-73f6-8f76-26c938bc0c48', 'workflow_type': 'TopicReportWorkflow'})
+Traceback (most recent call last):
+  File "d:\fall26\nlp\lab4\automation\activities.py", line 236, in publish_report
+    res = await asyncio.to_thread(publish, cfg.root, run["task_id"],
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\fall26\nlp\lab4\automation\reports.py", line 128, in publish
+    raise RuntimeError("injected failure after writing the report file (before registration)")
+RuntimeError: injected failure after writing the report file (before registration)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\fall26\nlp\lab4\.venv\Lib\site-packages\temporalio\worker\_activity.py", line 398, in _handle_start_activity_task
+    result = await self._execute_activity(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\fall26\nlp\lab4\.venv\Lib\site-packages\temporalio\worker\_activity.py", line 739, in _execute_activity
+    return await impl.execute_activity(input)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\fall26\nlp\lab4\.venv\Lib\site-packages\temporalio\worker\_activity.py", line 948, in execute_activity
+    return await input.fn(*input.args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\fall26\nlp\lab4\automation\activities.py", line 242, in publish_report
+    raise ApplicationError(str(exc)) from exc
+temporalio.exceptions.ApplicationError: injected failure after writing the report file (before registration)

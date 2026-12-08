@@ -1,0 +1,130 @@
+{
+  "document_id": "doc-2946594d8e",
+  "path": "data/search/es_mapping_cheatsheet.md",
+  "folder": "search",
+  "title": "Elasticsearch mapping cheat sheet",
+  "description": "Study notes on Elasticsearch mapping, covering inverted indexes, analyzers, BM25, hybrid retrieval, vector retrieval, HNSW, chunking, highlighting, query expansion, and evaluation.",
+  "summary": "This document is a cheat sheet for Elasticsearch mapping. It covers motivation (inverted indexes, BM25, analyzers, HNSW, chunking), indexing (analyzers, hybrid retrieval, phrase queries, positional postings, navigational index), query processing (pagination, exact-match search, dense retrieval), scoring (BM25, hybrid retrieval), vector retrieval (chunking, HNSW, dense retrieval), evaluation (judged queries, precision at k), and practical advice (keyword sub-fields for identifiers).",
+  "keywords": [
+    "Elasticsearch",
+    "mapping",
+    "inverted index",
+    "BM25",
+    "analyzer",
+    "hybrid retrieval",
+    "vector retrieval",
+    "HNSW",
+    "chunking",
+    "evaluation"
+  ],
+  "content_hash": "sha256:2946594d8e2475116403e6603c1aa041eba45a518391c7e5c8ebea1a28d17281",
+  "n_lines": 52,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-2946594d8e#s01",
+      "title": "Title and overview",
+      "start_line": 1,
+      "end_line": 4,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title and brief description of the Elasticsearch mapping cheat sheet.",
+      "fragment_ids": [
+        "doc-2946594d8e#f001"
+      ]
+    },
+    {
+      "section_id": "doc-2946594d8e#s02",
+      "title": "Motivation",
+      "start_line": 5,
+      "end_line": 10,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Why mapping matters: inverted indexes, query expansion, highlighting, BM25 scoring, evaluation with judged queries, analyzers, HNSW, and chunking.",
+      "fragment_ids": [
+        "doc-2946594d8e#f002"
+      ]
+    },
+    {
+      "section_id": "doc-2946594d8e#s03",
+      "title": "Indexing",
+      "start_line": 11,
+      "end_line": 17,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Indexing concepts: analyzers, hybrid retrieval with reciprocal rank fusion, phrase queries, positional postings, highlighting, chunking, BM25, dense retrieval, inverted indexes, and navigational indexes.",
+      "fragment_ids": [
+        "doc-2946594d8e#f003"
+      ]
+    },
+    {
+      "section_id": "doc-2946594d8e#s04",
+      "title": "Query processing",
+      "start_line": 18,
+      "end_line": 24,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Query processing: pagination with search-after, inverted indexes, hybrid retrieval, BM25, exact-match keyword fields, chunking, dense retrieval, HNSW, navigational indexes, and query expansion.",
+      "fragment_ids": [
+        "doc-2946594d8e#f004"
+      ]
+    },
+    {
+      "section_id": "doc-2946594d8e#s05",
+      "title": "Scoring",
+      "start_line": 25,
+      "end_line": 32,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Scoring: pagination, HNSW, analyzers, chunking, highlighting, inverted indexes, exact-match keyword fields, phrase queries, hybrid retrieval, navigational indexes, BM25, and evaluation.",
+      "fragment_ids": [
+        "doc-2946594d8e#f005"
+      ]
+    },
+    {
+      "section_id": "doc-2946594d8e#s06",
+      "title": "Vector retrieval",
+      "start_line": 33,
+      "end_line": 40,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Vector retrieval: chunking, phrase queries, HNSW, dense retrieval, analyzers, BM25, pagination, inverted indexes, evaluation, hybrid retrieval, query expansion, and highlighting.",
+      "fragment_ids": [
+        "doc-2946594d8e#f006"
+      ]
+    },
+    {
+      "section_id": "doc-2946594d8e#s07",
+      "title": "Evaluation",
+      "start_line": 41,
+      "end_line": 47,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Evaluation: inverted indexes, highlighting, judged queries, precision at k, pagination, dense retrieval, analyzers, phrase queries, HNSW, chunking, and hybrid retrieval.",
+      "fragment_ids": [
+        "doc-2946594d8e#f007"
+      ]
+    },
+    {
+      "section_id": "doc-2946594d8e#s08",
+      "title": "Practical advice",
+      "start_line": 48,
+      "end_line": 52,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Practical advice: inverted indexes, HNSW, pagination, analyzers, navigational indexes, hybrid retrieval, keyword sub-fields for identifiers, and HNSW trade-offs.",
+      "fragment_ids": [
+        "doc-2946594d8e#f008"
+      ]
+    }
+  ],
+  "n_fragments": 8,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 8,
+    "sections_chosen": 8
+  },
+  "built_at": "2026-12-02T15:06:53+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

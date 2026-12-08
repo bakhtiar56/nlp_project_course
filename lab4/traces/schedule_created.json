@@ -1,0 +1,17 @@
+{
+  "id": "topic-report",
+  "paused": false,
+  "every_s": [
+    900.0
+  ],
+  "overlap": "1",
+  "num_actions": 0,
+  "skipped_overlap": 0,
+  "recent": [],
+  "running": [],
+  "next": [
+    "2026-12-04 14:15:00+00:00",
+    "2026-12-04 14:30:00+00:00",
+    "2026-12-04 14:45:00+00:00"
+  ]
+}

@@ -1,0 +1,105 @@
+
+== L0/L1/L2 corpus
+PASS  corpus: 48 documents (47 with L1), 341 L2 fragments, folders {'checkpointing': 6, 'distributed': 5, 'instructions': 1, 'meetings': 5, 'ml': 5, 'projects': 5, 'search': 13, 'storage': 7, 'unsorted': 1}
+PASS  every non-empty document has a current L1 (empty files: 1)
+PASS  every L2 fragment's text equals the file at its line range and lies in its L1 section []
+PASS  L2 stores ALL text: every non-blank line is in a fragment []
+PASS  fragment ids unique; prev/next chain consistent
+PASS  content-dependent structure: 16 documents where the agent's sections differ from detected headings, e.g. [('stream_checkpoint_comparison.txt', {'source': 'agent', 'detected_headings': 8, 'sections_chosen': 9}), ('quorum_replication_notes.md', {'source': 'agent', 'detected_headings': 7, 'sections_chosen': 8}), ('raft_consensus_lecture.md', {'source': 'agent', 'detected_headings': 7, 'sections_chosen': 6})]
+
+== Elasticsearch
+PASS  ES counts l0=48 l1=47 l2=341 match disk (48/47/341)
+PASS  ES L2 ids unique and equal to disk ids
+PASS  ES L2 text equals disk for 43 sampled fragments []
+PASS  frozen manifest (44 documents) matches the catalog ids/hashes []
+
+== ingest-initial [ingest] status=completed runs=4 parent=None
+PASS  75 model calls, every request estimate <= admissible input 55808
+PASS  token estimate >= provider-reported input on 73 calls (peak 30870)
+PASS  usage within limits: tokens 1639635/6000000, calls 75/220
+PASS  266 tool results within per-call cap (4 offloaded to artifacts)
+PASS  7 compactions, all below admissible input afterwards
+PASS  ingestion status completed
+PASS  43 write_l1 outcomes: {'created': 43}
+
+== ingest-new-files [ingest] status=completed runs=1 parent=None
+PASS  11 model calls, every request estimate <= admissible input 55808
+PASS  token estimate >= provider-reported input on 11 calls (peak 19308)
+PASS  usage within limits: tokens 146961/6000000, calls 11/220
+PASS  30 tool results within per-call cap (0 offloaded to artifacts)
+PASS  ingestion status completed
+PASS  4 write_l1 outcomes: {'created': 4}
+
+== main [main] status=idle runs=18 parent=None
+PASS  95 model calls, every request estimate <= admissible input 39808
+PASS  token estimate >= provider-reported input on 95 calls (peak 24740)
+PASS  usage within limits: tokens 3102011/9000000, calls 182/400
+PASS  147 tool results within per-call cap (10 offloaded to artifacts)
+PASS  10 compactions, all below admissible input afterwards
+PASS  subtask spending rolled up into this task (4 subtasks: ['main-deep01', 'main-deep02', 'main-exha03', 'main-exha04'])
+PASS  18 answers; citations valid 237/237
+PASS  3 natural-language delegations: 'Investigate all checkpoint approaches described in this corpus. For ea'; 'Extract all limitations, drawbacks, and constraints from the 7 storage'; 'Check every document in the data/storage/ folder and list every limita'
+
+== main-deep01 [deep] status=completed runs=2 parent=main
+PASS  30 model calls, every request estimate <= admissible input 39808
+PASS  token estimate >= provider-reported input on 30 calls (peak 25626)
+PASS  usage within limits: tokens 568693/900000, calls 30/40
+PASS  140 tool results within per-call cap (2 offloaded to artifacts)
+PASS  4 compactions, all below admissible input afterwards
+PASS  46 evidence/findings, every quote verified in its L2 fragment []
+PASS  result for parent: status=completed keys=['answer', 'assignment', 'conclusions', 'evidence', 'kind', 'open_questions', 'parent_task_id', 'status', 'task_id', 'unsupported_conclusions', 'usage']
+PASS  2 search rounds
+PASS  level navigation: searches per level {'L1': 2}, l1_open/l2_read calls 73
+
+== main-deep02 [deep] status=completed runs=1 parent=main
+PASS  11 model calls, every request estimate <= admissible input 43904
+PASS  token estimate >= provider-reported input on 11 calls (peak 23860)
+PASS  usage within limits: tokens 187144/900000, calls 11/40
+PASS  49 tool results within per-call cap (16 offloaded to artifacts)
+PASS  1 compactions, all below admissible input afterwards
+PASS  16 evidence/findings, every quote verified in its L2 fragment []
+PASS  result for parent: status=completed keys=['answer', 'assignment', 'conclusions', 'evidence', 'kind', 'open_questions', 'parent_task_id', 'status', 'task_id', 'unsupported_conclusions', 'usage']
+PASS  3 search rounds
+PASS  level navigation: searches per level {'L2': 3}, l1_open/l2_read calls 26
+
+== main-exha03 [exhaustive] status=completed runs=2 parent=main
+PASS  28 model calls, every request estimate <= admissible input 43904
+PASS  token estimate >= provider-reported input on 28 calls (peak 24958)
+PASS  usage within limits: tokens 475834/2500000, calls 28/70
+PASS  88 tool results within per-call cap (0 offloaded to artifacts)
+PASS  3 compactions, all below admissible input afterwards
+PASS  57 evidence/findings, every quote verified in its L2 fragment []
+PASS  result for parent: status=completed keys=['answer', 'assignment', 'coverage', 'covered_documents', 'findings', 'kind', 'parent_task_id', 'scope', 'status', 'task_id', 'traversals', 'uncovered']
+PASS  no top-k / vector / ranked search in the trace (0 unranked traversal pages)
+PASS  complete coverage: 87/87 fragments, 7/7 documents; traversals complete
+FAIL  all 15 marked control mentions found (incl. late pages); unmarked (semantic) found 1/2; missing ['LIM-14']
+
+== main-exha04 [exhaustive] status=completed runs=1 parent=main
+PASS  18 model calls, every request estimate <= admissible input 43904
+PASS  token estimate >= provider-reported input on 18 calls (peak 25093)
+PASS  usage within limits: tokens 268797/2500000, calls 18/100
+PASS  33 tool results within per-call cap (0 offloaded to artifacts)
+PASS  2 compactions, all below admissible input afterwards
+PASS  17 evidence/findings, every quote verified in its L2 fragment []
+PASS  result for parent: status=completed keys=['answer', 'assignment', 'coverage', 'covered_documents', 'findings', 'kind', 'parent_task_id', 'scope', 'status', 'task_id', 'traversals', 'uncovered']
+PASS  no top-k / vector / ranked search in the trace (0 unranked traversal pages)
+PASS  complete coverage: 87/87 fragments, 7/7 documents; traversals complete
+PASS  all 15 marked control mentions found (incl. late pages); unmarked (semantic) found 2/2; missing []
+
+== Search method x level combinations seen in traces
+      ('deep', 'fulltext', 'L1'): 1
+      ('deep', 'fulltext', 'L2'): 2
+      ('deep', 'grep', 'L2'): 1
+      ('deep', 'vector', 'L1'): 1
+      ('main', 'fulltext', 'L1'): 1
+      ('main', 'fulltext', 'L2'): 16
+      ('main', 'grep', 'L1'): 2
+      ('main', 'grep', 'L2'): 10
+      ('main', 'vector', 'L1'): 1
+      ('main', 'vector', 'L2'): 6
+PASS  all six method/level combinations used by main/deep agents: [('fulltext', 'L1'), ('fulltext', 'L2'), ('grep', 'L1'), ('grep', 'L2'), ('vector', 'L1'), ('vector', 'L2')]
+
+== Secrets
+PASS  no API keys in traces/reports/levels/fixtures []
+
+TOTAL: PASS 70 / FAIL 1

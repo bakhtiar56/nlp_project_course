@@ -1,0 +1,2 @@
+[worker] pid 1552 task_queue=lab4-agents temporal=localhost:7233
+[mcp_es] index=lab4-excerpts es=http://localhost:9200 workspace=D:\fall26\nlp\lab4\workspace

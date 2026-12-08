@@ -1,0 +1,23 @@
+{
+  ok: true
+  tool: read_lines
+  path: data/search/search_systems_handbook.md
+  document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+  content_hash: sha256:4dba6fe136c923eca8b2fb5088871e4becc31ed868f69d4970455b3617b4489c
+  lines: [2 items]
+    [0]: 7439
+    [1]: 7446
+  pages: [2 items]
+    [0]: 435
+    [1]: 435
+  line_count: 9251
+  text: |
+    7439| ## Chapter 15: Agent memory and state
+    7440| 
+    7441| ### 15.1 Agent memory and state — summaries that replace old turns
+    7442| 
+    7443| This section examines how the agent state store handles vector memories of past episodes. In the Osprey deployment the team documented the approach in design note DN-435-1, which describes the trade-off between resume success and context tokens and records the decision taken after review.
+    7444| 
+    7445| Experiment E-435-48 measured context tokens on Orchid-QA. The baseline reached 0.936 and the variant using structured task ledgers with explicit status reached 0.896 (-0.04), averaged over 7 runs with 1000 judged queries. The authors note that the difference was statistically significant at p < 0.05.
+    7446| 
+  more: true

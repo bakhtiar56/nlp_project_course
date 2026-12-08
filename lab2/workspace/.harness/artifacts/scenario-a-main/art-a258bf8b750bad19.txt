@@ -1,0 +1,388 @@
+{
+  ok: true
+  tool: list_evidence
+  total: 108
+  offset: 40
+  evidence: [40 items]
+    [0]:
+      evidence_id: E041
+      kind: fact
+      claim: Memo section 1: E-1001-69 win rate Saffron-News baseline 0.603 variant 0.669 (+0.066) significant p<0.05 500 judged queries; E-1001-88 nDCG@10 Saffron-News baseline 0.353 variant 0.293 (-0.06) significant p<0.05 1850 judged queries; E-1001-59 added latency Saffron-News baseline 0.904 variant 0.985 (+0.081) significant p<0.05 1850 judged queries. Limitation: Fusion doubles retrieval cost (IR-631). Approach: cascades default, linear interpolation opt-in.
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 1
+      start_line: 5
+      end_line: 19
+      pinned: 1
+    [1]:
+      evidence_id: E042
+      kind: fact
+      claim: Memo section 8: E-1008-51 staleness window Orchid-QA baseline 0.302 variant 0.322 (+0.02) not significant 500 judged queries; E-1008-90 staleness window Orchid-QA baseline 0.933 variant 1.051 (+0.118) significant 500 judged queries; E-1008-57 staleness window Orchid-QA baseline 0.906 variant 1.003 (+0.097) significant 1000 judged queries. Limitation: Stale results after index updates (IR-445). Approach: posting-list caches default, time-to-live opt-in.
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 8
+      start_line: 141
+      end_line: 154
+      pinned: 1
+    [2]:
+      evidence_id: E043
+      kind: fact
+      claim: Memo section 21: E-1021-46 win rate Harbor-Code baseline 0.927 variant 1.01 (+0.083) significant p<0.05 500 judged queries; E-1021-91 nDCG@10 Harbor-Code baseline 0.481 variant 0.46 (-0.021) not significant 200 judged queries. Limitation: Fusion weights drift with traffic (IR-691). Approach: linear interpolation default, RRF opt-in.
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 21
+      start_line: 373
+      end_line: 384
+      pinned: 1
+    [3]:
+      evidence_id: E044
+      kind: disputed
+      claim: Memo section 33: E-1033-91 added latency Tundra-Legal baseline 0.789 variant 0.837 (+0.048) significant p<0.05 200 judged queries; E-1033-61 win rate Tundra-Legal baseline 0.481 variant 0.515 (+0.034) significant p<0.05 1850 judged queries. Limitation: Fusion weights drift with traffic (IR-495). Dispute of H-41: doubling M from 16 to 32 increased measured index memory by 38 percent, not 100 percent; neighbour lists are only part of the footprint.
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 33
+      start_line: 591
+      end_line: 606
+      pinned: 1
+    [4]:
+      evidence_id: E045
+      kind: disputed
+      claim: Memo section 40: E-1040-89 memory per entry Lumen-40M baseline 0.507 variant 0.474 (-0.033) significant p<0.05 200 judged queries; E-1040-96 hit rate Lumen-40M baseline 0.678 variant 0.708 (+0.03) not significant 1000 judged queries. Limitation: Stale results after index updates (IR-386). Dispute of H-52: with 0.92 similarity threshold the semantic cache returned an answer to a different question in 2.1 percent of sampled hits.
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 40
+      start_line: 725
+      end_line: 736
+      pinned: 1
+    [5]:
+      evidence_id: E046
+      kind: disputed
+      claim: Dispute of H-29: on Tundra-Legal, adding query-time expansion to the learned sparse model improved nDCG@10 from 0.412 to 0.447, contradicting the claim that no query-time expansion is needed.
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 21
+      start_line: 385
+      end_line: 385
+      pinned: 1
+    [6]:
+      evidence_id: E047
+      kind: fact
+      claim: Memo section 1: Hybrid retrieval - E-1001-69 win rate Saffron-News baseline 0.603 variant 0.669 (+0.066) significant p<0.05 500 judged queries; E-1001-88 nDCG@10 Saffron-News baseline 0.353 variant 0.293 (-0.06) significant p<0.05 1850 judged queries; limitation: fusion doubles retrieval cost (IR-631)
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 1
+      start_line: 5
+      end_line: 19
+      pinned: 1
+    [7]:
+      evidence_id: E048
+      kind: fact
+      claim: Memo section 6: Learned sparse retrieval - E-1006-72 nDCG@10 Orchid-QA baseline 0.433 variant 0.385 (-0.048) significant p<0.05 1850 judged queries; E-1006-76 nDCG@10 Orchid-QA baseline 0.75 variant 0.775 (+0.025) not significant 500 judged queries; limitation: encoding cost moves from query time to indexing time (IR-815)
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 6
+      start_line: 103
+      end_line: 112
+      pinned: 1
+    [8]:
+      evidence_id: E049
+      kind: fact
+      claim: Memo section 8: Caching - E-1008-51 staleness window Orchid-QA baseline 0.302 variant 0.322 (+0.02) not significant 500 judged queries; E-1008-90 staleness window Orchid-QA baseline 0.933 variant 1.051 (+0.118) significant 500 judged queries; limitation: stale results after index updates (IR-445)
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 8
+      start_line: 139
+      end_line: 154
+      pinned: 1
+    [9]:
+      evidence_id: E050
+      kind: fact
+      claim: Memo section 13: Hybrid retrieval - E-1013-92 nDCG@10 Saffron-News baseline 0.524 variant 0.526 (+0.002) not significant 1000 judged queries; E-1013-92 added latency Saffron-News baseline 0.465 variant 0.513 (+0.048) significant p<0.05 1000 judged queries; limitation: fusion weights tuned offline drift with traffic (IR-818)
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 13
+      start_line: 233
+      end_line: 242
+      pinned: 1
+    [10]:
+      evidence_id: E051
+      kind: fact
+      claim: Memo section 21: Hybrid retrieval - E-1021-46 win rate Harbor-Code baseline 0.927 variant 1.01 (+0.083) significant p<0.05 500 judged queries; E-1021-91 nDCG@10 Harbor-Code baseline 0.481 variant 0.46 (-0.021) not significant 200 judged queries; limitation: fusion weights drift with traffic (IR-691)
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 21
+      start_line: 373
+      end_line: 382
+      pinned: 1
+    [11]:
+      evidence_id: E052
+      kind: fact
+      claim: Memo section 23: Approximate nearest neighbour search - E-1023-69 p99 latency Lumen-40M baseline 0.796 variant 0.841 (+0.045) significant p<0.05 1850 judged queries; E-1023-54 p99 latency Lumen-40M baseline 0.65 variant 0.673 (+0.023) not significant 200 judged queries; limitation: recall degrades silently when ef_search lowered (IR-642)
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 23
+      start_line: 409
+      end_line: 418
+      pinned: 1
+    [12]:
+      evidence_id: E053
+      kind: fact
+      claim: Memo section 33: Hybrid retrieval - E-1033-91 added latency Tundra-Legal baseline 0.789 variant 0.837 (+0.048) significant p<0.05 200 judged queries; E-1033-61 win rate Tundra-Legal baseline 0.481 variant 0.515 (+0.034) significant p<0.05 1850 judged queries; limitation: fusion weights drift with traffic (IR-495); Dispute of H-41: doubling M from 16 to 32 increased measured index memory by 38 percent, not 100 percent
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 33
+      start_line: 591
+      end_line: 600
+      pinned: 1
+    [13]:
+      evidence_id: E054
+      kind: fact
+      claim: Memo section 35: Approximate nearest neighbour search - E-1035-75 memory footprint Saffron-News baseline 0.455 variant 0.535 (+0.08) significant p<0.05 1000 judged queries; E-1035-45 p99 latency Saffron-News baseline 0.416 variant 0.434 (+0.018) not significant 1000 judged queries; limitation: graph construction is memory-hungry (IR-406)
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 35
+      start_line: 629
+      end_line: 638
+      pinned: 1
+    [14]:
+      evidence_id: E055
+      kind: fact
+      claim: Memo section 40: E-1040-60 hit rate Lumen-40M baseline 0.761 → variant 0.717 (-0.044), significant p<0.05, 1850 judged queries; E-1040-89 memory per entry Lumen-40M baseline 0.507 → variant 0.474 (-0.033), significant p<0.05, 200 judged queries; E-1040-96 hit rate Lumen-40M baseline 0.678 → variant 0.708 (+0.03), not significant, 1000 judged queries; limitation: stale results after index updates (IR-386); approach: TTL tied to index refresh default, semantic caches keyed by embedding similarity opt-in (Saffron-News benefit small); open question Q-1040 on low-traffic collections; Dispute of H-5
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 40
+      start_line: 719
+      end_line: 735
+      pinned: 1
+    [15]:
+      evidence_id: E056
+      kind: fact
+      claim: Memo section 41: E-1041-79 win rate Quill-Support baseline 0.674 → variant 0.731 (+0.057), significant p<0.05, 1850 judged queries; E-1041-91 nDCG@10 Quill-Support baseline 0.448 → variant 0.391 (-0.057), significant p<0.05, 200 judged queries; E-1041-89 added latency Quill-Support baseline 0.927 → variant 0.855 (-0.072), significant p<0.05, 500 judged queries; limitation: fusion weights tuned offline drift with traffic (IR-292); approach: reciprocal rank fusion of lexical and dense lists default, linear interpolation of normalized scores opt-in (Basalt-Web benefit inconsistent); open question
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 41
+      start_line: 741
+      end_line: 755
+      pinned: 1
+    [16]:
+      evidence_id: E057
+      kind: fact
+      claim: Memo section 42: E-1042-12 nDCG@10 Tundra-Legal baseline 0.897 → variant 0.922 (+0.025), not significant, 200 judged queries; E-1042-79 nDCG@10 Tundra-Legal baseline 0.355 → variant 0.371 (+0.016), not significant, 500 judged queries; limitation: models brittle on out-of-domain vocabulary (IR-121); approach: transformer-encoder term weights default, pruning low-weight expansion terms opt-in (Orchid-QA benefit offset by higher latency); open question Q-1042 on index size for low-traffic collections
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 42
+      start_line: 761
+      end_line: 773
+      pinned: 1
+    [17]:
+      evidence_id: E058
+      kind: fact
+      claim: Memo section 43: E-1043-79 memory footprint Basalt-Web baseline 0.444 → variant 0.5 (+0.056), significant p<0.05, 500 judged queries; E-1043-85 recall@10 Basalt-Web baseline 0.768 → variant 0.866 (+0.098), significant p<0.05, 1000 judged queries; E-1043-18 p99 latency Basalt-Web baseline 0.538 → variant 0.618 (+0.08), significant p<0.05, 200 judged queries; limitation: deletes leave tombstones hurting recall until rebuild (IR-551); approach: IVF partitioning with probe counts default, IVF opt-in (Saffron-News benefit limited to long queries)
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 43
+      start_line: 781
+      end_line: 791
+      pinned: 1
+    [18]:
+      evidence_id: E059
+      kind: fact
+      claim: Memo section 44: E-1044-91 memory per entry Tundra-Legal baseline 0.809 → variant 0.925 (+0.116), significant p<0.05, 1850 judged queries; E-1044-50 staleness window Tundra-Legal baseline 0.481 → variant 0.502 (+0.021), not significant, 1000 judged queries; E-1044-72 staleness window Tundra-Legal baseline 0.38 → variant 0.406 (+0.026), not significant, 1850 judged queries; limitation: semantic caches can return answers for a different question (IR-814); approach: posting-list caches for frequent terms default, result caches keyed by normalized query opt-in (Saffron-News benefit inconsistent)
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 44
+      start_line: 797
+      end_line: 809
+      pinned: 1
+    [19]:
+      evidence_id: E060
+      kind: fact
+      claim: Memo section 45: E-1045-11 win rate Orchid-QA baseline 0.597 → variant 0.56 (-0.037), significant p<0.05, 1000 judged queries; E-1045-57 win rate Orchid-QA baseline 0.636 → variant 0.665 (+0.029), not significant, 200 judged queries; limitation: fusion weights tuned offline drift with traffic (IR-749); approach: linear interpolation of normalized scores default, dense-only-on-hard-queries cascades opt-in (Lumen-40M benefit offset by higher latency); open question Q-1045 on nDCG@10 for multilingual collections
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 45
+      start_line: 815
+      end_line: 827
+      pinned: 1
+    [20]:
+      evidence_id: E061
+      kind: fact
+      claim: Memo section 46: E-1046-62 encoding throughput Tundra-Legal baseline 0.796 → variant 0.761 (-0.035), truncated; E-1046-79 index size Tundra-Legal baseline 0.566 → variant 0.6 (+0.034), significant p<0.05, 500 judged queries; limitation: models brittle on out-of-domain vocabulary (IR-475); approach: inverted-index serving of neural weights default, inverted-index serving opt-in (Saffron-News benefit inconsistent)
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 46
+      start_line: 833
+      end_line: 845
+      pinned: 1
+    [21]:
+      evidence_id: E062
+      kind: fact
+      claim: Memo section 47: E-1047-32 memory footprint Tundra-Legal baseline 0.837 → variant 0.782 (-0.055), significant p<0.05, 500 judged queries; E-1047-83 recall@10 Tundra-Legal baseline 0.659 → variant 0.586 (-0.073), significant p<0.05, 1000 judged queries; E-1047-34 p99 latency Tundra-Legal baseline 0.551 → variant 0.566 (+0.015), not significant, 1000 judged queries; limitation: recall degrades silently when ef_search is lowered (IR-402); approach: HNSW graphs with tunable M and ef_search default, product quantization of vectors opt-in (Saffron-News benefit small)
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 47
+      start_line: 851
+      end_line: 863
+      pinned: 1
+    [22]:
+      evidence_id: E063
+      kind: fact
+      claim: Memo section 48: E-1048-65 memory per entry Saffron-News baseline 0.459 → variant 0.495 (+0.036), significant p<0.05, 1850 judged queries; E-1048-40 memory per entry Saffron-News baseline 0.774 → variant 0.887 (+0.113), significant p<0.05, 1000 judged queries; E-1048-46 hit rate Saffron-News baseline 0.647 → variant 0.606 (-0.041), significant p<0.05, 500 judged queries; limitation: stale results after index updates (IR-655); approach: TTL tied to index refresh default, result caches keyed by normalized query opt-in (Lumen-40M benefit inconsistent)
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 48
+      start_line: 869
+      end_line: 881
+      pinned: 1
+    [23]:
+      evidence_id: E064
+      kind: fact
+      claim: Memo section 39: E-1039-60 p99 latency Orchid-QA baseline 0.639 → variant 0.626 (-0.013), not significant, 500 judged queries; E-1039-96 recall@10 Orchid-QA baseline 0.461 → variant 0.539 (+0.078), p<0.05, 1000 judged queries; limitation: deletes leave tombstones hurting recall until rebuild (IR-441); approach: HNSW graphs with tunable M and ef_search default for new indexes, HNSW opt-in (Lumen-40M benefit offset by higher latency); open question Q-1039 on memory footprint for low-traffic collections
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 39
+      start_line: 705
+      end_line: 713
+      pinned: 1
+    - {"evidence_id": "E065", "kind": "key_fact", "claim": "KEY FACT K7: The replication used 7 test collections and 1,850 judged queries in total.", "source_path": "data/search/retrieval_claims_memo.md", "url": null, "page": 2, "start_line": 37, "end_line": 37, "pinned": 1}
+    [25]:
+      evidence_id: E066
+      kind: key_fact
+      claim: Claim H-17: Reciprocal rank fusion outperforms linear score interpolation on every evaluated collection. The handbook states this as settled guidance.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 141
+      start_line: 2427
+      end_line: 2427
+      pinned: 1
+    [26]:
+      evidence_id: E067
+      kind: key_fact
+      claim: Claim H-29: Learned sparse retrieval needs no query-time expansion because documents are expanded at indexing time. The handbook states this as settled guidance.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 322
+      start_line: 5534
+      end_line: 5534
+      pinned: 1
+    [27]:
+      evidence_id: E068
+      kind: key_fact
+      claim: Claim H-41: Doubling the HNSW parameter M from 16 to 32 roughly doubles index memory. The handbook states this as settled guidance.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 410
+      start_line: 7033
+      end_line: 7033
+      pinned: 1
+    [28]:
+      evidence_id: E069
+      kind: key_fact
+      claim: Claim H-52: A semantic cache with a similarity threshold of 0.92 never returns an answer to a different question. The handbook states this as settled guidance.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 466
+      start_line: 7975
+      end_line: 7975
+      pinned: 1
+    [29]:
+      evidence_id: E070
+      kind: disputed
+      claim: Dispute of H-17: our replication found that linear interpolation (alpha = 0.3) beat reciprocal rank fusion on 3 of 7 collections, so the handbook claim that RRF wins on every collection is not supported.
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 9
+      start_line: 173
+      end_line: 173
+      pinned: 1
+    [30]:
+      evidence_id: E071
+      kind: disputed
+      claim: Vendor claim V-3: p99 query latency is 12 ms at 10 million vectors. Our own load test on the same tier measured a p99 of 31 ms, so the vendor figure is disputed.
+      source_path: data/search/vendor_benchmark_notes.md
+      url: null
+      page: 5
+      start_line: 95
+      end_line: 95
+      pinned: 1
+    - {"evidence_id": "E072", "kind": "key_fact", "claim": "KEY FACT K8: The vendor quote is valid until 30 June 2027 and licensing is per 1 million stored documents.", "source_path": "data/search/vendor_benchmark_notes.md", "url": null, "page": 18, "start_line": 333, "end_line": 333, "pinned": 1}
+    [32]:
+      evidence_id: E073
+      kind: key_fact
+      claim: Claim H-17: Reciprocal rank fusion outperforms linear score interpolation on every evaluated collection. Handbook states this as settled guidance.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 141
+      start_line: 2427
+      end_line: 2427
+      pinned: 1
+    [33]:
+      evidence_id: E074
+      kind: key_fact
+      claim: Claim H-29: Learned sparse retrieval needs no query-time expansion because documents are expanded at indexing time. Handbook states this as settled guidance.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 322
+      start_line: 5534
+      end_line: 5534
+      pinned: 1
+    [34]:
+      evidence_id: E075
+      kind: key_fact
+      claim: Claim H-41: Doubling the HNSW parameter M from 16 to 32 roughly doubles index memory. Handbook states this as settled guidance.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 410
+      start_line: 7033
+      end_line: 7033
+      pinned: 1
+    [35]:
+      evidence_id: E076
+      kind: key_fact
+      claim: Claim H-52: A semantic cache with a similarity threshold of 0.92 never returns an answer to a different question. Handbook states this as settled guidance.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 466
+      start_line: 7975
+      end_line: 7975
+      pinned: 1
+    [36]:
+      evidence_id: E077
+      kind: key_fact
+      claim: Vendor claim V-3: p99 query latency is 12 ms at 10 million vectors. Own load test measured p99 of 31 ms, so the vendor figure is disputed.
+      source_path: data/search/vendor_benchmark_notes.md
+      url: null
+      page: 5
+      start_line: 95
+      end_line: 95
+      pinned: 1
+    [37]:
+      evidence_id: E078
+      kind: disputed
+      claim: Dispute of H-17: memo p9 line 173 - linear interpolation (alpha=0.3) beat reciprocal rank fusion on 3 of 7 collections, contradicting handbook claim that RRF wins on every collection.
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 9
+      start_line: 173
+      end_line: 173
+      pinned: 1
+    [38]:
+      evidence_id: E079
+      kind: disputed
+      claim: Dispute of H-29: memo p21 line 385 - on Tundra-Legal, adding query-time expansion to learned sparse model improved nDCG@10 from 0.412 to 0.447, contradicting claim that no query-time expansion is needed.
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 21
+      start_line: 385
+      end_line: 385
+      pinned: 1
+    [39]:
+      evidence_id: E080
+      kind: disputed
+      claim: Dispute of H-41: memo p33 line 605 - doubling M from 16 to 32 increased measured index memory by 38 percent, not 100 percent; neighbour lists are only part of the footprint.
+      source_path: data/search/retrieval_claims_memo.md
+      url: null
+      page: 33
+      start_line: 605
+      end_line: 605
+      pinned: 1

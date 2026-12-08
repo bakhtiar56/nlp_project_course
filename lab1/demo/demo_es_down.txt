@@ -1,0 +1,8 @@
+# Run with Elasticsearch unreachable (ES_URL pointed at a closed port). The MCP server starts,
+# but every Elasticsearch operation fails: indexing must not be marked successful, and a move of
+# an indexed document must leave es_sync="pending" in the catalog.
+!note Scenario: unavailable Elasticsearch behind MCP
+Put data/projects/proj_semantic_search_proposal.md in Elastic.
+Move the BM25 ranking notes to data/search as well.
+/catalog
+/exit

@@ -1,0 +1,122 @@
+{
+  "document_id": "doc-b542444c2d",
+  "path": "data/ml/lecture10_context_windows.md",
+  "folder": "ml",
+  "title": "Lecture 10: context windows and long inputs",
+  "description": "Study notes on context windows and long inputs covering learning-rate warmup, self-attention, fine-tuning, beam search, RAG, prompt templates, context window limits, transformer block, evaluation, embeddings, tokenizers, agents, and compaction.",
+  "summary": "Lecture 10 covers context windows and long inputs: the context window limits how many tokens a model can process in one call. Related concepts include learning-rate warmup avoiding unstable updates at training start, self-attention letting every token attend to every other token, fine-tuning adapting pretrained models to smaller labelled datasets, beam search keeping multiple candidate sequences while greedy decoding keeps one, RAG supplying retrieved passages as context, prompt templates fixing instructions for easier parsing, transformer blocks combining multi-head attention with feed-forward layers and residual connections, evaluation on held-out splits estimating generalization, embeddings mapping text to dense vectors, tokenizers splitting text into subword units, agents alternating reasoning and tool calls, and compaction summarizing old turns so long conversations fit into the context window again.",
+  "keywords": [
+    "context window",
+    "long inputs",
+    "learning-rate warmup",
+    "self-attention",
+    "fine-tuning",
+    "beam search",
+    "RAG",
+    "prompt templates",
+    "transformer",
+    "evaluation",
+    "embeddings",
+    "tokenizers",
+    "agents",
+    "compaction"
+  ],
+  "content_hash": "sha256:b542444c2da6c54efa69fd7fdda6ef966b4d31c564a69765baa375ece8d491e6",
+  "n_lines": 49,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-b542444c2d#s01",
+      "title": "Title and description",
+      "start_line": 1,
+      "end_line": 4,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title and one-line description of the context windows lecture notes.",
+      "fragment_ids": [
+        "doc-b542444c2d#f001"
+      ]
+    },
+    {
+      "section_id": "doc-b542444c2d#s02",
+      "title": "Introduction",
+      "start_line": 5,
+      "end_line": 12,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Introduction to context windows and long inputs: learning-rate warmup, self-attention, fine-tuning, beam search, RAG, prompt templates, context window limits, transformer block, evaluation, embeddings, and tokenizers.",
+      "fragment_ids": [
+        "doc-b542444c2d#f002"
+      ]
+    },
+    {
+      "section_id": "doc-b542444c2d#s03",
+      "title": "Architecture",
+      "start_line": 13,
+      "end_line": 18,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Learning-rate warmup, transformer block, self-attention, context window, fine-tuning, RAG, prompt templates, and beam search in the architecture context.",
+      "fragment_ids": [
+        "doc-b542444c2d#f003"
+      ]
+    },
+    {
+      "section_id": "doc-b542444c2d#s04",
+      "title": "Training",
+      "start_line": 19,
+      "end_line": 25,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Self-attention, fine-tuning, learning-rate warmup, context window, embeddings, evaluation, transformer block, RAG, agents, and beam search during training.",
+      "fragment_ids": [
+        "doc-b542444c2d#f004"
+      ]
+    },
+    {
+      "section_id": "doc-b542444c2d#s05",
+      "title": "Inference",
+      "start_line": 26,
+      "end_line": 35,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Prompt templates, embeddings, beam search, context window, tokenizers, self-attention, evaluation, transformer block, learning-rate warmup, agents, RAG, fine-tuning, and compaction during inference.",
+      "fragment_ids": [
+        "doc-b542444c2d#f005"
+      ]
+    },
+    {
+      "section_id": "doc-b542444c2d#s06",
+      "title": "Evaluation",
+      "start_line": 36,
+      "end_line": 42,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Learning-rate warmup, context window, RAG, self-attention, transformer block, evaluation, tokenizers, prompt templates, fine-tuning, agents, beam search, and embeddings for assessing model performance.",
+      "fragment_ids": [
+        "doc-b542444c2d#f006"
+      ]
+    },
+    {
+      "section_id": "doc-b542444c2d#s07",
+      "title": "Exercises",
+      "start_line": 43,
+      "end_line": 49,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Practice exercises covering context window, beam search, RAG, agents, transformer block, tokenizers, learning-rate warmup, prompt templates, evaluation, embeddings, self-attention, and fine-tuning.",
+      "fragment_ids": [
+        "doc-b542444c2d#f007"
+      ]
+    }
+  ],
+  "n_fragments": 7,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 7,
+    "sections_chosen": 7
+  },
+  "built_at": "2026-12-02T15:13:34+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

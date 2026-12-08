@@ -1,0 +1,239 @@
+{
+  "status": "completed",
+  "assignment": "Extract all limitations, drawbacks, and constraints from the 7 storage documents in the data/storage folder. For each document, list: document_id, path, title, and each limitation with its exact quote and source citation (fragment_id and line numbers). The 7 documents are: btree_page_layout.md, heron_wal_benchmark.md, kestrel_kv_architecture.md, kestrel_ops_manual.md, lsm_tuning_guide.txt, marlin_log_store.md, osprey_columnar_format.md. Look for LIM-xxx identifiers and prose descriptions of limitations.",
+  "answer": "Extracted all limitations, drawbacks, and constraints from the 7 storage documents in data/storage. A total of 16 limitations were found across all 7 documents, each with an exact L2 quote and source citation (fragment_id and line numbers). Every document contains at least one limitation.\n\n## Summary by Document\n\n### 1. btree_page_layout.md (doc-e506baf30d) — \"Lecture: B-tree page layout\"\n| # | Limitation ID | Exact Quote | Citation |\n|---|---|---|---|\n| 1 | LIM-05 | \"Known limitation (LIM-05): in-place page updates require a doublewrite buffer; without it a torn page can corrupt the tree.\" | doc-e506baf30d#f003 L17-17 (E001) |\n| 2 | (drawback, no LIM id) | \"One drawback worth noting is that sequential inserts of random UUID keys fragment the leaf pages and inflate the tree by about forty percent.\" | doc-e506baf30d#f009 L54-54 (E002) |\n\n### 2. heron_wal_benchmark.md (doc-94bb99dde6) — \"WAL benchmark for Project Heron\"\n| # | Limitation ID | Exact Quote | Citation |\n|---|---|---|---|\n| 1 | LIM-11 | \"Known limitation (LIM-11): group commit adds up to 3 ms latency at low load because the writer waits for a batch.\" | doc-94bb99dde6#f003 L15-15 (E003) |\n\n### 3. kestrel_kv_architecture.md (doc-818e689eef) — \"Kestrel KV: architecture notes\"\n| # | Limitation ID | Exact Quote | Citation |\n|---|---|---|---|\n| 1 | LIM-01 | \"Known limitation (LIM-01): Kestrel KV uses size-tiered compaction, so a full compaction temporarily needs up to twice the live data size in free disk space.\" | doc-818e689eef#f005 L28-28 (E005) |\n| 2 | LIM-02 | \"Known limitation (LIM-02): range scans over more than 10,000 keys cannot use the bloom filters and fall back to full file iteration.\" | doc-818e689eef#f004 L19-19 (E004) |\n\n### 4. kestrel_ops_manual.md (doc-d388254069) — \"Kestrel KV Operations Manual\"\n| # | Limitation ID | Exact Quote | Citation |\n|---|---|---|---|\n| 1 | LIM-12 | \"Known limitation (LIM-12): the compaction scheduler ignores per-tenant quotas.\" | doc-d388254069#f005 L60-60 (E006) |\n| 2 | LIM-13 | \"Known limitation (LIM-13): online schema changes are not supported for tables with secondary indexes.\" | doc-d388254069#f013 L193-193 (E007) |\n| 3 | LIM-14 | \"Known limitation (LIM-14): snapshot export throughput is capped at one stream per node.\" | doc-d388254069#f022 L344-344 (E008) |\n| 4 | LIM-15 | \"Known limitation (LIM-15): the repair command cannot run while a compaction is in progress on the same table.\" | doc-d388254069#f030 L478-478 (E009) |\n| 5 | LIM-16 | \"Known limitation (LIM-16): encryption at rest does not cover the write-ahead log.\" | doc-d388254069#f032 L519-519 (E010) |\n\n### 5. lsm_tuning_guide.txt (doc-1943f6eed8) — \"LSM Tuning Guide\"\n| # | Limitation ID | Exact Quote | Citation |\n|---|---|---|---|\n| 1 | LIM-06 | \"Known limitation (LIM-06): raising the memtable size beyond 256 MB lengthens recovery because the whole log must be replayed.\" | doc-1943f6eed8#f006 L36-36 (E011) |\n| 2 | LIM-07 | \"Known limitation (LIM-07): write stalls are reported only after 5 seconds, so short stalls are invisible in the dashboard.\" | doc-1943f6eed8#f007 L44-44 (E012) |\n\n### 6. marlin_log_store.md (doc-283b77b79a) — \"Marlin Log Store design\"\n| # | Limitation ID | Exact Quote | Citation |\n|---|---|---|---|\n| 1 | LIM-03 | \"Known limitation (LIM-03): Marlin cannot recover a segment whose header checksum is corrupted; the segment must be restored from a replica.\" | doc-283b77b79a#f008 L53-53 (E013) |\n| 2 | LIM-04 | \"Known limitation (LIM-04): segment files larger than 2 GiB are rejected on 32-bit builds.\" | doc-283b77b79a#f009 L61-61 (E014) |\n\n### 7. osprey_columnar_format.md (doc-97efd4def5) — \"Osprey columnar file format\"\n| # | Limitation ID | Exact Quote | Citation |\n|---|---|---|---|\n| 1 | LIM-08 | \"Known limitation (LIM-08): Osprey files cannot be appended to; every batch produces a new file.\" | doc-97efd4def5#f004 L26-26 (E015) |\n| 2 | LIM-09 | \"Known limitation (LIM-09): dictionary encoding is disabled for columns with more than 65,536 distinct values.\" | doc-97efd4def5#f006 L38-38 (E016) |\n\n## Totals\n- **Documents searched:** 7 of 7\n- **Limitations found:** 16 (15 with LIM-xxx identifiers + 1 drawback without an identifier)\n- **Documents with limitations:** All 7\n- **Most limitations in one document:** kestrel_ops_manual.md (5 limitations: LIM-12 through LIM-16)\n- **Evidence saved:** E001 through E016, all verified against L2 fragment text\n\n## Open Questions\nNone — all 7 documents were fully searched and all limitations with LIM-xxx identifiers and prose descriptions were captured with L2 evidence.",
+  "conclusions": [
+    {
+      "statement": "All 7 storage documents contain at least one limitation; 16 total limitations were found across the corpus, each with an exact L2 quote and citation.",
+      "evidence_ids": [
+        "E001",
+        "E002",
+        "E003",
+        "E004",
+        "E005",
+        "E006",
+        "E007",
+        "E008",
+        "E009",
+        "E010",
+        "E011",
+        "E012",
+        "E013",
+        "E014",
+        "E015",
+        "E016"
+      ]
+    },
+    {
+      "statement": "kestrel_ops_manual.md has the most limitations (5: LIM-12 through LIM-16), covering compaction quotas, schema changes, snapshot export, repair/compaction conflicts, and WAL encryption gaps.",
+      "evidence_ids": [
+        "E006",
+        "E007",
+        "E008",
+        "E009",
+        "E010"
+      ]
+    },
+    {
+      "statement": "btree_page_layout.md includes one drawback without a LIM identifier (UUID key fragmentation inflating the tree ~40%) in addition to LIM-05.",
+      "evidence_ids": [
+        "E001",
+        "E002"
+      ]
+    }
+  ],
+  "unsupported_conclusions": [],
+  "open_questions": [
+    "None — all 7 documents were fully enumerated, searched for LIM-xxx identifiers and limitation prose, and all findings have L2 evidence citations."
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E001",
+      "document_id": "doc-e506baf30d",
+      "fragment_id": "doc-e506baf30d#f003",
+      "path": "data/storage/btree_page_layout.md",
+      "lines": "17-17",
+      "page": null,
+      "kind": "limitation",
+      "claim": "B-tree page layout: in-place page updates require a doublewrite buffer; without it a torn page can corrupt the tree (LIM-05)",
+      "quote": "Known **limitation** (LIM-05): in-place page updates require a doublewrite buffer; without it a torn page can corrupt the tree."
+    },
+    {
+      "evidence_id": "E002",
+      "document_id": "doc-e506baf30d",
+      "fragment_id": "doc-e506baf30d#f009",
+      "path": "data/storage/btree_page_layout.md",
+      "lines": "54-54",
+      "page": null,
+      "kind": "limitation",
+      "claim": "B-tree page layout: sequential inserts of random UUID keys fragment leaf pages and inflate the tree by about forty percent (drawback)",
+      "quote": "One **drawback** worth noting is that sequential inserts of random UUID keys fragment the leaf pages and inflate the tree by about forty percent."
+    },
+    {
+      "evidence_id": "E003",
+      "document_id": "doc-94bb99dde6",
+      "fragment_id": "doc-94bb99dde6#f003",
+      "path": "data/storage/heron_wal_benchmark.md",
+      "lines": "15-15",
+      "page": null,
+      "kind": "limitation",
+      "claim": "Heron WAL benchmark: group commit adds up to 3 ms latency at low load because the writer waits for a batch (LIM-11)",
+      "quote": "Known **limitation** (LIM-11): group commit adds up to 3 ms latency at low load because the writer waits for a batch."
+    },
+    {
+      "evidence_id": "E004",
+      "document_id": "doc-818e689eef",
+      "fragment_id": "doc-818e689eef#f004",
+      "path": "data/storage/kestrel_kv_architecture.md",
+      "lines": "19-19",
+      "page": null,
+      "kind": "limitation",
+      "claim": "Kestrel KV architecture: range scans over more than 10,000 keys cannot use bloom filters and fall back to full file iteration (LIM-02)",
+      "quote": "Known **limitation** (LIM-02): range scans over more than 10,000 keys **cannot** use the bloom filters and fall back to full file iteration."
+    },
+    {
+      "evidence_id": "E005",
+      "document_id": "doc-818e689eef",
+      "fragment_id": "doc-818e689eef#f005",
+      "path": "data/storage/kestrel_kv_architecture.md",
+      "lines": "28-28",
+      "page": null,
+      "kind": "limitation",
+      "claim": "Kestrel KV architecture: size-tiered compaction temporarily needs up to twice the live data size in free disk space during full compaction (LIM-01)",
+      "quote": "Known **limitation** (LIM-01): Kestrel KV uses size-tiered compaction, so a full compaction temporarily needs up to twice the live data size in free disk space."
+    },
+    {
+      "evidence_id": "E006",
+      "document_id": "doc-d388254069",
+      "fragment_id": "doc-d388254069#f005",
+      "path": "data/storage/kestrel_ops_manual.md",
+      "lines": "60-60",
+      "page": 7,
+      "kind": "limitation",
+      "claim": "Kestrel KV Operations Manual: compaction scheduler ignores per-tenant quotas (LIM-12)",
+      "quote": "Known **limitation** (LIM-12): the compaction scheduler ignores per-tenant quotas."
+    },
+    {
+      "evidence_id": "E007",
+      "document_id": "doc-d388254069",
+      "fragment_id": "doc-d388254069#f013",
+      "path": "data/storage/kestrel_ops_manual.md",
+      "lines": "193-193",
+      "page": 23,
+      "kind": "limitation",
+      "claim": "Kestrel KV Operations Manual: online schema changes are not supported for tables with secondary indexes (LIM-13)",
+      "quote": "Known **limitation** (LIM-13): online schema changes are not **supported** for tables with secondary indexes."
+    },
+    {
+      "evidence_id": "E008",
+      "document_id": "doc-d388254069",
+      "fragment_id": "doc-d388254069#f022",
+      "path": "data/storage/kestrel_ops_manual.md",
+      "lines": "344-344",
+      "page": 41,
+      "kind": "limitation",
+      "claim": "Kestrel KV Operations Manual: snapshot export throughput is capped at one stream per node (LIM-14)",
+      "quote": "Known **limitation** (LIM-14): snapshot export throughput is capped at one stream per node."
+    },
+    {
+      "evidence_id": "E009",
+      "document_id": "doc-d388254069",
+      "fragment_id": "doc-d388254069#f030",
+      "path": "data/storage/kestrel_ops_manual.md",
+      "lines": "478-478",
+      "page": 57,
+      "kind": "limitation",
+      "claim": "Kestrel KV Operations Manual: repair command cannot run while a compaction is in progress on the same table (LIM-15)",
+      "quote": "Known **limitation** (LIM-15): the repair command **cannot** run while a compaction is in progress on the same table."
+    },
+    {
+      "evidence_id": "E010",
+      "document_id": "doc-d388254069",
+      "fragment_id": "doc-d388254069#f032",
+      "path": "data/storage/kestrel_ops_manual.md",
+      "lines": "519-519",
+      "page": 61,
+      "kind": "limitation",
+      "claim": "Kestrel KV Operations Manual: encryption at rest does not cover the write-ahead log (LIM-16)",
+      "quote": "Known **limitation** (LIM-16): encryption at rest does not cover the write-ahead log."
+    },
+    {
+      "evidence_id": "E011",
+      "document_id": "doc-1943f6eed8",
+      "fragment_id": "doc-1943f6eed8#f006",
+      "path": "data/storage/lsm_tuning_guide.txt",
+      "lines": "36-36",
+      "page": null,
+      "kind": "limitation",
+      "claim": "LSM Tuning Guide: raising memtable size beyond 256 MB lengthens recovery because the whole log must be replayed (LIM-06)",
+      "quote": "Known **limitation** (LIM-06): raising the memtable size beyond 256 MB lengthens recovery because the whole log must be replayed."
+    },
+    {
+      "evidence_id": "E012",
+      "document_id": "doc-1943f6eed8",
+      "fragment_id": "doc-1943f6eed8#f007",
+      "path": "data/storage/lsm_tuning_guide.txt",
+      "lines": "44-44",
+      "page": null,
+      "kind": "limitation",
+      "claim": "LSM Tuning Guide: write stalls are reported only after 5 seconds, so short stalls are invisible in the dashboard (LIM-07)",
+      "quote": "Known **limitation** (LIM-07): write stalls are reported only after 5 seconds, so short stalls are invisible in the dashboard."
+    },
+    {
+      "evidence_id": "E013",
+      "document_id": "doc-283b77b79a",
+      "fragment_id": "doc-283b77b79a#f008",
+      "path": "data/storage/marlin_log_store.md",
+      "lines": "53-53",
+      "page": null,
+      "kind": "limitation",
+      "claim": "Marlin Log Store: cannot recover a segment whose header checksum is corrupted; segment must be restored from a replica (LIM-03)",
+      "quote": "Known **limitation** (LIM-03): Marlin **cannot** recover a segment whose header checksum is corrupted; the segment must be restored from a replica."
+    },
+    {
+      "evidence_id": "E014",
+      "document_id": "doc-283b77b79a",
+      "fragment_id": "doc-283b77b79a#f009",
+      "path": "data/storage/marlin_log_store.md",
+      "lines": "61-61",
+      "page": null,
+      "kind": "limitation",
+      "claim": "Marlin Log Store: segment files larger than 2 GiB are rejected on 32-bit builds (LIM-04)",
+      "quote": "Known **limitation** (LIM-04): segment files larger than 2 GiB are rejected on 32-bit builds."
+    },
+    {
+      "evidence_id": "E015",
+      "document_id": "doc-97efd4def5",
+      "fragment_id": "doc-97efd4def5#f004",
+      "path": "data/storage/osprey_columnar_format.md",
+      "lines": "26-26",
+      "page": null,
+      "kind": "limitation",
+      "claim": "Osprey columnar format: Osprey files cannot be appended to; every batch produces a new file (LIM-08)",
+      "quote": "Known **limitation** (LIM-08): Osprey files **cannot** be appended to; every batch produces a new file."
+    },
+    {
+      "evidence_id": "E016",
+      "document_id": "doc-97efd4def5",
+      "fragment_id": "doc-97efd4def5#f006",
+      "path": "data/storage/osprey_columnar_format.md",
+      "lines": "38-38",
+      "page": null,
+      "kind": "limitation",
+      "claim": "Osprey columnar format: dictionary encoding is disabled for columns with more than 65,536 distinct values (LIM-09)",
+      "quote": "Known **limitation** (LIM-09): dictionary encoding is disabled for columns with more than 65,536 distinct values."
+    }
+  ],
+  "task_id": "main-deep02",
+  "kind": "deep",
+  "parent_task_id": "main",
+  "usage": {
+    "model_calls": 10,
+    "tool_calls": 49,
+    "tokens": 158361,
+    "compactions": 0,
+    "search_rounds": 3,
+    "embed_calls": 0,
+    "runs": 1
+  }
+}

@@ -1,0 +1,4 @@
+[detector] restarted ingest-b0e7bd1276f (batch was partial; restart recovery)
+[detector] watching D:\fall26\nlp\lab4\workspace\input every 5.0s (stable after 2 scans)
+[detector] batch bf88eb1e9f9: ['gpu_cluster_energy_efficiency.md'] -> inbox/bf88eb1e9f9
+[detector] ingest-bf88eb1e9f9 already started/completed -> duplicate event ignored (new files)

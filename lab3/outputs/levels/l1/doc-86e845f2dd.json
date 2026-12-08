@@ -1,0 +1,81 @@
+{
+  "document_id": "doc-86e845f2dd",
+  "path": "data/meetings/meeting_2026-11-13_retro.md",
+  "folder": "meetings",
+  "title": "Retrospective meeting (2026-11-13)",
+  "description": "Meeting retrospective notes from 2026-11-13 with attendees Sara, Omar, Lin, and Bakhtiar, covering what went well, what to improve, and action items.",
+  "summary": "This document is a retrospective meeting record from 2026-11-13 with attendees Sara, Omar, Lin, and Bakhtiar. It covers what went well (the file organizer agent moved all notes into topic folders without losing content, and excerpt search in Elasticsearch returns source paths and line numbers), what to improve (index sync after moves was forgotten once, so a pending-sync flag should be added; new files dropped into input mid-session should be picked up without restarting), and action items (Lin to write a verification checklist for Lab 3 ingestion).",
+  "keywords": [
+    "retrospective",
+    "meeting",
+    "file organizer",
+    "Elasticsearch",
+    "excerpt search",
+    "pending-sync flag",
+    "index sync",
+    "verification checklist",
+    "Lab 3 ingestion"
+  ],
+  "content_hash": "sha256:86e845f2ddbfbd4282aafc34613a7f389cf72fd392a5dd2d8e8b5963155cc24a",
+  "n_lines": 14,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-86e845f2dd#s01",
+      "title": "Meeting header and attendees",
+      "start_line": 1,
+      "end_line": 4,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title: Retrospective meeting (2026-11-13); attendees: Sara, Omar, Lin, Bakhtiar.",
+      "fragment_ids": [
+        "doc-86e845f2dd#f001"
+      ]
+    },
+    {
+      "section_id": "doc-86e845f2dd#s02",
+      "title": "What went well",
+      "start_line": 5,
+      "end_line": 7,
+      "page_start": null,
+      "page_end": null,
+      "summary": "The file organizer agent moved all notes into topic folders without losing content; excerpt search in Elasticsearch returns the source path and line numbers.",
+      "fragment_ids": [
+        "doc-86e845f2dd#f002"
+      ]
+    },
+    {
+      "section_id": "doc-86e845f2dd#s03",
+      "title": "What to improve",
+      "start_line": 9,
+      "end_line": 11,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Index sync after moves was forgotten once; add a pending-sync flag. New files dropped into input mid-session should be picked up without restarting.",
+      "fragment_ids": [
+        "doc-86e845f2dd#f003"
+      ]
+    },
+    {
+      "section_id": "doc-86e845f2dd#s04",
+      "title": "Actions",
+      "start_line": 13,
+      "end_line": 14,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Lin: write verification checklist for Lab 3 ingestion.",
+      "fragment_ids": [
+        "doc-86e845f2dd#f004"
+      ]
+    }
+  ],
+  "n_fragments": 4,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 4,
+    "sections_chosen": 4
+  },
+  "built_at": "2026-12-02T15:24:23+00:00",
+  "built_by_task": "ingest-new-files",
+  "version": 1
+}

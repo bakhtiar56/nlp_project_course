@@ -1,0 +1,23 @@
+{
+  ok: true
+  tool: read_lines
+  path: data/search/search_systems_handbook.md
+  document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+  content_hash: sha256:4dba6fe136c923eca8b2fb5088871e4becc31ed868f69d4970455b3617b4489c
+  lines: [2 items]
+    [0]: 9029
+    [1]: 9036
+  pages: [2 items]
+    [0]: 528
+    [1]: 528
+  line_count: 9251
+  text: |
+    9029| ## Chapter 18: Roadmap and governance
+    9030| 
+    9031| ### 18.1 Roadmap and governance — ownership registry for evaluation suites
+    9032| 
+    9033| This section examines how the governance board handles ownership registry for evaluation suites. In the Osprey deployment the team documented the approach in design note DN-528-1, which describes the trade-off between release cadence and open regressions and records the decision taken after review.
+    9034| 
+    9035| Experiment E-528-22 measured release cadence on Harbor-Code. The baseline reached 0.524 and the variant using quarterly relevance reviews reached 0.51 (-0.014), averaged over 5 runs with 200 judged queries. The authors note that the difference was not statistically significant at p < 0.05.
+    9036| 
+  more: true

@@ -1,0 +1,93 @@
+{
+  "document_id": "doc-598242cc5e",
+  "path": "data/search/lecture03_inverted_index.md",
+  "folder": "search",
+  "title": "NLP & IR Course - Lecture 3: The Inverted Index",
+  "description": "Course lecture notes introducing the inverted index for information retrieval, covering index construction, postings lists, and boolean retrieval.",
+  "summary": "This lecture explains why an inverted index is needed (avoiding linear scans) and how to build one: tokenize, normalize, emit (term, doc_id) pairs, sort, and group into postings lists. It covers positional postings for phrase queries, skip pointers for fast intersection, and boolean retrieval (AND/OR/NOT). The key takeaway is that the dictionary fits in memory while postings live on disk, compressed with gap encoding and variable-byte codes.",
+  "keywords": [
+    "inverted index",
+    "postings list",
+    "tokenize",
+    "stemming",
+    "boolean retrieval",
+    "skip pointers",
+    "gap encoding",
+    "variable-byte codes",
+    "phrase queries"
+  ],
+  "content_hash": "sha256:598242cc5efb58799543b7db1531ab6b593f63909b86321b25bebdae22335e23",
+  "n_lines": 25,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-598242cc5e#s01",
+      "title": "Title and Why an index?",
+      "start_line": 1,
+      "end_line": 7,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title and the case for an inverted index: linear scans are too slow; an inverted index maps terms to document postings lists so queries only touch relevant lists.",
+      "fragment_ids": [
+        "doc-598242cc5e#f001"
+      ]
+    },
+    {
+      "section_id": "doc-598242cc5e#s02",
+      "title": "Building the index",
+      "start_line": 8,
+      "end_line": 13,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Tokenize, normalize (lowercase, strip accents, stem), emit (term, doc_id) pairs, sort by term then doc_id, group into a dictionary with postings lists.",
+      "fragment_ids": [
+        "doc-598242cc5e#f002"
+      ]
+    },
+    {
+      "section_id": "doc-598242cc5e#s03",
+      "title": "Postings lists",
+      "start_line": 14,
+      "end_line": 18,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Doc ids stored in increasing order for linear-time merge; positional postings for phrase queries; skip pointers to speed up intersection of long lists.",
+      "fragment_ids": [
+        "doc-598242cc5e#f003"
+      ]
+    },
+    {
+      "section_id": "doc-598242cc5e#s04",
+      "title": "Boolean retrieval",
+      "start_line": 19,
+      "end_line": 22,
+      "page_start": null,
+      "page_end": null,
+      "summary": "AND intersects postings lists (start with shortest), OR takes the union, NOT subtracts a list.",
+      "fragment_ids": [
+        "doc-598242cc5e#f004"
+      ]
+    },
+    {
+      "section_id": "doc-598242cc5e#s05",
+      "title": "Key takeaway",
+      "start_line": 23,
+      "end_line": 25,
+      "page_start": null,
+      "page_end": null,
+      "summary": "The dictionary usually fits in memory; postings live on disk and are compressed with gap encoding and variable-byte codes.",
+      "fragment_ids": [
+        "doc-598242cc5e#f005"
+      ]
+    }
+  ],
+  "n_fragments": 5,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 6,
+    "sections_chosen": 5
+  },
+  "built_at": "2026-12-02T15:02:26+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

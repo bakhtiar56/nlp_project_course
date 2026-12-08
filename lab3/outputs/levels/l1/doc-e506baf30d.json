@@ -1,0 +1,142 @@
+{
+  "document_id": "doc-e506baf30d",
+  "path": "data/storage/btree_page_layout.md",
+  "folder": "storage",
+  "title": "Lecture: B-tree page layout",
+  "description": "Lecture notes on how a textbook storage engine lays out B-tree pages on disk, covering write/read paths, compaction, configuration, monitoring, and failure handling.",
+  "summary": "These notes describe a textbook storage engine and how it stores data on disk using B-tree pages. The document covers the write path (node splits, write-ahead logging, tombstones), read path (page caches, read amplification, range scans), compaction (tombstone dropping, shadowed version removal), configuration (level size multiplier, bloom filters, sparse indexes), monitoring (counters for stalled writes, compaction bytes, cache hit ratio), failure handling (torn pages, doublewrite buffer), and operational notes (UUID key fragmentation, bulk loading).",
+  "keywords": [
+    "B-tree",
+    "page cache",
+    "compaction",
+    "tombstone",
+    "write amplification",
+    "read amplification",
+    "bloom filter",
+    "sparse index",
+    "checksum",
+    "LIM-05"
+  ],
+  "content_hash": "sha256:e506baf30dadb223d159f4cb4b862cb2b980c55c1fdc330a67f3d3d95346ab84",
+  "n_lines": 54,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-e506baf30d#s01",
+      "title": "Title and introduction",
+      "start_line": 1,
+      "end_line": 4,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title and one-sentence description of the textbook storage engine.",
+      "fragment_ids": [
+        "doc-e506baf30d#f001"
+      ]
+    },
+    {
+      "section_id": "doc-e506baf30d#s02",
+      "title": "Overview",
+      "start_line": 5,
+      "end_line": 9,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Level size multiplier, copy-on-write trees, page caches, compaction, checksums, and write amplification.",
+      "fragment_ids": [
+        "doc-e506baf30d#f002"
+      ]
+    },
+    {
+      "section_id": "doc-e506baf30d#s03",
+      "title": "Write path",
+      "start_line": 10,
+      "end_line": 18,
+      "page_start": null,
+      "page_end": null,
+      "summary": "B-tree node splits, write-ahead logging, tombstones, flush to immutable sorted files, read amplification, range scans, and the LIM-05 limitation.",
+      "fragment_ids": [
+        "doc-e506baf30d#f003"
+      ]
+    },
+    {
+      "section_id": "doc-e506baf30d#s04",
+      "title": "Read path",
+      "start_line": 19,
+      "end_line": 23,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Compaction interaction with reads, checksums, read amplification, page caches, and bulk loading.",
+      "fragment_ids": [
+        "doc-e506baf30d#f004"
+      ]
+    },
+    {
+      "section_id": "doc-e506baf30d#s05",
+      "title": "Compaction",
+      "start_line": 24,
+      "end_line": 30,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Range scans, write amplification, write-ahead logging, copy-on-write, flush thresholds, node splits, and level size multiplier.",
+      "fragment_ids": [
+        "doc-e506baf30d#f005"
+      ]
+    },
+    {
+      "section_id": "doc-e506baf30d#s06",
+      "title": "Configuration",
+      "start_line": 31,
+      "end_line": 36,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Sparse indexes and bloom filters, read amplification, level size multiplier, counters, and bulk loading.",
+      "fragment_ids": [
+        "doc-e506baf30d#f006"
+      ]
+    },
+    {
+      "section_id": "doc-e506baf30d#s07",
+      "title": "Monitoring",
+      "start_line": 37,
+      "end_line": 41,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Manifest file, level size multiplier, counters for stalled writes and cache hit ratio, range scans, and checksums.",
+      "fragment_ids": [
+        "doc-e506baf30d#f007"
+      ]
+    },
+    {
+      "section_id": "doc-e506baf30d#s08",
+      "title": "Failure handling",
+      "start_line": 42,
+      "end_line": 47,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Counters, write-ahead logging, tombstones, read amplification, manifest file, write amplification, and node splits.",
+      "fragment_ids": [
+        "doc-e506baf30d#f008"
+      ]
+    },
+    {
+      "section_id": "doc-e506baf30d#s09",
+      "title": "Operational notes",
+      "start_line": 48,
+      "end_line": 54,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Level size multiplier, read amplification, compaction, page caches, sparse indexes, range scans, copy-on-write, bulk loading, write amplification, write-ahead logging, and UUID key fragmentation.",
+      "fragment_ids": [
+        "doc-e506baf30d#f009"
+      ]
+    }
+  ],
+  "n_fragments": 9,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 9,
+    "sections_chosen": 9
+  },
+  "built_at": "2026-12-02T15:01:51+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

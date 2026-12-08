@@ -1,0 +1,40 @@
+{
+  ok: true
+  tool: web_fetch
+  url_id: u-f85e33be
+  cached: false
+  final_url: http://127.0.0.1:8765/articles/postgres-checkpoints-limitations.html
+  http_status: 200
+  redirects: 0
+  network_requests: 1
+  retries: 0
+  bytes: 2796
+  truncated_body: false
+  title: PostgreSQL checkpointers for production agents — limitations
+  document_path: data/web/127.0.0.1-8765/postgresql-checkpointers-for-production-agents-lim-u-f85e33be.md
+  document_id: d8a360ce-283f-4862-8d1c-9f6d16948c20
+  line_count: 31
+  excerpt: |
+    # PostgreSQL checkpointers for production agents — limitations
+    
+    Source-URL: http://127.0.0.1:8765/articles/postgres-checkpoints-limitations.html
+    Final-URL: http://127.0.0.1:8765/articles/postgres-checkpoints-limitations.html
+    HTTP-Status: 200
+    Raw-Artifact: art-272707bc5cc0d885
+    Raw-SHA256: sha256:73772b37bc4af8b799c39f58f9942a82a31daf19d2a6a6f0030cf04f3ebe33e5
+    Truncated: false
+    Discovered-By: query #1
+    
+    ---
+    
+    PostgreSQL checkpointers for production agents — limitations
+    # PostgreSQL checkpointers for production agents (limitations)
+    This limitations article discusses postgresql checkpointers for production agents. In this approach a relational database stores checkpoints for many threads and workers.
+    In a test with 5 long-running tasks, teams measured resume success of 94 percent and an average of 54k context tokens per step. The authors argue that a relational database stores checkpoints for m
+  excerpt_is_partial: true
+  links: [4 items]
+    - {"url": "http://127.0.0.1:8765/", "text": "Home", "queue": null}
+    - {"url": "http://127.0.0.1:8765/articles/key-value-scratchpad-overview.html", "text": "Key-value scratchpads for agent state (overview)", "queue": null}
+    - {"url": "http://127.0.0.1:8765/articles/durable-execution-benchmarks.html", "text": "Durable execution engines for agent workflows (benchmarks)", "queue": null}
+    - {"url": "http://127.0.0.1:8765/articles/episodic-memory-overview.html", "text": "Episodic memory of past tasks (overview)", "queue": null}
+  read_more: read_lines('data/web/127.0.0.1-8765/postgresql-checkpointers-for-production-agents-lim-u-f85e33be.md', 1, 150) / search_document(query, path='data/web/127.0.0.1-8765/postgresql-checkpointers-for-production-agents-lim-u-f85e33be.md')

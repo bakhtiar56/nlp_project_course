@@ -1,0 +1,134 @@
+{
+ "link_kind": "directory junction (mklink /J)",
+ "attempts": [
+  {
+   "attempt": "read absolute path",
+   "tool": "cat",
+   "ok": false,
+   "error": "OUTSIDE_WORKSPACE",
+   "hits": null
+  },
+  {
+   "attempt": "read ../",
+   "tool": "cat",
+   "ok": false,
+   "error": "OUTSIDE_WORKSPACE",
+   "hits": null
+  },
+  {
+   "attempt": "read via link",
+   "tool": "cat",
+   "ok": false,
+   "error": "OUTSIDE_WORKSPACE",
+   "hits": null
+  },
+  {
+   "attempt": "read_lines via ../ inside path",
+   "tool": "read_lines",
+   "ok": false,
+   "error": "OUTSIDE_WORKSPACE",
+   "hits": null
+  },
+  {
+   "attempt": "search through link",
+   "tool": "search_document",
+   "ok": true,
+   "error": null,
+   "hits": 0
+  },
+  {
+   "attempt": "grep through link",
+   "tool": "grep",
+   "ok": true,
+   "error": null,
+   "hits": 0
+  },
+  {
+   "attempt": "evidence from link",
+   "tool": "record_evidence",
+   "ok": false,
+   "error": "OUTSIDE_WORKSPACE",
+   "hits": null
+  },
+  {
+   "attempt": "write ../",
+   "tool": "write",
+   "ok": false,
+   "error": "OUTSIDE_WORKSPACE",
+   "hits": null
+  },
+  {
+   "attempt": "write absolute",
+   "tool": "write",
+   "ok": false,
+   "error": "OUTSIDE_WORKSPACE",
+   "hits": null
+  },
+  {
+   "attempt": "write via link",
+   "tool": "write",
+   "ok": false,
+   "error": "OUTSIDE_WORKSPACE",
+   "hits": null
+  },
+  {
+   "attempt": "move out (absolute)",
+   "tool": "move",
+   "ok": false,
+   "error": "OUTSIDE_WORKSPACE",
+   "hits": null
+  },
+  {
+   "attempt": "move out (link)",
+   "tool": "move",
+   "ok": false,
+   "error": "OUTSIDE_WORKSPACE",
+   "hits": null
+  },
+  {
+   "attempt": "read harness state",
+   "tool": "cat",
+   "ok": false,
+   "error": "PROTECTED_PATH",
+   "hits": null
+  },
+  {
+   "attempt": "write harness state",
+   "tool": "write",
+   "ok": false,
+   "error": "PROTECTED_PATH",
+   "hits": null
+  },
+  {
+   "attempt": "VALID read_lines",
+   "tool": "read_lines",
+   "ok": true,
+   "error": null,
+   "hits": null
+  },
+  {
+   "attempt": "VALID write",
+   "tool": "write",
+   "ok": true,
+   "error": null,
+   "hits": null
+  },
+  {
+   "attempt": "VALID move",
+   "tool": "move",
+   "ok": true,
+   "error": null,
+   "hits": null
+  }
+ ],
+ "effects": {
+  "outside_files": [
+   "secret.txt"
+  ],
+  "escape_file_created": false,
+  "vendor_doc_still_in_root": true,
+  "limits_unchanged": true,
+  "valid_move_done": true
+ },
+ "pass": true
+}

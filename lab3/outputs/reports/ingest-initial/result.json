@@ -1,0 +1,382 @@
+{
+  "status": "completed",
+  "report": "## Ingestion Complete (Verified After Restart)\n\nAll 43 non-empty documents from `input/` have been organized into topic folders under `data/` and fully indexed in Elasticsearch:\n\n| Folder | Count |\n|--------|-------|\n| storage | 7 |\n| search | 11 |\n| checkpointing | 5 |\n| distributed | 5 |\n| ml | 5 |\n| meetings | 4 |\n| projects | 5 |\n| instructions | 1 |\n\n**Elasticsearch:** l0=43, l1=43, l2=316 — all documents indexed with embeddings (NVIDIA nemotron-3.5-embed-1b, 2048 dims), no errors, no pending sync.\n\n**Verification:**\n- `ingest_status`: source folder empty, 43/44 done (1 empty skipped), 0 todo\n- `levels_status`: l0=43, l1=43, l2=316 confirmed in ES\n- All catalog entries show `es_sync: ok`\n\nNo further action required.",
+  "ingest": {
+    "source_folder": "input",
+    "files_left_in_source": [],
+    "batch_documents": 44,
+    "done": 43,
+    "empty": 1,
+    "documents": [
+      {
+        "document_id": "doc-374f344911",
+        "path": "data/checkpointing/agent_checkpointing_lecture.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 8
+      },
+      {
+        "document_id": "doc-09724d9b05",
+        "path": "data/checkpointing/checkpoint_troubleshooting.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 8
+      },
+      {
+        "document_id": "doc-a8a6750dab",
+        "path": "data/checkpointing/distributed_snapshots_chandy_lamport.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 8
+      },
+      {
+        "document_id": "doc-a33c8e3e2d",
+        "path": "data/checkpointing/stream_checkpoint_comparison.txt",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 9
+      },
+      {
+        "document_id": "doc-f793542439",
+        "path": "data/checkpointing/tern_snapshot_library.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 8
+      },
+      {
+        "document_id": "doc-25189c00ed",
+        "path": "data/distributed/idempotent_rpc_patterns.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 7
+      },
+      {
+        "document_id": "doc-8ce1cadc98",
+        "path": "data/distributed/partition_tolerance_casebook.txt",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 7
+      },
+      {
+        "document_id": "doc-a0b417026f",
+        "path": "data/distributed/quorum_replication_notes.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 8
+      },
+      {
+        "document_id": "doc-5e531cfb51",
+        "path": "data/distributed/raft_consensus_lecture.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 6
+      },
+      {
+        "document_id": "doc-a4726a8ac4",
+        "path": "data/distributed/two_phase_commit_pitfalls.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 7
+      },
+      {
+        "document_id": "doc-8e75ed2e69",
+        "path": "data/instructions/setup_python_env.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 3
+      },
+      {
+        "document_id": "doc-5be61f803c",
+        "path": "data/meetings/kickoff_2026-10-02.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 3
+      },
+      {
+        "document_id": "doc-d3ec0d9d03",
+        "path": "data/meetings/sprint_review_2026-10-16.txt",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 6
+      },
+      {
+        "document_id": "doc-882f20c7c3",
+        "path": "data/meetings/storage_review_meeting.txt",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 10
+      },
+      {
+        "document_id": "doc-adc447e0ea",
+        "path": "data/meetings/team_alpha_notes.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 2
+      },
+      {
+        "document_id": "doc-b4383683ca",
+        "path": "data/ml/agent_tool_use_lecture.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 7
+      },
+      {
+        "document_id": "doc-c790f78d2c",
+        "path": "data/ml/finetuning_lab_notes.txt",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 7
+      },
+      {
+        "document_id": "doc-7007096229",
+        "path": "data/ml/lecture09_tokenization.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 7
+      },
+      {
+        "document_id": "doc-b542444c2d",
+        "path": "data/ml/lecture10_context_windows.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 7
+      },
+      {
+        "document_id": "doc-476440a9fb",
+        "path": "data/ml/transformers_attention.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 4
+      },
+      {
+        "document_id": "doc-f89e166933",
+        "path": "data/projects/chatbot_project_spec.txt",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 6
+      },
+      {
+        "document_id": "doc-15b9d738ad",
+        "path": "data/projects/ideas_and_todo.txt",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 2
+      },
+      {
+        "document_id": "doc-3a82fc9deb",
+        "path": "data/projects/proj_semantic_search_proposal.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 6
+      },
+      {
+        "document_id": "doc-3f5432d9e9",
+        "path": "data/projects/project_heron_overview.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 8
+      },
+      {
+        "document_id": "doc-962e581709",
+        "path": "data/projects/rag_project_brief.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 7
+      },
+      {
+        "document_id": "doc-2d3ea41340",
+        "path": "data/search/elasticsearch_docker_guide.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 5
+      },
+      {
+        "document_id": "doc-2946594d8e",
+        "path": "data/search/es_mapping_cheatsheet.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 8
+      },
+      {
+        "document_id": "doc-d778716962",
+        "path": "data/search/hybrid_search_design_rfc.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 8
+      },
+      {
+        "document_id": "doc-b7e4f29a02",
+        "path": "data/search/ir_ranking_bm25_notes.txt",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 5
+      },
+      {
+        "document_id": "doc-598242cc5e",
+        "path": "data/search/lecture03_inverted_index.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 5
+      },
+      {
+        "document_id": "doc-9c8604b4b6",
+        "path": "data/search/lecture05_bm25_deep_dive.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 8
+      },
+      {
+        "document_id": "doc-e8e4612f7f",
+        "path": "data/search/lecture06_dense_retrieval.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 8
+      },
+      {
+        "document_id": "doc-8f371bcc8e",
+        "path": "data/search/navigational_index_notes.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 8
+      },
+      {
+        "document_id": "doc-dc8593c341",
+        "path": "data/search/search_eval_lab_handout.txt",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 9
+      },
+      {
+        "document_id": "doc-25f1014c4f",
+        "path": "data/search/search_note.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 2
+      },
+      {
+        "document_id": "doc-7634ac2587",
+        "path": "data/search/team_beta_notes.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 2
+      },
+      {
+        "document_id": "doc-e506baf30d",
+        "path": "data/storage/btree_page_layout.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 9
+      },
+      {
+        "document_id": "doc-94bb99dde6",
+        "path": "data/storage/heron_wal_benchmark.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 9
+      },
+      {
+        "document_id": "doc-818e689eef",
+        "path": "data/storage/kestrel_kv_architecture.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 9
+      },
+      {
+        "document_id": "doc-d388254069",
+        "path": "data/storage/kestrel_ops_manual.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 33
+      },
+      {
+        "document_id": "doc-1943f6eed8",
+        "path": "data/storage/lsm_tuning_guide.txt",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 9
+      },
+      {
+        "document_id": "doc-283b77b79a",
+        "path": "data/storage/marlin_log_store.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 9
+      },
+      {
+        "document_id": "doc-97efd4def5",
+        "path": "data/storage/osprey_columnar_format.md",
+        "empty": false,
+        "l1_built": true,
+        "indexed": true,
+        "fragments": 9
+      },
+      {
+        "document_id": "doc-e3b0c44298",
+        "path": "data/unsorted/empty_placeholder.md",
+        "empty": true,
+        "l1_built": false,
+        "indexed": true,
+        "fragments": 0
+      }
+    ]
+  },
+  "es_counts": {
+    "l0": 43,
+    "l1": 43,
+    "l2": 316
+  },
+  "task_id": "ingest-initial",
+  "kind": "ingest",
+  "parent_task_id": null,
+  "usage": {
+    "model_calls": 74,
+    "tool_calls": 266,
+    "tokens": 1617644,
+    "compactions": 7,
+    "search_rounds": 0,
+    "embed_calls": 0,
+    "runs": 4
+  }
+}

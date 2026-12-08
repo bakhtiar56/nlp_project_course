@@ -1,0 +1,52 @@
+{
+  "document_id": "doc-15b9d738ad",
+  "path": "data/projects/ideas_and_todo.txt",
+  "folder": "projects",
+  "title": "Ideas and todo",
+  "description": "Random todo list and project ideas including lab deadlines, RoPE scaling, HDMI adapter, search UI features, and a meeting about ingestion bugs.",
+  "summary": "A random collection of todo items and project ideas covering lab deadlines, attention mechanisms and RoPE scaling, hardware for demos, search UI improvements, and a meeting about ingestion bugs.",
+  "keywords": [
+    "todo",
+    "ideas",
+    "projects",
+    "meeting"
+  ],
+  "content_hash": "sha256:15b9d738adb57bbfbbcfe83e36451d19ca64acd5e603b013cdb3fcc1842b2b1f",
+  "n_lines": 7,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-15b9d738ad#s01",
+      "title": "Title and intro",
+      "start_line": 1,
+      "end_line": 2,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-15b9d738ad#f001"
+      ]
+    },
+    {
+      "section_id": "doc-15b9d738ad#s02",
+      "title": "Todo items",
+      "start_line": 3,
+      "end_line": 7,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-15b9d738ad#f002"
+      ]
+    }
+  ],
+  "n_fragments": 2,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 0,
+    "sections_chosen": 2
+  },
+  "built_at": "2026-12-02T15:10:59+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

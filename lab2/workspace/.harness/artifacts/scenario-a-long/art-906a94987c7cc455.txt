@@ -1,0 +1,23 @@
+{
+  ok: true
+  tool: read_lines
+  path: data/search/search_systems_handbook.md
+  document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+  content_hash: sha256:4dba6fe136c923eca8b2fb5088871e4becc31ed868f69d4970455b3617b4489c
+  lines: [2 items]
+    [0]: 1059
+    [1]: 1066
+  pages: [2 items]
+    [0]: 63
+    [1]: 63
+  line_count: 9251
+  text: |
+    1059| ## Chapter 3: BM25 ranking
+    1060| 
+    1061| ### 3.1 BM25 ranking — field-weighted BM25F for structured documents
+    1062| 
+    1063| This section examines how the BM25 scorer handles length normalization controlled by b. In the Kestrel deployment the team documented the approach in design note DN-063-1, which describes the trade-off between nDCG@10 and MRR and records the decision taken after review.
+    1064| 
+    1065| Experiment E-63-41 measured nDCG@10 on Saffron-News. The baseline reached 0.317 and the variant using length normalization controlled by b reached 0.32 (+0.003), averaged over 5 runs with 1850 judged queries. The authors note that the difference was not statistically significant at p < 0.05.
+    1066| 
+  more: true

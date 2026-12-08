@@ -1,0 +1,5 @@
+ingest-initial [ingest] status=paused (pause requested by user; in-flight call cancelled) runs=2
+  goal: Organize and ingest every file in 'input' into the L0/L1/L2 corpus and Elasticsearch. Use topic folders by technical subject: storage (storage engines, logs, fi
+  evidence=0 sections=[] compactions=2 queue={}
+  coverage data/storage/marlin_log_store.md: 0 pages / 15 lines
+  budget: tokens=455859/6000000, model_calls=25/220, tool_calls=94/1200, search_calls=0/15, http_requests=0/60, download_bytes=0/12000000, wall_seconds=492/14400

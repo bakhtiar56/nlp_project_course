@@ -1,0 +1,57 @@
+{
+  "document_id": "doc-adc447e0ea",
+  "path": "data/meetings/team_alpha_notes.md",
+  "folder": "meetings",
+  "title": "Team Alpha - weekly sync notes (2026-10-23)",
+  "description": "Team Alpha weekly sync meeting notes covering ingestion UUID assignment, file moving idempotency, catalog storage decision, and action items.",
+  "summary": "Team Alpha weekly sync notes from 2026-10-23. Attendees: Sara, Omar. Topics: ingestion now assigns a UUID per document instead of using the path, moving a file keeps its id with only current_path changing, decision to store the catalog as JSON in the workspace root. Action item: Omar to add a test that moves an indexed file and checks Elasticsearch paths.",
+  "keywords": [
+    "team alpha",
+    "weekly sync",
+    "UUID",
+    "ingestion",
+    "file moving",
+    "catalog",
+    "JSON",
+    "Elasticsearch",
+    "action item"
+  ],
+  "content_hash": "sha256:adc447e0ea49067ee68d82b9d443a4935490249cf524f34b568ff8891982ec87",
+  "n_lines": 7,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-adc447e0ea#s01",
+      "title": "Title",
+      "start_line": 1,
+      "end_line": 1,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title: Team Alpha - weekly sync notes (2026-10-23).",
+      "fragment_ids": [
+        "doc-adc447e0ea#f001"
+      ]
+    },
+    {
+      "section_id": "doc-adc447e0ea#s02",
+      "title": "Content",
+      "start_line": 3,
+      "end_line": 7,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Attendees Sara and Omar; ingestion assigns UUID per document; moving a file keeps its id with only current_path changing; decision to store catalog as JSON in workspace root; action for Omar to add a test for moving indexed files and checking Elasticsearch paths.",
+      "fragment_ids": [
+        "doc-adc447e0ea#f002"
+      ]
+    }
+  ],
+  "n_fragments": 2,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 1,
+    "sections_chosen": 2
+  },
+  "built_at": "2026-12-02T15:19:22+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

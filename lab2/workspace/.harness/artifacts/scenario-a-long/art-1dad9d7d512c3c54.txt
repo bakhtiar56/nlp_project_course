@@ -1,0 +1,23 @@
+{
+  ok: true
+  tool: read_lines
+  path: data/search/search_systems_handbook.md
+  document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+  content_hash: sha256:4dba6fe136c923eca8b2fb5088871e4becc31ed868f69d4970455b3617b4489c
+  lines: [2 items]
+    [0]: 3741
+    [1]: 3748
+  pages: [2 items]
+    [0]: 218
+    [1]: 218
+  line_count: 9251
+  text: |
+    3741| ## Chapter 8: Re-ranking
+    3742| 
+    3743| ### 8.1 Re-ranking — cross-encoders over the top 100 candidates
+    3744| 
+    3745| This section examines how the cross-encoder re-ranker handles cross-encoders over the top 100 candidates. In the Heron deployment the team documented the approach in design note DN-218-1, which describes the trade-off between nDCG@10 and GPU milliseconds per query and records the decision taken after review.
+    3746| 
+    3747| Experiment E-218-56 measured nDCG@10 on Basalt-Web. The baseline reached 0.539 and the variant using early exit when scores separate reached 0.48 (-0.059), averaged over 7 runs with 500 judged queries. The authors note that the difference was statistically significant at p < 0.05.
+    3748| 
+  more: true

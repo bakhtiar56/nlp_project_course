@@ -1,0 +1,128 @@
+{
+  "document_id": "doc-374f344911",
+  "path": "data/checkpointing/agent_checkpointing_lecture.md",
+  "folder": "checkpointing",
+  "title": "Lecture: checkpointing long-running agents",
+  "description": "Study notes on checkpointing long-running agents, covering snapshot schema versions, incremental checkpoints, recovery procedures, coordinated vs uncoordinated checkpoints, storage backends, and troubleshooting.",
+  "summary": "This document covers checkpointing for long-running agents. It explains how snapshots record schema versions for migration, how incremental checkpoints store only deltas, and how recovery compares stored step numbers with the work queue. It covers coordinated vs uncoordinated checkpoints, retention policies, atomic writes, idempotent side effects, durable queues, and storage backends (SQLite by default, networked databases for multiple hosts). Operations include listing, inspecting, and deleting checkpoints via the command line.",
+  "keywords": [
+    "checkpointing",
+    "agents",
+    "snapshots",
+    "recovery",
+    "SQLite",
+    "coordinated checkpoints",
+    "incremental checkpoints",
+    "durable queues"
+  ],
+  "content_hash": "sha256:374f344911160b209ec0dcbfa65f146a68993256c1bb88e4b61a163f569cb19c",
+  "n_lines": 53,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-374f344911#s01",
+      "title": "Title and introduction",
+      "start_line": 1,
+      "end_line": 3,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title and brief description of checkpointing long-running agents study notes.",
+      "fragment_ids": [
+        "doc-374f344911#f001"
+      ]
+    },
+    {
+      "section_id": "doc-374f344911#s02",
+      "title": "Overview",
+      "start_line": 5,
+      "end_line": 11,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Snapshot schema versions, incremental checkpoints, recovery procedure, coordinated vs uncoordinated checkpoints, checkpoint frequency trade-offs, and restoring message history.",
+      "fragment_ids": [
+        "doc-374f344911#f002"
+      ]
+    },
+    {
+      "section_id": "doc-374f344911#s03",
+      "title": "What is saved",
+      "start_line": 12,
+      "end_line": 16,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Administrative command line for checkpoints, state capture for restarting computation, retention policies keeping last 4 checkpoints per thread, idempotent side effects.",
+      "fragment_ids": [
+        "doc-374f344911#f003"
+      ]
+    },
+    {
+      "section_id": "doc-374f344911#s04",
+      "title": "Restore procedure",
+      "start_line": 17,
+      "end_line": 24,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Idempotent side effects, atomic checkpoint writes, SQLite storage with networked database option, retention policies, interrupted tool call handling.",
+      "fragment_ids": [
+        "doc-374f344911#f004"
+      ]
+    },
+    {
+      "section_id": "doc-374f344911#s05",
+      "title": "Consistency",
+      "start_line": 25,
+      "end_line": 30,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Atomic checkpoint writes, retention policies keeping last 16 checkpoints, coordinated vs uncoordinated checkpoints, idempotent side effects, thread-identifier keyed checkpoints.",
+      "fragment_ids": [
+        "doc-374f344911#f005"
+      ]
+    },
+    {
+      "section_id": "doc-374f344911#s06",
+      "title": "Storage backends",
+      "start_line": 31,
+      "end_line": 38,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Checkpoint frequency trade-offs, idempotent side effects, administrative command line, schema version recording, message history replay, durable queues, step number comparison with work queue.",
+      "fragment_ids": [
+        "doc-374f344911#f006"
+      ]
+    },
+    {
+      "section_id": "doc-374f344911#s07",
+      "title": "Operations",
+      "start_line": 39,
+      "end_line": 46,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Atomic writes, checkpoint frequency trade-offs, message history replay, incremental checkpoints, recovery procedure, idempotent side effects, durable queues, retention policies, thread-identifier keying.",
+      "fragment_ids": [
+        "doc-374f344911#f007"
+      ]
+    },
+    {
+      "section_id": "doc-374f344911#s08",
+      "title": "Troubleshooting",
+      "start_line": 47,
+      "end_line": 53,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Thread-identifier keyed checkpoints, state capture, atomic writes, message history replay, administrative command line, retention policies, SQLite storage, incremental checkpoints, coordinated vs uncoordinated checkpoints, schema version migration, step number comparison.",
+      "fragment_ids": [
+        "doc-374f344911#f008"
+      ]
+    }
+  ],
+  "n_fragments": 8,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 8,
+    "sections_chosen": 8
+  },
+  "built_at": "2026-12-02T15:03:56+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

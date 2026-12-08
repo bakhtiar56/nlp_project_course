@@ -1,0 +1,128 @@
+{
+  "document_id": "doc-a8a6750dab",
+  "path": "data/checkpointing/distributed_snapshots_chandy_lamport.md",
+  "folder": "checkpointing",
+  "title": "Distributed snapshots (Chandy-Lamport)",
+  "description": "Study notes on distributed snapshots using the Chandy-Lamport algorithm, covering overview, what is saved, restore procedure, consistency, storage backends, operations, and troubleshooting.",
+  "summary": "This document covers distributed snapshots using the Chandy-Lamport algorithm. It explains checkpoint frequency trade-offs, atomic writes, state capture for restarting computation, message history replay, durable queues, coordinated vs uncoordinated checkpoints, schema version migration, incremental checkpoints, retention policies, and the marker-based consistent cut mechanism. Storage backends include SQLite by default with networked database options for multiple hosts.",
+  "keywords": [
+    "distributed snapshots",
+    "Chandy-Lamport",
+    "checkpointing",
+    "consistent cut",
+    "markers",
+    "SQLite",
+    "incremental checkpoints",
+    "recovery"
+  ],
+  "content_hash": "sha256:a8a6750dabd3cebc20f01609e3ba77141f1dcbd5bf591bf3a0fb58a94e97c135",
+  "n_lines": 53,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-a8a6750dab#s01",
+      "title": "Title and introduction",
+      "start_line": 1,
+      "end_line": 3,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title and brief description of distributed snapshots (Chandy-Lamport) study notes.",
+      "fragment_ids": [
+        "doc-a8a6750dab#f001"
+      ]
+    },
+    {
+      "section_id": "doc-a8a6750dab#s02",
+      "title": "Overview",
+      "start_line": 5,
+      "end_line": 11,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Checkpoint frequency trade-offs, recovery procedure comparing step numbers, atomic writes, state capture, message history replay, durable queues, coordinated vs uncoordinated checkpoints, schema version migration, incremental checkpoints, administrative command line.",
+      "fragment_ids": [
+        "doc-a8a6750dab#f002"
+      ]
+    },
+    {
+      "section_id": "doc-a8a6750dab#s03",
+      "title": "What is saved",
+      "start_line": 12,
+      "end_line": 17,
+      "page_start": null,
+      "page_end": null,
+      "summary": "SQLite storage with networked database option, idempotent side effects, thread-identifier keyed checkpoints, state capture, schema version migration, durable queues, atomic writes, incremental checkpoints, message history replay, coordinated vs uncoordinated checkpoints, recovery procedure, administrative command line.",
+      "fragment_ids": [
+        "doc-a8a6750dab#f003"
+      ]
+    },
+    {
+      "section_id": "doc-a8a6750dab#s04",
+      "title": "Restore procedure",
+      "start_line": 18,
+      "end_line": 24,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Recovery procedure comparing step numbers, schema version migration, SQLite storage with networked database option, checkpoint frequency trade-offs, retention policies keeping last 32 checkpoints, state capture, atomic writes, durable queues, idempotent side effects, administrative command line, message history replay, incremental checkpoints.",
+      "fragment_ids": [
+        "doc-a8a6750dab#f004"
+      ]
+    },
+    {
+      "section_id": "doc-a8a6750dab#s05",
+      "title": "Consistency",
+      "start_line": 25,
+      "end_line": 30,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Incremental checkpoints, administrative command line, message history replay, coordinated vs uncoordinated checkpoints, thread-identifier keying, durable queues, markers sent on every channel guaranteeing consistent cut without stopping the system.",
+      "fragment_ids": [
+        "doc-a8a6750dab#f005"
+      ]
+    },
+    {
+      "section_id": "doc-a8a6750dab#s06",
+      "title": "Storage backends",
+      "start_line": 31,
+      "end_line": 38,
+      "page_start": null,
+      "page_end": null,
+      "summary": "State capture, incremental checkpoints, schema version migration, recovery procedure, atomic writes, message history replay, coordinated vs uncoordinated checkpoints, retention policies keeping last 8 checkpoints, checkpoint frequency trade-offs, durable queues, idempotent side effects, thread-identifier keying.",
+      "fragment_ids": [
+        "doc-a8a6750dab#f006"
+      ]
+    },
+    {
+      "section_id": "doc-a8a6750dab#s07",
+      "title": "Operations",
+      "start_line": 39,
+      "end_line": 46,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Coordinated vs uncoordinated checkpoints, atomic writes, schema version migration, retention policies keeping last 8 checkpoints, thread-identifier keying, recovery procedure, checkpoint frequency trade-offs, durable queues, SQLite storage with networked database option, state capture.",
+      "fragment_ids": [
+        "doc-a8a6750dab#f007"
+      ]
+    },
+    {
+      "section_id": "doc-a8a6750dab#s08",
+      "title": "Troubleshooting",
+      "start_line": 47,
+      "end_line": 53,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Checkpoint frequency trade-offs, administrative command line, atomic writes, recovery procedure, incremental checkpoints, thread-identifier keying, message history replay, state capture.",
+      "fragment_ids": [
+        "doc-a8a6750dab#f008"
+      ]
+    }
+  ],
+  "n_fragments": 8,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 8,
+    "sections_chosen": 8
+  },
+  "built_at": "2026-12-02T15:03:56+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

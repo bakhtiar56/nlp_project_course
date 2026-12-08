@@ -1,0 +1,90 @@
+{
+  "document_id": "doc-2d3ea41340",
+  "path": "data/search/elasticsearch_docker_guide.md",
+  "folder": "search",
+  "title": "Guide: running Elasticsearch locally with Docker",
+  "description": "A short how-to guide for running a single-node Elasticsearch instance locally with Docker, including index creation, useful curl commands, and memory settings for laptops.",
+  "summary": "This guide explains how to run Elasticsearch locally using Docker for a teaching setup. It covers starting a single node, creating an index, useful curl commands for listing and counting documents, and setting JVM memory options for laptops with 8 GB RAM. Security is disabled in the teaching setup and port 9200 should never be exposed publicly.",
+  "keywords": [
+    "elasticsearch",
+    "docker",
+    "how-to",
+    "index",
+    "memory",
+    "curl"
+  ],
+  "content_hash": "sha256:2d3ea413406018cc958dbf939e21bb8bbf9ab77e339329cb3ff9f84e36fa336e",
+  "n_lines": 18,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-2d3ea41340#s01",
+      "title": "Guide: running Elasticsearch locally with Docker",
+      "start_line": 1,
+      "end_line": 2,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Title and introduction to the Docker-based Elasticsearch teaching guide.",
+      "fragment_ids": [
+        "doc-2d3ea41340#f001"
+      ]
+    },
+    {
+      "section_id": "doc-2d3ea41340#s02",
+      "title": "Start a single node",
+      "start_line": 3,
+      "end_line": 7,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Start Elasticsearch with docker compose and check cluster health via curl; security is disabled and port 9200 must not be exposed publicly.",
+      "fragment_ids": [
+        "doc-2d3ea41340#f002"
+      ]
+    },
+    {
+      "section_id": "doc-2d3ea41340#s03",
+      "title": "Create an index",
+      "start_line": 8,
+      "end_line": 11,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Indexes are created on first write by the MCP server with an explicit mapping using keyword fields for ids/paths and english text fields for excerpts.",
+      "fragment_ids": [
+        "doc-2d3ea41340#f003"
+      ]
+    },
+    {
+      "section_id": "doc-2d3ea41340#s04",
+      "title": "Useful commands",
+      "start_line": 12,
+      "end_line": 15,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Lists curl commands for listing indexes, counting documents, and deleting the teaching index.",
+      "fragment_ids": [
+        "doc-2d3ea41340#f004"
+      ]
+    },
+    {
+      "section_id": "doc-2d3ea41340#s05",
+      "title": "Memory",
+      "start_line": 17,
+      "end_line": 18,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Set ES_JAVA_OPTS=-Xms512m -Xmx512m on laptops with 8 GB RAM.",
+      "fragment_ids": [
+        "doc-2d3ea41340#f005"
+      ]
+    }
+  ],
+  "n_fragments": 5,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 5,
+    "sections_chosen": 5
+  },
+  "built_at": "2026-12-02T15:15:25+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

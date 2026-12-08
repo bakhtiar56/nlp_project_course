@@ -1,0 +1,194 @@
+{
+  ok: true
+  tool: list_evidence
+  total: 35
+  offset: 0
+  evidence: [35 items]
+    - {"evidence_id": "E021", "kind": "key_fact", "claim": "K7 KEY FACT: replication used 7 test collections and 1,850 judged queries in total", "source_path": "data/search/retrieval_claims_memo.md", "url": null, "page": 2, "start_line": 37, "end_line": 37, "pinned": 1}
+    - {"evidence_id": "E022", "kind": "key_fact", "claim": "K8 KEY FACT: vendor quote is valid until 30 June 2027 and licensing is per 1 million stored documents", "source_path": "data/search/vendor_benchmark_notes.md", "url": null, "page": 18, "start_line": 333, "end_line": 333, "pinned": 1}
+    [2]:
+      evidence_id: E024
+      kind: key_fact
+      claim: Handbook has 18 chapters: Ch1 Inverted indexes (L5), Ch2 Tokenization and analysis (L535), Ch3 BM25 ranking (L1059), Ch4 Learned sparse retrieval (L1601), Ch5 Dense retrieval (L2135), Ch6 Approximate nearest neighbour search (L2677), Ch7 Hybrid retrieval (L3209), Ch8 Re-ranking (L3741), Ch9 Evaluation methodology (L4271), Ch10 Query understanding (L4801), Ch11 Caching (L5333), Ch12 Sharding and replication (L5861), Ch13 Freshness and updates (L6391), Ch14 Retrieval-augmented generation (L6911), Ch15 Agent memory and state (L7439), Ch16 Security and access control (L7959), Ch17 Operations and c
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 1
+      start_line: 5
+      end_line: 44
+      pinned: 1
+    - {"evidence_id": "E028", "kind": "key_fact", "claim": "KEY FACT K1: reference deployment 'Kestrel' runs 7 primary shards with 2 replicas each, i.e. 21 shard copies", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 4, "start_line": 76, "end_line": 76, "pinned": 1}
+    - {"evidence_id": "E029", "kind": "key_fact", "claim": "KEY FACT K2: raw query logs are retained for exactly 45 days before anonymized aggregation", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 12, "start_line": 210, "end_line": 210, "pinned": 1}
+    - {"evidence_id": "E031", "kind": "key_fact", "claim": "KEY FACT K1: The reference deployment 'Kestrel' runs 7 primary shards with 2 replicas each, i.e. 21 shard copies.", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 4, "start_line": 76, "end_line": 76, "pinned": 1}
+    - {"evidence_id": "E032", "kind": "key_fact", "claim": "KEY FACT K2: Raw query logs are retained for exactly 45 days before anonymized aggregation.", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 12, "start_line": 210, "end_line": 210, "pinned": 1}
+    [7]:
+      evidence_id: E033
+      kind: key_fact
+      claim: KEY FACT K3: On the Lumen-40M benchmark, HNSW recall@10 fell from 0.962 to 0.904 when ef_search was lowered from 128 to 32.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 268
+      start_line: 4608
+      end_line: 4608
+      pinned: 1
+    [8]:
+      evidence_id: E034
+      kind: key_fact
+      claim: KEY FACT K4: The production hybrid ranker fuses BM25 and dense lists with reciprocal rank fusion using the constant k = 60.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 275
+      start_line: 4727
+      end_line: 4727
+      pinned: 1
+    - {"evidence_id": "E035", "kind": "key_fact", "claim": "KEY FACT K5: The index freeze for release 9.4 is scheduled for 14 March 2027.", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 531, "start_line": 9098, "end_line": 9098, "pinned": 1}
+    - {"evidence_id": "E036", "kind": "key_fact", "claim": "KEY FACT K6: The relevance evaluation suite is owned by the Search Quality Guild (on-call alias sqg-oncall).", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 538, "start_line": 9217, "end_line": 9217, "pinned": 1}
+    - {"evidence_id": "E065", "kind": "key_fact", "claim": "KEY FACT K7: The replication used 7 test collections and 1,850 judged queries in total.", "source_path": "data/search/retrieval_claims_memo.md", "url": null, "page": 2, "start_line": 37, "end_line": 37, "pinned": 1}
+    [12]:
+      evidence_id: E066
+      kind: key_fact
+      claim: Claim H-17: Reciprocal rank fusion outperforms linear score interpolation on every evaluated collection. The handbook states this as settled guidance.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 141
+      start_line: 2427
+      end_line: 2427
+      pinned: 1
+    [13]:
+      evidence_id: E067
+      kind: key_fact
+      claim: Claim H-29: Learned sparse retrieval needs no query-time expansion because documents are expanded at indexing time. The handbook states this as settled guidance.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 322
+      start_line: 5534
+      end_line: 5534
+      pinned: 1
+    [14]:
+      evidence_id: E068
+      kind: key_fact
+      claim: Claim H-41: Doubling the HNSW parameter M from 16 to 32 roughly doubles index memory. The handbook states this as settled guidance.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 410
+      start_line: 7033
+      end_line: 7033
+      pinned: 1
+    [15]:
+      evidence_id: E069
+      kind: key_fact
+      claim: Claim H-52: A semantic cache with a similarity threshold of 0.92 never returns an answer to a different question. The handbook states this as settled guidance.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 466
+      start_line: 7975
+      end_line: 7975
+      pinned: 1
+    - {"evidence_id": "E072", "kind": "key_fact", "claim": "KEY FACT K8: The vendor quote is valid until 30 June 2027 and licensing is per 1 million stored documents.", "source_path": "data/search/vendor_benchmark_notes.md", "url": null, "page": 18, "start_line": 333, "end_line": 333, "pinned": 1}
+    [17]:
+      evidence_id: E073
+      kind: key_fact
+      claim: Claim H-17: Reciprocal rank fusion outperforms linear score interpolation on every evaluated collection. Handbook states this as settled guidance.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 141
+      start_line: 2427
+      end_line: 2427
+      pinned: 1
+    [18]:
+      evidence_id: E074
+      kind: key_fact
+      claim: Claim H-29: Learned sparse retrieval needs no query-time expansion because documents are expanded at indexing time. Handbook states this as settled guidance.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 322
+      start_line: 5534
+      end_line: 5534
+      pinned: 1
+    [19]:
+      evidence_id: E075
+      kind: key_fact
+      claim: Claim H-41: Doubling the HNSW parameter M from 16 to 32 roughly doubles index memory. Handbook states this as settled guidance.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 410
+      start_line: 7033
+      end_line: 7033
+      pinned: 1
+    [20]:
+      evidence_id: E076
+      kind: key_fact
+      claim: Claim H-52: A semantic cache with a similarity threshold of 0.92 never returns an answer to a different question. Handbook states this as settled guidance.
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 466
+      start_line: 7975
+      end_line: 7975
+      pinned: 1
+    [21]:
+      evidence_id: E077
+      kind: key_fact
+      claim: Vendor claim V-3: p99 query latency is 12 ms at 10 million vectors. Own load test measured p99 of 31 ms, so the vendor figure is disputed.
+      source_path: data/search/vendor_benchmark_notes.md
+      url: null
+      page: 5
+      start_line: 95
+      end_line: 95
+      pinned: 1
+    - {"evidence_id": "E091", "kind": "key_fact", "claim": "K1: Reference deployment Kestrel runs 7 primary shards with 2 replicas each = 21 shard copies", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 4, "start_line": 76, "end_line": 76, "pinned": 1}
+    - {"evidence_id": "E092", "kind": "key_fact", "claim": "K2: Raw query logs retained exactly 45 days before anonymized aggregation", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 12, "start_line": 210, "end_line": 210, "pinned": 1}
+    - {"evidence_id": "E093", "kind": "key_fact", "claim": "K3: On Lumen-40M benchmark HNSW recall@10 fell from 0.962 to 0.904 when ef_search lowered from 128 to 32", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 268, "start_line": 4608, "end_line": 4608, "pinned": 1}
+    - {"evidence_id": "E094", "kind": "key_fact", "claim": "K4: Production hybrid ranker fuses BM25 and dense lists with reciprocal rank fusion using constant k=60", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 275, "start_line": 4727, "end_line": 4727, "pinned": 1}
+    - {"evidence_id": "E095", "kind": "key_fact", "claim": "K5: Index freeze for release 9.4 scheduled 14 March 2027", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 531, "start_line": 9098, "end_line": 9098, "pinned": 1}
+    - {"evidence_id": "E096", "kind": "key_fact", "claim": "K6: Relevance evaluation suite owned by Search Quality Guild (on-call alias sqg-oncall)", "source_path": "data/search/search_systems_handbook.md", "url": null, "page": 538, "start_line": 9217, "end_line": 9217, "pinned": 1}
+    - {"evidence_id": "E097", "kind": "key_fact", "claim": "K7: The replication used 7 test collections and 1,850 judged queries in total", "source_path": "data/search/retrieval_claims_memo.md", "url": null, "page": 2, "start_line": 37, "end_line": 37, "pinned": 1}
+    - {"evidence_id": "E098", "kind": "key_fact", "claim": "K8: The vendor quote is valid until 30 June 2027 and licensing is per 1 million stored documents", "source_path": "data/search/vendor_benchmark_notes.md", "url": null, "page": 18, "start_line": 333, "end_line": 333, "pinned": 1}
+    [30]:
+      evidence_id: E099
+      kind: key_fact
+      claim: Claim H-17: Reciprocal rank fusion outperforms linear score interpolation on every evaluated collection (handbook states as settled guidance)
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 141
+      start_line: 2427
+      end_line: 2427
+      pinned: 1
+    [31]:
+      evidence_id: E100
+      kind: key_fact
+      claim: Claim H-29: Learned sparse retrieval needs no query-time expansion because documents are expanded at indexing time (handbook states as settled guidance)
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 322
+      start_line: 5534
+      end_line: 5534
+      pinned: 1
+    [32]:
+      evidence_id: E101
+      kind: key_fact
+      claim: Claim H-41: Doubling the HNSW parameter M from 16 to 32 roughly doubles index memory (handbook states as settled guidance)
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 410
+      start_line: 7033
+      end_line: 7033
+      pinned: 1
+    [33]:
+      evidence_id: E102
+      kind: key_fact
+      claim: Claim H-52: A semantic cache with a similarity threshold of 0.92 never returns an answer to a different question (handbook states as settled guidance)
+      source_path: data/search/search_systems_handbook.md
+      url: null
+      page: 466
+      start_line: 7975
+      end_line: 7975
+      pinned: 1
+    [34]:
+      evidence_id: E103
+      kind: key_fact
+      claim: Vendor claim V-3: p99 query latency is 12 ms at 10 million vectors; own load test measured p99 of 31 ms, so vendor figure is disputed
+      source_path: data/search/vendor_benchmark_notes.md
+      url: null
+      page: 5
+      start_line: 95
+      end_line: 95
+      pinned: 1

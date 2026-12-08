@@ -1,0 +1,23 @@
+{
+  ok: true
+  tool: read_lines
+  path: data/search/search_systems_handbook.md
+  document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+  content_hash: sha256:4dba6fe136c923eca8b2fb5088871e4becc31ed868f69d4970455b3617b4489c
+  lines: [2 items]
+    [0]: 8493
+    [1]: 8500
+  pages: [2 items]
+    [0]: 497
+    [1]: 497
+  line_count: 9251
+  text: |
+    8493| ## Chapter 17: Operations and cost
+    8494| 
+    8495| ### 17.1 Operations and cost — autoscaling of stateless query nodes
+    8496| 
+    8497| This section examines how the operations runbook handles capacity planning from query growth. In the Osprey deployment the team documented the approach in design note DN-497-1, which describes the trade-off between cost per thousand queries and restore time and records the decision taken after review.
+    8498| 
+    8499| Experiment E-497-51 measured cost per thousand queries on Quill-Support. The baseline reached 0.533 and the variant using autoscaling of stateless query nodes reached 0.541 (+0.008), averaged over 3 runs with 500 judged queries. The authors note that the difference was not statistically significant at p < 0.05.
+    8500| 
+  more: true

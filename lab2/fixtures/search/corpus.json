@@ -1,0 +1,751 @@
+{
+ "description": "Fixed search index for offline load tests (fixtures/web_server.py must run on 127.0.0.1:8765)",
+ "results": [
+  {
+   "url": "http://127.0.0.1:8765/articles/full-context-history-overview.html",
+   "title": "Keeping the full conversation history in context (overview)",
+   "snippet": "The simplest state store is the prompt itself: every turn is replayed. Limitations: cost grows linearly with every turn.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "full context history",
+    "overview",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/full-context-history-limitations.html",
+   "title": "Keeping the full conversation history in context (limitations)",
+   "snippet": "The simplest state store is the prompt itself: every turn is replayed. Limitations: cost grows linearly with every turn.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "full context history",
+    "limitations",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/full-context-history-benchmarks.html",
+   "title": "Keeping the full conversation history in context (benchmarks)",
+   "snippet": "The simplest state store is the prompt itself: every turn is replayed. Limitations: cost grows linearly with every turn.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "full context history",
+    "benchmarks",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/rolling-summaries-overview.html",
+   "title": "Rolling summaries as agent memory (overview)",
+   "snippet": "Older turns are periodically replaced by a model-written summary. Limitations: details dropped by a summary cannot be recovered.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "rolling summaries",
+    "overview",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/rolling-summaries-limitations.html",
+   "title": "Rolling summaries as agent memory (limitations)",
+   "snippet": "Older turns are periodically replaced by a model-written summary. Limitations: details dropped by a summary cannot be recovered.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "rolling summaries",
+    "limitations",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/rolling-summaries-benchmarks.html",
+   "title": "Rolling summaries as agent memory (benchmarks)",
+   "snippet": "Older turns are periodically replaced by a model-written summary. Limitations: details dropped by a summary cannot be recovered.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "rolling summaries",
+    "benchmarks",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/vector-memory-overview.html",
+   "title": "Vector stores as long-term agent memory (overview)",
+   "snippet": "Past observations are embedded and retrieved by similarity. Limitations: similar but wrong memories are retrieved.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "vector memory",
+    "overview",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/vector-memory-limitations.html",
+   "title": "Vector stores as long-term agent memory (limitations)",
+   "snippet": "Past observations are embedded and retrieved by similarity. Limitations: similar but wrong memories are retrieved.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "vector memory",
+    "limitations",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/vector-memory-benchmarks.html",
+   "title": "Vector stores as long-term agent memory (benchmarks)",
+   "snippet": "Past observations are embedded and retrieved by similarity. Limitations: similar but wrong memories are retrieved.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "vector memory",
+    "benchmarks",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/key-value-scratchpad-overview.html",
+   "title": "Key-value scratchpads for agent state (overview)",
+   "snippet": "The agent writes named values it can read back exactly. Limitations: the agent must decide what to store.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "key value scratchpad",
+    "overview",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/key-value-scratchpad-limitations.html",
+   "title": "Key-value scratchpads for agent state (limitations)",
+   "snippet": "The agent writes named values it can read back exactly. Limitations: the agent must decide what to store.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "key value scratchpad",
+    "limitations",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/key-value-scratchpad-benchmarks.html",
+   "title": "Key-value scratchpads for agent state (benchmarks)",
+   "snippet": "The agent writes named values it can read back exactly. Limitations: the agent must decide what to store.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "key value scratchpad",
+    "benchmarks",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/sqlite-checkpoints-overview.html",
+   "title": "SQLite checkpointing for single-process agents (overview)",
+   "snippet": "The graph state is serialized after each step into a local SQLite file. Limitations: single writer limits concurrency.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "sqlite checkpoints",
+    "overview",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/sqlite-checkpoints-limitations.html",
+   "title": "SQLite checkpointing for single-process agents (limitations)",
+   "snippet": "The graph state is serialized after each step into a local SQLite file. Limitations: single writer limits concurrency.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "sqlite checkpoints",
+    "limitations",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/sqlite-checkpoints-benchmarks.html",
+   "title": "SQLite checkpointing for single-process agents (benchmarks)",
+   "snippet": "The graph state is serialized after each step into a local SQLite file. Limitations: single writer limits concurrency.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "sqlite checkpoints",
+    "benchmarks",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/postgres-checkpoints-overview.html",
+   "title": "PostgreSQL checkpointers for production agents (overview)",
+   "snippet": "A relational database stores checkpoints for many threads and workers. Limitations: operational overhead of a database.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "postgres checkpoints",
+    "overview",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/postgres-checkpoints-limitations.html",
+   "title": "PostgreSQL checkpointers for production agents (limitations)",
+   "snippet": "A relational database stores checkpoints for many threads and workers. Limitations: operational overhead of a database.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "postgres checkpoints",
+    "limitations",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/postgres-checkpoints-benchmarks.html",
+   "title": "PostgreSQL checkpointers for production agents (benchmarks)",
+   "snippet": "A relational database stores checkpoints for many threads and workers. Limitations: operational overhead of a database.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "postgres checkpoints",
+    "benchmarks",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/redis-state-overview.html",
+   "title": "Redis for fast ephemeral agent state (overview)",
+   "snippet": "In-memory keys hold the working state with optional persistence. Limitations: data loss on crash without AOF persistence.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "redis state",
+    "overview",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/redis-state-limitations.html",
+   "title": "Redis for fast ephemeral agent state (limitations)",
+   "snippet": "In-memory keys hold the working state with optional persistence. Limitations: data loss on crash without AOF persistence.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "redis state",
+    "limitations",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/redis-state-benchmarks.html",
+   "title": "Redis for fast ephemeral agent state (benchmarks)",
+   "snippet": "In-memory keys hold the working state with optional persistence. Limitations: data loss on crash without AOF persistence.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "redis state",
+    "benchmarks",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/event-sourcing-overview.html",
+   "title": "Event sourcing for agent runs (overview)",
+   "snippet": "Every action and observation is appended to an immutable log and state is rebuilt by replay. Limitations: replay of long logs is slow without snapshots.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "event sourcing",
+    "overview",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/event-sourcing-limitations.html",
+   "title": "Event sourcing for agent runs (limitations)",
+   "snippet": "Every action and observation is appended to an immutable log and state is rebuilt by replay. Limitations: replay of long logs is slow without snapshots.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "event sourcing",
+    "limitations",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/event-sourcing-benchmarks.html",
+   "title": "Event sourcing for agent runs (benchmarks)",
+   "snippet": "Every action and observation is appended to an immutable log and state is rebuilt by replay. Limitations: replay of long logs is slow without snapshots.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "event sourcing",
+    "benchmarks",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/filesystem-memory-overview.html",
+   "title": "File-system memory and artifact offloading (overview)",
+   "snippet": "Large tool outputs and notes are written to files and referenced by path. Limitations: the agent needs tools to read files back selectively.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "filesystem memory",
+    "overview",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/filesystem-memory-limitations.html",
+   "title": "File-system memory and artifact offloading (limitations)",
+   "snippet": "Large tool outputs and notes are written to files and referenced by path. Limitations: the agent needs tools to read files back selectively.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "filesystem memory",
+    "limitations",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/filesystem-memory-benchmarks.html",
+   "title": "File-system memory and artifact offloading (benchmarks)",
+   "snippet": "Large tool outputs and notes are written to files and referenced by path. Limitations: the agent needs tools to read files back selectively.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "filesystem memory",
+    "benchmarks",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/knowledge-graphs-overview.html",
+   "title": "Knowledge graphs as structured agent memory (overview)",
+   "snippet": "Entities and relations extracted from interactions are stored as a graph. Limitations: extraction errors propagate.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "knowledge graphs",
+    "overview",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/knowledge-graphs-limitations.html",
+   "title": "Knowledge graphs as structured agent memory (limitations)",
+   "snippet": "Entities and relations extracted from interactions are stored as a graph. Limitations: extraction errors propagate.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "knowledge graphs",
+    "limitations",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/knowledge-graphs-benchmarks.html",
+   "title": "Knowledge graphs as structured agent memory (benchmarks)",
+   "snippet": "Entities and relations extracted from interactions are stored as a graph. Limitations: extraction errors propagate.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "knowledge graphs",
+    "benchmarks",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/episodic-memory-overview.html",
+   "title": "Episodic memory of past tasks (overview)",
+   "snippet": "Completed episodes are stored with outcomes for reuse in similar tasks. Limitations: episodes from different contexts mislead.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "episodic memory",
+    "overview",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/episodic-memory-limitations.html",
+   "title": "Episodic memory of past tasks (limitations)",
+   "snippet": "Completed episodes are stored with outcomes for reuse in similar tasks. Limitations: episodes from different contexts mislead.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "episodic memory",
+    "limitations",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/episodic-memory-benchmarks.html",
+   "title": "Episodic memory of past tasks (benchmarks)",
+   "snippet": "Completed episodes are stored with outcomes for reuse in similar tasks. Limitations: episodes from different contexts mislead.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "episodic memory",
+    "benchmarks",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/task-ledgers-overview.html",
+   "title": "Structured task ledgers and progress tracking (overview)",
+   "snippet": "A durable record of goal, plan, status and evidence is kept outside the prompt. Limitations: the agent must update the ledger reliably.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "task ledgers",
+    "overview",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/task-ledgers-limitations.html",
+   "title": "Structured task ledgers and progress tracking (limitations)",
+   "snippet": "A durable record of goal, plan, status and evidence is kept outside the prompt. Limitations: the agent must update the ledger reliably.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "task ledgers",
+    "limitations",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/task-ledgers-benchmarks.html",
+   "title": "Structured task ledgers and progress tracking (benchmarks)",
+   "snippet": "A durable record of goal, plan, status and evidence is kept outside the prompt. Limitations: the agent must update the ledger reliably.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "task ledgers",
+    "benchmarks",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/durable-execution-overview.html",
+   "title": "Durable execution engines for agent workflows (overview)",
+   "snippet": "A workflow engine persists every step and retries activities deterministically. Limitations: workflow code must be deterministic.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "durable execution",
+    "overview",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/durable-execution-limitations.html",
+   "title": "Durable execution engines for agent workflows (limitations)",
+   "snippet": "A workflow engine persists every step and retries activities deterministically. Limitations: workflow code must be deterministic.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "durable execution",
+    "limitations",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/durable-execution-benchmarks.html",
+   "title": "Durable execution engines for agent workflows (benchmarks)",
+   "snippet": "A workflow engine persists every step and retries activities deterministically. Limitations: workflow code must be deterministic.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "durable execution",
+    "benchmarks",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/crdt-shared-state-overview.html",
+   "title": "CRDTs for shared multi-agent state (overview)",
+   "snippet": "Conflict-free replicated data types merge concurrent updates from several agents. Limitations: limited data types.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "crdt shared state",
+    "overview",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/crdt-shared-state-limitations.html",
+   "title": "CRDTs for shared multi-agent state (limitations)",
+   "snippet": "Conflict-free replicated data types merge concurrent updates from several agents. Limitations: limited data types.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "crdt shared state",
+    "limitations",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/crdt-shared-state-benchmarks.html",
+   "title": "CRDTs for shared multi-agent state (benchmarks)",
+   "snippet": "Conflict-free replicated data types merge concurrent updates from several agents. Limitations: limited data types.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "crdt shared state",
+    "benchmarks",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/object-storage-artifacts-overview.html",
+   "title": "Object storage for large agent artifacts (overview)",
+   "snippet": "Blobs such as downloaded pages and reports live in object storage with content hashes. Limitations: eventual consistency on some providers.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "object storage artifacts",
+    "overview",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/object-storage-artifacts-limitations.html",
+   "title": "Object storage for large agent artifacts (limitations)",
+   "snippet": "Blobs such as downloaded pages and reports live in object storage with content hashes. Limitations: eventual consistency on some providers.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "object storage artifacts",
+    "limitations",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/object-storage-artifacts-benchmarks.html",
+   "title": "Object storage for large agent artifacts (benchmarks)",
+   "snippet": "Blobs such as downloaded pages and reports live in object storage with content hashes. Limitations: eventual consistency on some providers.",
+   "keywords": [
+    "agent",
+    "state",
+    "memory",
+    "storage",
+    "object storage artifacts",
+    "benchmarks",
+    "llm"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/full-context-history-overview.html?utm_source=newsletter",
+   "title": "Keeping the full conversation history in context (overview) (newsletter)",
+   "snippet": "The simplest state store is the prompt itself: every turn is replayed. Limitations: cost grows linearly with every turn.",
+   "keywords": [
+    "agent",
+    "state",
+    "history",
+    "duplicate"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/rolling-summaries-overview.html#limitations",
+   "title": "Rolling summaries as agent memory (overview)",
+   "snippet": "Older turns are periodically replaced by a model-written summary. Limitations: details dropped by a summary cannot be recovered.",
+   "keywords": [
+    "agent",
+    "memory",
+    "summaries",
+    "duplicate"
+   ]
+  },
+  {
+   "url": "HTTP://127.0.0.1:8765/articles/vector-memory-overview.html",
+   "title": "Vector stores as long-term agent memory (overview) (mirror)",
+   "snippet": "Past observations are embedded and retrieved by similarity. Limitations: similar but wrong memories are retrieved.",
+   "keywords": [
+    "agent",
+    "vector",
+    "memory",
+    "duplicate"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/old/durable-execution",
+   "title": "Durable execution for agents (moved)",
+   "snippet": "Workflow engines persist every agent step; this page has moved.",
+   "keywords": [
+    "agent",
+    "state",
+    "durable",
+    "execution",
+    "workflow",
+    "checkpoint"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/loop/a",
+   "title": "Agent state FAQ (mirror loop)",
+   "snippet": "Frequently asked questions about agent state storage.",
+   "keywords": [
+    "agent",
+    "state",
+    "storage",
+    "faq"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/agent-state-in-the-cloud.html",
+   "title": "Agent state in the cloud (unavailable)",
+   "snippet": "Comparing managed state stores for LLM agents.",
+   "keywords": [
+    "agent",
+    "state",
+    "storage",
+    "cloud",
+    "comparison"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/removed-post.html",
+   "title": "Why agents forget (removed)",
+   "snippet": "Memory loss in long-running LLM agents.",
+   "keywords": [
+    "agent",
+    "memory",
+    "forget",
+    "limitations"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/flaky-crdt-notes.html",
+   "title": "CRDT notes for multi-agent state (flaky host)",
+   "snippet": "Conflict-free replicated state for agent teams.",
+   "keywords": [
+    "agent",
+    "state",
+    "crdt",
+    "multi",
+    "shared"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/full-benchmark-dump.html",
+   "title": "Full benchmark dump: agent memory stores (6 MB)",
+   "snippet": "Raw benchmark tables comparing agent state storage approaches.",
+   "keywords": [
+    "agent",
+    "state",
+    "storage",
+    "benchmark",
+    "comparison",
+    "memory"
+   ]
+  },
+  {
+   "url": "http://127.0.0.1:8765/articles/slow-mirror.html",
+   "title": "Checkpointing agents (slow mirror)",
+   "snippet": "Checkpoint and resume strategies for LLM agents.",
+   "keywords": [
+    "agent",
+    "checkpoint",
+    "resume",
+    "state"
+   ]
+  }
+ ]
+}

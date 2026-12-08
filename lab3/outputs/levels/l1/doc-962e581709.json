@@ -1,0 +1,120 @@
+{
+  "document_id": "doc-962e581709",
+  "path": "data/projects/rag_project_brief.md",
+  "folder": "projects",
+  "title": "Project brief: retrieval-augmented course assistant",
+  "description": "Study notes on a retrieval-augmented course assistant project, covering introduction, architecture, training, inference, evaluation, and exercises.",
+  "summary": "The brief covers core ML/NLP concepts for a RAG course assistant: context window limits, learning-rate warmup, fine-tuning, beam vs greedy decoding, self-attention, agents, held-out evaluation, tokenizers, RAG, transformer blocks, embeddings, and prompt templates, organized into introduction, architecture, training, inference, evaluation, and exercises sections.",
+  "keywords": [
+    "RAG",
+    "retrieval-augmented generation",
+    "transformer",
+    "self-attention",
+    "embeddings",
+    "tokenizers",
+    "fine-tuning",
+    "beam search",
+    "agents",
+    "evaluation",
+    "context window",
+    "prompt templates"
+  ],
+  "content_hash": "sha256:962e581709936248116b0fd09742671efa58882a0b45b929d274b0d7da3ed8d0",
+  "n_lines": 47,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-962e581709#s01",
+      "title": "Title",
+      "start_line": 1,
+      "end_line": 1,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title: Project brief: retrieval-augmented course assistant.",
+      "fragment_ids": [
+        "doc-962e581709#f001"
+      ]
+    },
+    {
+      "section_id": "doc-962e581709#s02",
+      "title": "Introduction",
+      "start_line": 3,
+      "end_line": 12,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Context window limits, learning-rate warmup, fine-tuning, beam vs greedy decoding, self-attention, agents, held-out evaluation, tokenizers, RAG, transformer block, embeddings, prompt templates.",
+      "fragment_ids": [
+        "doc-962e581709#f002"
+      ]
+    },
+    {
+      "section_id": "doc-962e581709#s03",
+      "title": "Architecture",
+      "start_line": 13,
+      "end_line": 19,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Embeddings, self-attention, prompt templates, learning-rate warmup, fine-tuning, tokenizers, held-out evaluation, agents, beam vs greedy decoding, context window.",
+      "fragment_ids": [
+        "doc-962e581709#f003"
+      ]
+    },
+    {
+      "section_id": "doc-962e581709#s04",
+      "title": "Training",
+      "start_line": 20,
+      "end_line": 26,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Agents, transformer block, prompt templates, held-out evaluation, embeddings, tokenizers, beam vs greedy decoding, RAG, fine-tuning, self-attention.",
+      "fragment_ids": [
+        "doc-962e581709#f004"
+      ]
+    },
+    {
+      "section_id": "doc-962e581709#s05",
+      "title": "Inference",
+      "start_line": 27,
+      "end_line": 34,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Held-out evaluation, transformer block, embeddings, learning-rate warmup, RAG, beam vs greedy decoding, tokenizers, fine-tuning, context window, self-attention, prompt templates, agents.",
+      "fragment_ids": [
+        "doc-962e581709#f005"
+      ]
+    },
+    {
+      "section_id": "doc-962e581709#s06",
+      "title": "Evaluation",
+      "start_line": 35,
+      "end_line": 41,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Learning-rate warmup, tokenizers, embeddings, self-attention, agents, held-out evaluation, prompt templates, beam vs greedy decoding, RAG, fine-tuning.",
+      "fragment_ids": [
+        "doc-962e581709#f006"
+      ]
+    },
+    {
+      "section_id": "doc-962e581709#s07",
+      "title": "Exercises",
+      "start_line": 42,
+      "end_line": 47,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Learning-rate warmup, beam vs greedy decoding, tokenizers, RAG, context window, prompt templates, transformer block, embeddings, agents, self-attention.",
+      "fragment_ids": [
+        "doc-962e581709#f007"
+      ]
+    }
+  ],
+  "n_fragments": 7,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 7,
+    "sections_chosen": 7
+  },
+  "built_at": "2026-12-02T15:17:54+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

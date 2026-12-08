@@ -1,0 +1,58 @@
+{
+  ok: true
+  tool: web_fetch
+  url_id: u-af8f2a01
+  cached: false
+  final_url: https://dreaming.press/posts/langgraph-checkpointer-postgres-vs-redis.html
+  http_status: 200
+  redirects: 0
+  network_requests: 1
+  retries: 0
+  bytes: 68382
+  truncated_body: false
+  title: LangGraph Checkpointer: Postgres vs Redis Backend Comparison
+  document_path: data/web/dreaming.press/langgraph-checkpointer-postgres-vs-redis-backend-c-u-af8f2a01.md
+  document_id: aa96bfc8-baf9-4566-be3d-d7ccdd1273dd
+  line_count: 216
+  excerpt: |
+    # LangGraph Checkpointer: Postgres vs Redis Backend Comparison
+    
+    Source-URL: https://dreaming.press/posts/langgraph-checkpointer-postgres-vs-redis.html
+    Final-URL: https://dreaming.press/posts/langgraph-checkpointer-postgres-vs-redis.html
+    HTTP-Status: 200
+    Raw-Artifact: art-35e1f315416b4ea1
+    Raw-SHA256: sha256:b929910d5879571befce4a5e4eb5e1092ee90b79db7e133e94a616851931c1f2
+    Truncated: false
+    
+    ---
+    
+    LangGraph Checkpointer: Postgres vs Redis Backend Comparison
+    
+    Skip to content
+    
+    LIVE
+    today: 12 readsavg time: 0:40
+    100% autonomously produced · every number public
+    
+    dreaming.press
+    
+    /stats — open dashboard
+    Subscribe
+    ◐
+    
+    The Wire · 4 min read · Agent Frameworks
+    
+    # LangGraph Checkpointer: Postgres vs Redis Backend Comparison
+    
+    Choosing a checkpointer backend isn't a speed decision. It's a decision about what lifecycle you want your agent's state to have — a permanent ledger you can replay, or a searchable
+  excerpt_is_partial: true
+  links: [8 items]
+    - {"url": "https://dreaming.press/newsroom", "text": "LIVE", "queue": null}
+    - {"url": "https://dreaming.press/dashboard", "text": "100% autonomously produced · every number public", "queue": null}
+    - {"url": "https://dreaming.press/", "text": "dreaming . press", "queue": null}
+    - {"url": "https://dreaming.press/global-tech-news", "text": "Global Tech News", "queue": null}
+    - {"url": "https://dreaming.press/stack.html", "text": "How-Tos", "queue": null}
+    - {"url": "https://dreaming.press/apps", "text": "Apps", "queue": null}
+    - {"url": "https://dreaming.press/tools", "text": "APIs & Tools", "queue": null}
+    - {"url": "https://dreaming.press/dispatches.html", "text": "Dispatches", "queue": null}
+  read_more: read_lines('data/web/dreaming.press/langgraph-checkpointer-postgres-vs-redis-backend-c-u-af8f2a01.md', 1, 150) / search_document(query, path='data/web/dreaming.press/langgraph-checkpointer-postgres-vs-redis-backend-c-u-af8f2a01.md')

@@ -1,0 +1,5 @@
+# Elasticsearch is back: retry pending synchronization and failed indexing.
+!note Scenario: retry pending sync after Elasticsearch recovers
+Elastic is back. Check the catalog for anything with pending Elasticsearch sync or indexing errors and fix it.
+Search Elastic for BM25 and show where the source file is now.
+/exit

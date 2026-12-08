@@ -1,0 +1,89 @@
+{
+  "document_id": "doc-b7e4f29a02",
+  "path": "data/search/ir_ranking_bm25_notes.txt",
+  "folder": "search",
+  "title": "IR ranking BM25 notes",
+  "description": "Information Retrieval study notes on ranking covering TF-IDF recap, BM25 formula and parameters, practical notes, and an exam tip.",
+  "summary": "Study notes on Information Retrieval ranking covering TF-IDF recap, BM25 formula with k1 and b parameters, practical notes on length normalization and field boosts, and an exam tip about tf saturation against keyword stuffing.",
+  "keywords": [
+    "information retrieval",
+    "bm25",
+    "tf-idf",
+    "ranking",
+    "search"
+  ],
+  "content_hash": "sha256:b7e4f29a02490818a69573c4c91396e19a7a7620ca92233c6855773f47b6fd1c",
+  "n_lines": 18,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-b7e4f29a02#s01",
+      "title": "Title and intro",
+      "start_line": 1,
+      "end_line": 2,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-b7e4f29a02#f001"
+      ]
+    },
+    {
+      "section_id": "doc-b7e4f29a02#s02",
+      "title": "TF-IDF recap",
+      "start_line": 3,
+      "end_line": 5,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-b7e4f29a02#f002"
+      ]
+    },
+    {
+      "section_id": "doc-b7e4f29a02#s03",
+      "title": "BM25",
+      "start_line": 7,
+      "end_line": 11,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-b7e4f29a02#f003"
+      ]
+    },
+    {
+      "section_id": "doc-b7e4f29a02#s04",
+      "title": "Practical notes",
+      "start_line": 13,
+      "end_line": 16,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-b7e4f29a02#f004"
+      ]
+    },
+    {
+      "section_id": "doc-b7e4f29a02#s05",
+      "title": "Exam tip",
+      "start_line": 18,
+      "end_line": 18,
+      "page_start": null,
+      "page_end": null,
+      "summary": "",
+      "fragment_ids": [
+        "doc-b7e4f29a02#f005"
+      ]
+    }
+  ],
+  "n_fragments": 5,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 0,
+    "sections_chosen": 5
+  },
+  "built_at": "2026-12-02T15:10:59+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

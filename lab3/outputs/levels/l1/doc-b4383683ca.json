@@ -1,0 +1,116 @@
+{
+  "document_id": "doc-b4383683ca",
+  "path": "data/ml/agent_tool_use_lecture.md",
+  "folder": "ml",
+  "title": "Lecture: agents and tool use",
+  "description": "Study notes on agents and tool use, covering prompt templates, self-attention, tokenizers, RAG, beam search, fine-tuning, context windows, and evaluation.",
+  "summary": "This document is a set of study notes on agents and tool use. It covers foundational concepts like prompt templates, self-attention, tokenizers, retrieval-augmented generation, beam search, fine-tuning, context windows, and evaluation. It then explains agent architecture, training approaches, inference patterns, evaluation methods, and includes practical exercises.",
+  "keywords": [
+    "agents",
+    "tool use",
+    "RAG",
+    "fine-tuning",
+    "transformer",
+    "beam search",
+    "context window",
+    "evaluation"
+  ],
+  "content_hash": "sha256:b4383683ca58b290d600ef1447956d5556102a48498f335ed9fc61684ad02b4a",
+  "n_lines": 42,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-b4383683ca#s01",
+      "title": "Title and overview",
+      "start_line": 1,
+      "end_line": 4,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title and brief description of the lecture topic.",
+      "fragment_ids": [
+        "doc-b4383683ca#f001"
+      ]
+    },
+    {
+      "section_id": "doc-b4383683ca#s02",
+      "title": "Introduction",
+      "start_line": 5,
+      "end_line": 10,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Foundational concepts: prompt templates, self-attention, tokenizers, RAG, beam search, learning-rate warmup, context window, and evaluation.",
+      "fragment_ids": [
+        "doc-b4383683ca#f002"
+      ]
+    },
+    {
+      "section_id": "doc-b4383683ca#s03",
+      "title": "Architecture",
+      "start_line": 11,
+      "end_line": 16,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Agent architecture: context window, tokenizers, beam search, fine-tuning, RAG, transformer blocks, and embeddings.",
+      "fragment_ids": [
+        "doc-b4383683ca#f003"
+      ]
+    },
+    {
+      "section_id": "doc-b4383683ca#s04",
+      "title": "Training",
+      "start_line": 17,
+      "end_line": 24,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Training approaches: learning-rate warmup, agent reasoning loops, self-attention, fine-tuning, prompt templates, tokenizers, context window, RAG, embeddings, transformer blocks, beam search, and evaluation.",
+      "fragment_ids": [
+        "doc-b4383683ca#f004"
+      ]
+    },
+    {
+      "section_id": "doc-b4383683ca#s05",
+      "title": "Inference",
+      "start_line": 25,
+      "end_line": 31,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Inference patterns: self-attention, transformer blocks, RAG, fine-tuning, agent reasoning, context window, embeddings, beam search, learning-rate warmup, and evaluation.",
+      "fragment_ids": [
+        "doc-b4383683ca#f005"
+      ]
+    },
+    {
+      "section_id": "doc-b4383683ca#s06",
+      "title": "Evaluation",
+      "start_line": 32,
+      "end_line": 38,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Evaluation methods: RAG, prompt templates, beam search, embeddings, agent reasoning, evaluation splits, fine-tuning, learning-rate warmup, tokenizers, and transformer blocks.",
+      "fragment_ids": [
+        "doc-b4383683ca#f006"
+      ]
+    },
+    {
+      "section_id": "doc-b4383683ca#s07",
+      "title": "Exercises",
+      "start_line": 39,
+      "end_line": 42,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Practical exercises covering RAG, evaluation, prompt templates, learning-rate warmup, transformer blocks, and tokenizers.",
+      "fragment_ids": [
+        "doc-b4383683ca#f007"
+      ]
+    }
+  ],
+  "n_fragments": 7,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 7,
+    "sections_chosen": 7
+  },
+  "built_at": "2026-12-02T15:06:53+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

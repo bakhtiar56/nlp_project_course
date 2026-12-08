@@ -1,0 +1,57 @@
+LSM TUNING GUIDE
+
+These notes describe the engine and how it stores data on disk.
+
+Overview:
+The engine keeps recent writes in an in-memory table and flushes it to an immutable sorted file when it reaches 32 MB. Range scans merge iterators from the memory table and from every level that overlaps the requested key range.
+Page caches hold hot blocks; a miss costs one random read on the data device. Checksums are stored per block and verified on every read from disk.
+The engine exposes counters for stalled writes, pending compaction bytes and cache hit ratio. Background compaction merges overlapping files, discards shadowed versions and drops tombstones older than the grace period.
+Read amplification grows with the number of levels a lookup has to consult before it finds the newest version. Write amplification measures how many times a byte is rewritten between the first flush and the last level.
+
+Write path:
+Background compaction merges overlapping files, discards shadowed versions and drops tombstones older than the grace period. Page caches hold hot blocks; a miss costs one random read on the data device.
+Checksums are stored per block and verified on every read from disk. The write path appends every mutation to the log before it is applied to the memory table.
+The engine exposes counters for stalled writes, pending compaction bytes and cache hit ratio. The engine keeps recent writes in an in-memory table and flushes it to an immutable sorted file when it reaches 64 MB.
+Each sorted file carries a sparse index and a bloom filter so that point lookups rarely touch more than one file. Bulk loading bypasses the memory table and writes pre-sorted files directly into the last level.
+Read amplification grows with the number of levels a lookup has to consult before it finds the newest version. A B-tree node is split when it overflows, and the parent receives a new separator key.
+
+Read path:
+Operators tune the level size multiplier; the default of 12 trades read cost against compaction work. The engine exposes counters for stalled writes, pending compaction bytes and cache hit ratio.
+Bulk loading bypasses the memory table and writes pre-sorted files directly into the last level. Copy-on-write trees never update a page in place, which makes snapshots cheap but increases fragmentation.
+The manifest file lists the live sorted files; it is rewritten atomically after each compaction. Read amplification grows with the number of levels a lookup has to consult before it finds the newest version.
+Checksums are stored per block and verified on every read from disk. A B-tree node is split when it overflows, and the parent receives a new separator key.
+
+Compaction:
+Page caches hold hot blocks; a miss costs one random read on the data device. Bulk loading bypasses the memory table and writes pre-sorted files directly into the last level.
+Deletes are written as tombstones, so a deleted key still occupies space until compaction removes it. Checksums are stored per block and verified on every read from disk.
+Write amplification measures how many times a byte is rewritten between the first flush and the last level. Range scans merge iterators from the memory table and from every level that overlaps the requested key range.
+The write path appends every mutation to the log before it is applied to the memory table. The engine keeps recent writes in an in-memory table and flushes it to an immutable sorted file when it reaches 16 MB.
+The manifest file lists the live sorted files; it is rewritten atomically after each compaction. Operators tune the level size multiplier; the default of 8 trades read cost against compaction work.
+
+Configuration:
+Page caches hold hot blocks; a miss costs one random read on the data device. Deletes are written as tombstones, so a deleted key still occupies space until compaction removes it.
+Bulk loading bypasses the memory table and writes pre-sorted files directly into the last level. The engine exposes counters for stalled writes, pending compaction bytes and cache hit ratio.
+Write amplification measures how many times a byte is rewritten between the first flush and the last level. Copy-on-write trees never update a page in place, which makes snapshots cheap but increases fragmentation.
+Each sorted file carries a sparse index and a bloom filter so that point lookups rarely touch more than one file. The write path appends every mutation to the log before it is applied to the memory table.
+Known limitation (LIM-06): raising the memtable size beyond 256 MB lengthens recovery because the whole log must be replayed.
+
+Monitoring:
+Checksums are stored per block and verified on every read from disk. Copy-on-write trees never update a page in place, which makes snapshots cheap but increases fragmentation.
+Write amplification measures how many times a byte is rewritten between the first flush and the last level. Page caches hold hot blocks; a miss costs one random read on the data device.
+A B-tree node is split when it overflows, and the parent receives a new separator key. The manifest file lists the live sorted files; it is rewritten atomically after each compaction.
+The write path appends every mutation to the log before it is applied to the memory table. Background compaction merges overlapping files, discards shadowed versions and drops tombstones older than the grace period.
+The engine exposes counters for stalled writes, pending compaction bytes and cache hit ratio. Read amplification grows with the number of levels a lookup has to consult before it finds the newest version.
+Known limitation (LIM-07): write stalls are reported only after 5 seconds, so short stalls are invisible in the dashboard.
+
+Failure handling:
+Deletes are written as tombstones, so a deleted key still occupies space until compaction removes it. Copy-on-write trees never update a page in place, which makes snapshots cheap but increases fragmentation.
+A B-tree node is split when it overflows, and the parent receives a new separator key. Operators tune the level size multiplier; the default of 8 trades read cost against compaction work.
+Page caches hold hot blocks; a miss costs one random read on the data device. The engine keeps recent writes in an in-memory table and flushes it to an immutable sorted file when it reaches 64 MB.
+Range scans merge iterators from the memory table and from every level that overlaps the requested key range. The write path appends every mutation to the log before it is applied to the memory table.
+
+Operational notes:
+Page caches hold hot blocks; a miss costs one random read on the data device. Read amplification grows with the number of levels a lookup has to consult before it finds the newest version.
+The manifest file lists the live sorted files; it is rewritten atomically after each compaction. The engine keeps recent writes in an in-memory table and flushes it to an immutable sorted file when it reaches 32 MB.
+Background compaction merges overlapping files, discards shadowed versions and drops tombstones older than the grace period. Bulk loading bypasses the memory table and writes pre-sorted files directly into the last level.
+The write path appends every mutation to the log before it is applied to the memory table. Each sorted file carries a sparse index and a bloom filter so that point lookups rarely touch more than one file.
+Write amplification measures how many times a byte is rewritten between the first flush and the last level. The engine exposes counters for stalled writes, pending compaction bytes and cache hit ratio.

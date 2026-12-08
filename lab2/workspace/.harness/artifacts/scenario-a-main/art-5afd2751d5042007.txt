@@ -1,0 +1,54 @@
+{
+  ok: true
+  tool: read_artifact
+  artifact_id: art-cf077c9cc946b451
+  total_lines: 73
+  start_line: 28
+  end_line: 71
+  text: |
+    28|     - {"line": 2396, "page": 140, "heading": "5.16 Dense retrieval — domain adaptation with synthetic queries"}
+    29|     - {"line": 2411, "page": 141, "heading": "5.17 Dense retrieval — domain adaptation with synthetic queries"}
+    30|     - {"line": 2432, "page": 142, "heading": "5.18 Dense retrieval — late interaction with token-level vectors"}
+    31|     - {"line": 2449, "page": 143, "heading": "5.19 Dense retrieval — late interaction with token-level vectors"}
+    32|     - {"line": 2466, "page": 144, "heading": "5.20 Dense retrieval — domain adaptation with synthetic queries"}
+    33|     - {"line": 2485, "page": 145, "heading": "5.21 Dense retrieval — late interaction with token-level vectors"}
+    34|     - {"line": 2502, "page": 146, "heading": "5.22 Dense retrieval — contrastive training with in-batch negatives"}
+    35|     - {"line": 2521, "page": 147, "heading": "5.23 Dense retrieval — contrastive training with in-batch negatives"}
+    36|     - {"line": 2540, "page": 148, "heading": "5.24 Dense retrieval — domain adaptation with synthetic queries"}
+    37|     - {"line": 2559, "page": 149, "heading": "5.25 Dense retrieval — hard-negative mining from BM25 results"}
+    38|     - {"line": 2578, "page": 150, "heading": "5.26 Dense retrieval — hard-negative mining from BM25 results"}
+    39|     - {"line": 2597, "page": 151, "heading": "5.27 Dense retrieval — domain adaptation with synthetic queries"}
+    40|     - {"line": 2612, "page": 152, "heading": "5.28 Dense retrieval — domain adaptation with synthetic queries"}
+    41|     - {"line": 2629, "page": 153, "heading": "5.29 Dense retrieval — contrastive training with in-batch negatives"}
+    42|     - {"line": 2644, "page": 154, "heading": "5.30 Dense retrieval — late interaction with token-level vectors"}
+    43|     - {"line": 2661, "page": 155, "heading": "5.31 Dense retrieval — hard-negative mining from BM25 results"}
+    44|     - {"line": 2677, "page": 156, "heading": "Chapter 6: Approximate nearest neighbour search"}
+    45|     - {"line": 2679, "page": 156, "heading": "6.1 Approximate nearest neighbour search — product quantization of vectors"}
+    46|     - {"line": 2696, "page": 157, "heading": "6.2 Approximate nearest neighbour search — product quantization of vectors"}
+    47|     - {"line": 2713, "page": 158, "heading": "6.3 Approximate nearest neighbour search — HNSW graphs with tunable M and ef_search"}
+    48|     - {"line": 2730, "page": 159, "heading": "6.4 Approximate nearest neighbour search — product quantization of vectors"}
+    49|     - {"line": 2745, "page": 160, "heading": "6.5 Approximate nearest neighbour search — HNSW graphs with tunable M and ef_search"}
+    50|     - {"line": 2762, "page": 161, "heading": "6.6 Approximate nearest neighbour search — DiskANN-style graphs on SSD"}
+    51|     - {"line": 2781, "page": 162, "heading": "6.7 Approximate nearest neighbour search — DiskANN-style graphs on SSD"}
+    52|     - {"line": 2798, "page": 163, "heading": "6.8 Approximate nearest neighbour search — HNSW graphs with tunable M and ef_search"}
+    53|     - {"line": 2815, "page": 164, "heading": "6.9 Approximate nearest neighbour search — HNSW graphs with tunable M and ef_search"}
+    54|     - {"line": 2830, "page": 165, "heading": "6.10 Approximate nearest neighbour search — HNSW graphs with tunable M and ef_search"}
+    55|     - {"line": 2849, "page": 166, "heading": "6.11 Approximate nearest neighbour search — DiskANN-style graphs on SSD"}
+    56|     - {"line": 2866, "page": 167, "heading": "6.12 Approximate nearest neighbour search — DiskANN-style graphs on SSD"}
+    57|     - {"line": 2883, "page": 168, "heading": "6.13 Approximate nearest neighbour search — HNSW graphs with tunable M and ef_search"}
+    58|     - {"line": 2900, "page": 169, "heading": "6.14 Approximate nearest neighbour search — IVF partitioning with probe counts"}
+    59|     - {"line": 2915, "page": 170, "heading": "6.15 Approximate nearest neighbour search — HNSW graphs with tunable M and ef_search"}
+    60|     - {"line": 2932, "page": 171, "heading": "6.16 Approximate nearest neighbour search — product quantization of vectors"}
+    61|     - {"line": 2949, "page": 172, "heading": "6.17 Approximate nearest neighbour search — IVF partitioning with probe counts"}
+    62|     - {"line": 2964, "page": 173, "heading": "6.18 Approximate nearest neighbour search — DiskANN-style graphs on SSD"}
+    63|     - {"line": 2983, "page": 174, "heading": "6.19 Approximate nearest neighbour search — IVF partitioning with probe counts"}
+    64|     - {"line": 2998, "page": 175, "heading": "6.20 Approximate nearest neighbour search — DiskANN-style graphs on SSD"}
+    65|     - {"line": 3015, "page": 176, "heading": "6.21 Approximate nearest neighbour search — IVF partitioning with probe counts"}
+    66|     - {"line": 3032, "page": 177, "heading": "6.22 Approximate nearest neighbour search — product quantization of vectors"}
+    67|     - {"line": 3049, "page": 178, "heading": "6.23 Approximate nearest neighbour search — IVF partitioning with probe counts"}
+    68|     - {"line": 3068, "page": 179, "heading": "6.24 Approximate nearest neighbour search — product quantization of vectors"}
+    69|     - {"line": 3087, "page": 180, "heading": "6.25 Approximate nearest neighbour search — IVF partitioning with probe counts"}
+    70|     - {"line": 3102, "page": 181, "heading": "6.26 Approximate nearest neighbour search — HNSW graphs with tunable M and ef_search"}
+    71|     - {"line": 3119, "page": 182, "heading": "6.27 Approximate nearest neighbour search — HNSW graphs with tunable M and ef_search"}
+  more: true
+  cut_at_budget: true

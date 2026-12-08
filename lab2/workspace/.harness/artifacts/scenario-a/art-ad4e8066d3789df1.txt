@@ -1,0 +1,110 @@
+{
+  ok: true
+  tool: search_document
+  query: KEY FACT K1
+  scope: data/search
+  total_hits: 234
+  offset: 0
+  hits: [20 items]
+    - {"path": "data/search/ir_ranking_bm25_notes.txt", "document_id": "92d09a57-8d66-4e53-ae62-429f334efc20", "page": null, "line": 9, "snippet": "score(D, Q) = sum over query terms of idf(q) * tf * (k1 + 1) / (tf + k1 * (1 - b + b * |D| / avgdl))"}
+    - {"path": "data/search/ir_ranking_bm25_notes.txt", "document_id": "92d09a57-8d66-4e53-ae62-429f334efc20", "page": null, "line": 10, "snippet": "- k1 (about 1.2) controls term-frequency saturation"}
+    - {"path": "data/search/ir_ranking_bm25_notes.txt", "document_id": "92d09a57-8d66-4e53-ae62-429f334efc20", "page": null, "line": 18, "snippet": "Exam tip: be able to explain why tf saturation is useful against keyword stuffing."}
+    - {"path": "data/search/lecture03_inverted_index.md", "document_id": "2cc1e679-9b96-47ae-864f-9023d580d25b", "page": null, "line": 23, "snippet": "## Key takeaway"}
+    - {"path": "data/search/retrieval_claims_memo.md", "document_id": "04467d63-fc16-4c06-90f0-13fd6da5c6e1", "page": 2, "line": 37, "snippet": "> KEY FACT K7: The replication used 7 test collections and 1,850 judged queries in total."}
+    [5]:
+      path: data/search/retrieval_claims_memo.md
+      document_id: 04467d63-fc16-4c06-90f0-13fd6da5c6e1
+      page: 4
+      line: 71
+      snippet: Experiment E-1004-46 measured memory per entry on Quill-Support. The baseline reached 0.432 and the variant using semantic caches keyed by embedding similarity reached 0.501 (+0.069), averaged over 5 runs with 1000 judged queries. The autho
+    [6]:
+      path: data/search/retrieval_claims_memo.md
+      document_id: 04467d63-fc16-4c06-90f0-13fd6da5c6e1
+      page: 4
+      line: 75
+      snippet: Approach in practice: posting-list caches for frequent terms is enabled by default for new indexes, while result caches keyed by normalized query remains opt-in because its benefit on Lumen-40M was limited to long queries.
+    [7]:
+      path: data/search/retrieval_claims_memo.md
+      document_id: 04467d63-fc16-4c06-90f0-13fd6da5c6e1
+      page: 8
+      line: 147
+      snippet: Experiment E-1008-57 measured staleness window on Orchid-QA. The baseline reached 0.906 and the variant using semantic caches keyed by embedding similarity reached 1.003 (+0.097), averaged over 7 runs with 1000 judged queries. The authors n
+    [8]:
+      path: data/search/retrieval_claims_memo.md
+      document_id: 04467d63-fc16-4c06-90f0-13fd6da5c6e1
+      page: 12
+      line: 221
+      snippet: Experiment E-1012-13 measured hit rate on Quill-Support. The baseline reached 0.49 and the variant using semantic caches keyed by embedding similarity reached 0.451 (-0.039), averaged over 7 runs with 200 judged queries. The authors note th
+    [9]:
+      path: data/search/retrieval_claims_memo.md
+      document_id: 04467d63-fc16-4c06-90f0-13fd6da5c6e1
+      page: 12
+      line: 223
+      snippet: Experiment E-1012-83 measured memory per entry on Quill-Support. The baseline reached 0.414 and the variant using result caches keyed by normalized query reached 0.461 (+0.047), averaged over 7 runs with 1000 judged queries. The authors not
+    [10]:
+      path: data/search/retrieval_claims_memo.md
+      document_id: 04467d63-fc16-4c06-90f0-13fd6da5c6e1
+      page: 12
+      line: 227
+      snippet: Approach in practice: result caches keyed by normalized query is enabled by default for new indexes, while posting-list caches for frequent terms remains opt-in because its benefit on Lumen-40M was limited to long queries.
+    [11]:
+      path: data/search/retrieval_claims_memo.md
+      document_id: 04467d63-fc16-4c06-90f0-13fd6da5c6e1
+      page: 14
+      line: 257
+      snippet: Limitation: Expansion inflates the index by a factor of two to four. Operators reported this in incident review IR-689 and the mitigation adopted was to schedule periodic rebuilds.
+    [12]:
+      path: data/search/retrieval_claims_memo.md
+      document_id: 04467d63-fc16-4c06-90f0-13fd6da5c6e1
+      page: 16
+      line: 287
+      snippet: Experiment E-1016-74 measured staleness window on Basalt-Web. The baseline reached 0.749 and the variant using result caches keyed by normalized query reached 0.816 (+0.067), averaged over 5 runs with 500 judged queries. The authors note th
+    [13]:
+      path: data/search/retrieval_claims_memo.md
+      document_id: 04467d63-fc16-4c06-90f0-13fd6da5c6e1
+      page: 16
+      line: 293
+      snippet: Limitation: Cache stampedes on popular expiring keys. Operators reported this in incident review IR-626 and the mitigation adopted was to cap the configuration.
+    [14]:
+      path: data/search/retrieval_claims_memo.md
+      document_id: 04467d63-fc16-4c06-90f0-13fd6da5c6e1
+      page: 20
+      line: 361
+      snippet: Experiment E-1020-84 measured memory per entry on Basalt-Web. The baseline reached 0.779 and the variant using semantic caches keyed by embedding similarity reached 0.854 (+0.075), averaged over 3 runs with 200 judged queries. The authors n
+    [15]:
+      path: data/search/retrieval_claims_memo.md
+      document_id: 04467d63-fc16-4c06-90f0-13fd6da5c6e1
+      page: 20
+      line: 363
+      snippet: Experiment E-1020-13 measured memory per entry on Basalt-Web. The baseline reached 0.433 and the variant using semantic caches keyed by embedding similarity reached 0.383 (-0.05), averaged over 7 runs with 500 judged queries. The authors no
+    [16]:
+      path: data/search/retrieval_claims_memo.md
+      document_id: 04467d63-fc16-4c06-90f0-13fd6da5c6e1
+      page: 20
+      line: 365
+      snippet: Limitation: Cache stampedes on popular expiring keys. Operators reported this in incident review IR-686 and the mitigation adopted was to cap the configuration.
+    [17]:
+      path: data/search/retrieval_claims_memo.md
+      document_id: 04467d63-fc16-4c06-90f0-13fd6da5c6e1
+      page: 24
+      line: 427
+      snippet: This section examines how the result cache handles semantic caches keyed by embedding similarity. In the Marten deployment the team documented the approach in design note DN-1024-1, which describes the trade-off between hit rate and stalene
+    [18]:
+      path: data/search/retrieval_claims_memo.md
+      document_id: 04467d63-fc16-4c06-90f0-13fd6da5c6e1
+      page: 24
+      line: 429
+      snippet: Experiment E-1024-33 measured staleness window on Quill-Support. The baseline reached 0.562 and the variant using result caches keyed by normalized query reached 0.597 (+0.035), averaged over 3 runs with 1000 judged queries. The authors not
+    [19]:
+      path: data/search/retrieval_claims_memo.md
+      document_id: 04467d63-fc16-4c06-90f0-13fd6da5c6e1
+      page: 24
+      line: 431
+      snippet: Experiment E-1024-47 measured hit rate on Quill-Support. The baseline reached 0.795 and the variant using result caches keyed by normalized query reached 0.897 (+0.102), averaged over 7 runs with 200 judged queries. The authors note that th
+  more: 214
+  hits_per_document:
+    data/search/ir_ranking_bm25_notes.txt: 3
+    data/search/lecture03_inverted_index.md: 1
+    data/search/retrieval_claims_memo.md: 38
+    data/search/search_systems_handbook.md: 191
+    data/search/vendor_benchmark_notes.md: 1

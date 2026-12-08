@@ -1,0 +1,603 @@
+{
+  "status": "completed",
+  "assignment": "Investigate all checkpoint approaches described in this corpus. For each approach, identify: (1) the checkpoint method or framework name, (2) how it works (coordinated vs uncoordinated, incremental vs full, storage backend, frequency), (3) its stated limitations or known issues, and (4) any error codes or failure modes associated with it. Compare the approaches and their limitations. Cite all evidence with document_id, fragment_id, and line numbers. Focus on documents in the data/checkpointing/ folder and any other documents mentioning checkpoints, snapshots, Tern, Marlin, Kestrel KV, Chandy-Lamport, distributed snapshots, or stream checkpoint comparison.",
+  "answer": "# Checkpoint Approaches in the Corpus\n\nThis investigation covers 8 documents mentioning checkpoints, snapshots, Tern, Marlin KV, Chandy-Lamport, distributed snapshots, and stream checkpoint comparison. Below is a comparison of each approach, its mechanics, limitations, and associated error codes/failure modes.\n\n---\n\n## 1. Stream Checkpoint Comparison (`data/checkpointing/stream_checkpoint_comparison.txt`)\n\n**Method/framework name:** Stream checkpoint comparison (generic framework comparison document)\n\n**How it works:**\n- **Coordinated vs uncoordinated:** Coordinated checkpoints pause all workers at a barrier; uncoordinated ones risk inconsistent cuts [E018, L48-48]\n- **Incremental vs full:** Incremental checkpoints store only the delta since the previous snapshot [E039, L21-21]\n- **Storage backend:** SQLite default; networked database for multiple hosts [E029, L18-18]\n- **Frequency:** Writes a checkpoint after every completed step, keyed by thread identifier [E040, L22-22]\n- **Retention:** Contradictory values across fragments: last 8 per thread [E009, L17-17], last 16 per thread [E017, L28-28], last 4 per thread [E027, L25-25]\n- **Recovery:** Atomic writes, idempotent side effects, recovery compares stored step number with work queue [E028, L15-16]; restore replays message history and reattaches pending tool calls [E009, L14-18]\n- **External requests:** Durable queues remember sent external requests [E027, L25-25]\n\n**Limitations / known issues:** None explicitly stated beyond the general uncoordinated-cut risk.\n\n**Error codes / failure modes:** None found.\n\n---\n\n## 2. Tern Snapshot Library (`data/checkpointing/tern_snapshot_library.md`)\n\n**Method/framework name:** Tern snapshot library\n\n**How it works:**\n- **Coordinated vs uncoordinated:** Coordinated checkpoints pause all workers at a barrier; uncoordinated risk inconsistent cuts; schema version recorded for migration [E019, L29-29]\n- **Incremental vs full:** Incremental checkpoints store delta only [E010, L19-20]\n- **Storage backend:** SQLite default; networked DB for multiple hosts [E010, L19-20]\n- **Frequency:** Writes checkpoint after every completed step keyed by thread ID [E010, L19-20]\n- **Retention:** Last 64 checkpoints per thread [E042, L6-6]\n- **State capture:** Checkpoint captures enough state to restart without repeating completed work [E042, L6-6]\n\n**Limitations / known issues:** Snapshots only at step boundaries; partial step lost on mid-step crash [E030, L26-26]\n\n**Error codes / failure modes:** None found.\n\n---\n\n## 3. Chandy-Lamport Distributed Snapshots (`data/checkpointing/distributed_snapshots_chandy_lamport.md`)\n\n**Method/framework name:** Chandy-Lamport distributed snapshots\n\n**How it works:**\n- **Coordinated vs uncoordinated:** Markers sent on every channel guarantee a consistent cut without stopping the system [E020, L32-32] — this is an uncoordinated approach that avoids global barriers\n- **Incremental vs full:** Incremental checkpoints store delta only [E011, L23-23]\n- **Storage backend:** SQLite default; networked database for multiple hosts [E044, L13-13]\n- **Frequency:** Writes a checkpoint after every completed step, keyed by thread identifier [E045, L14-14]\n- **Retention:** Contradictory values: last 32 per thread [E011, L23-23], last 8 per thread [E021, L38-38]\n- **State capture:** Checkpoints capture enough state to restart without repeating completed work [E011, L23-23]\n\n**Limitations / known issues:** None explicitly stated.\n\n**Error codes / failure modes:** None found.\n\n---\n\n## 4. Agent Checkpointing Lecture (`data/checkpointing/agent_checkpointing_lecture.md`)\n\n**Method/framework name:** Agent checkpointing (lecture material)\n\n**How it works:**\n- **Retention:** Contradictory values: last 4 per thread [E015, L20-20], last 64 per thread [E022, L36-36]\n\n**Limitations / known issues:** None explicitly stated.\n\n**Error codes / failure modes:** None found.\n\n---\n\n## 5. Checkpoint Troubleshooting Guide (`data/checkpointing/checkpoint_troubleshooting.md`)\n\n**Method/framework name:** Generic checkpoint troubleshooting\n\n**How it works:**\n- **Coordinated vs uncoordinated:** Coordinated checkpoints pause all workers at a barrier; uncoordinated risk inconsistent cuts [E012, L21-21; E023, L32-32]\n- **External requests:** Durable queues remember sent external requests [E012, L21-21]\n\n**Limitations / known issues:** Uncoordinated checkpoints risk inconsistent cuts.\n\n**Error codes / failure modes:** None found.\n\n---\n\n## 6. Checkpoint Postmortem Nov 2026 (`data/checkpointing/checkpoint_postmortem_2026-11.md`)\n\n**Method/framework name:** Postmortem analysis (framework not named)\n\n**How it works:**\n- **Storage backend:** SQLite default; networked DB for multiple hosts [E013, L22-23]\n- **Retention:** Contradictory values: last 4 per thread [E013, L22-23], last 32 per thread [E024, L34-34]\n\n**Limitations / known issues:** None explicitly stated.\n\n**Error codes / failure modes:** None found.\n\n---\n\n## 7. Project Heron Overview (`data/projects/project_heron_overview.md`)\n\n**Method/framework name:** Project Heron\n\n**How it works:**\n- **Retention:** Contradictory values: last 16 per thread [E016, L23-23], last 4 per thread [E025, L36-36]\n\n**Limitations / known issues:** None explicitly stated.\n\n**Error codes / failure modes:** None found.\n\n---\n\n## 8. Marlin Log Store (`data/storage/marlin_log_store.md`)\n\n**Method/framework name:** Marlin Log Store\n\n**How it works:**\n- **Snapshot mechanism:** Copy-on-write trees never update a page in place, which makes snapshots cheap but increases fragmentation [E046, L34-34]\n\n**Limitations / known issues:** Copy-on-write increases fragmentation [E046, L34-34]\n\n**Error codes / failure modes:** Known limitation **LIM-04**: segment files larger than 2 GiB are rejected on 32-bit builds [E026, L61-61]\n\n---\n\n## Comparison Summary\n\n| Approach | Coordinated? | Incremental? | Storage | Frequency | Retention | Key Limitation | Error Codes |\n|---|---|---|---|---|---|---|---|\n| Stream checkpoint comparison | Both | Yes (delta only) | SQLite default, networked DB | After every completed step, keyed by thread ID | 4 / 8 / 16 (contradictory) | Uncoordinated cuts risk inconsistency | None |\n| Tern snapshot library | Both | Yes (delta only) | SQLite default, networked DB | After every completed step, keyed by thread ID | 64 | Snapshots only at step boundaries; partial step lost on mid-step crash | None |\n| Chandy-Lamport distributed snapshots | Uncoordinated (markers guarantee consistent cut without stopping) | Yes (delta only) | SQLite default, networked DB | After every completed step, keyed by thread ID | 8 / 32 (contradictory) | None stated | None |\n| Agent checkpointing lecture | Not specified | Not specified | Not specified | Not specified | 4 / 64 (contradictory) | None stated | None |\n| Checkpoint troubleshooting guide | Both | Not specified | Not specified | Not specified | Not specified | Uncoordinated cuts risk inconsistency | None |\n| Checkpoint postmortem Nov 2026 | Not specified | Not specified | SQLite default, networked DB | Not specified | 4 / 32 (contradictory) | None stated | None |\n| Project Heron overview | Not specified | Not specified | Not specified | Not specified | 4 / 16 (contradictory) | None stated | None |\n| Marlin Log Store | Not specified | Not specified | Copy-on-write trees | Not specified | Not specified | Copy-on-write increases fragmentation | LIM-04 (>2 GiB segments rejected on 32-bit) |\n\n## Key Cross-Cutting Observations\n\n1. **Retention contradictions:** Multiple documents report conflicting retention counts (e.g., stream checkpoint comparison says 4, 8, and 16 across different fragments; Chandy-Lamport says 8 and 32; agent checkpointing says 4 and 64; postmortem says 4 and 32; Project Heron says 4 and 16). These appear to be internal inconsistencies in the corpus rather than different configurations.\n\n2. **Common patterns:** Most approaches share: SQLite default storage with networked DB option, write-after-every-completed-step keyed by thread ID, incremental/delta checkpoints, atomic writes, idempotent side effects, and recovery that compares step number with work queue.\n\n3. **Coordinated vs uncoordinated:** Coordinated checkpoints (global barrier) are simpler but pause all workers; uncoordinated approaches (Chandy-Lamport markers) avoid stopping but risk inconsistent cuts without marker protocols.\n\n4. **Only one error code found:** LIM-04 for Marlin Log Store (segment files >2 GiB rejected on 32-bit builds). No other error codes or failure modes are documented in the corpus.\n\n5. **Only one explicit limitation:** Tern snapshot library's \"snapshots only at step boundaries; partial step lost on mid-step crash\" and Marlin's fragmentation from copy-on-write.\n\n## Open Questions\n\n- The retention-count contradictions across fragments within the same document are unresolved; the corpus does not explain which value is authoritative.\n- No fsync cadence or write-ahead log details are mentioned for any approach.\n- No error codes exist for any approach except Marlin's LIM-04.\n- The relationship between Project Heron and the other checkpoint frameworks is not described.",
+  "conclusions": [
+    {
+      "statement": "Eight documents describe checkpoint approaches: stream checkpoint comparison, Tern snapshot library, Chandy-Lamport distributed snapshots, agent checkpointing lecture, checkpoint troubleshooting guide, checkpoint postmortem Nov 2026, Project Heron overview, and Marlin Log Store.",
+      "evidence_ids": [
+        "E001",
+        "E002",
+        "E003",
+        "E004",
+        "E005",
+        "E006",
+        "E007",
+        "E008"
+      ]
+    },
+    {
+      "statement": "Most approaches use SQLite as default storage with networked DB for multiple hosts, write checkpoints after every completed step keyed by thread ID, use incremental/delta checkpoints, and employ atomic writes with idempotent side effects.",
+      "evidence_ids": [
+        "E029",
+        "E040",
+        "E010",
+        "E044",
+        "E045",
+        "E028"
+      ]
+    },
+    {
+      "statement": "Coordinated checkpoints pause all workers at a barrier; uncoordinated checkpoints risk inconsistent cuts. Chandy-Lamport uses channel markers to guarantee a consistent cut without stopping the system.",
+      "evidence_ids": [
+        "E018",
+        "E019",
+        "E020",
+        "E012",
+        "E023"
+      ]
+    },
+    {
+      "statement": "Tern snapshot library has an explicit limitation: snapshots only at step boundaries; partial step lost on mid-step crash.",
+      "evidence_ids": [
+        "E030"
+      ]
+    },
+    {
+      "statement": "Marlin Log Store uses copy-on-write trees making snapshots cheap but increasing fragmentation; known limitation LIM-04 rejects segment files larger than 2 GiB on 32-bit builds.",
+      "evidence_ids": [
+        "E046",
+        "E026"
+      ]
+    },
+    {
+      "statement": "Retention counts are contradictory across fragments within the same document (e.g., stream checkpoint comparison: 4/8/16; Chandy-Lamport: 8/32; agent checkpointing: 4/64; postmortem: 4/32; Project Heron: 4/16). The corpus does not resolve which value is authoritative.",
+      "evidence_ids": [
+        "E009",
+        "E017",
+        "E027",
+        "E021",
+        "E011",
+        "E015",
+        "E022",
+        "E013",
+        "E024",
+        "E016",
+        "E025"
+      ]
+    },
+    {
+      "statement": "No error codes or failure modes are documented for any checkpoint approach except Marlin's LIM-04.",
+      "evidence_ids": [
+        "E026"
+      ]
+    }
+  ],
+  "unsupported_conclusions": [],
+  "open_questions": [
+    "Which retention count is authoritative for each document where fragments contradict (stream checkpoint comparison: 4 vs 8 vs 16; Chandy-Lamport: 8 vs 32; agent checkpointing: 4 vs 64; postmortem: 4 vs 32; Project Heron: 4 vs 16)?",
+    "What is the fsync cadence or write-ahead log behavior for any of these approaches?",
+    "Are there any error codes or failure modes beyond Marlin's LIM-04 that exist in the corpus but were not found?",
+    "How does Project Heron relate to the other checkpoint frameworks described?"
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E001",
+      "document_id": "doc-a33c8e3e2d",
+      "fragment_id": "doc-a33c8e3e2d#f001",
+      "path": "data/checkpointing/stream_checkpoint_comparison.txt",
+      "lines": "1-1",
+      "page": null,
+      "kind": "fact",
+      "claim": "Document title for stream checkpoint comparison",
+      "quote": "COMPARISON OF STREAM CHECKPOINT APPROACHES"
+    },
+    {
+      "evidence_id": "E002",
+      "document_id": "doc-f793542439",
+      "fragment_id": "doc-f793542439#f001",
+      "path": "data/checkpointing/tern_snapshot_library.md",
+      "lines": "1-1",
+      "page": null,
+      "kind": "fact",
+      "claim": "Document title for Tern snapshot library",
+      "quote": "# Tern snapshot library"
+    },
+    {
+      "evidence_id": "E003",
+      "document_id": "doc-a8a6750dab",
+      "fragment_id": "doc-a8a6750dab#f001",
+      "path": "data/checkpointing/distributed_snapshots_chandy_lamport.md",
+      "lines": "1-1",
+      "page": null,
+      "kind": "fact",
+      "claim": "Document title for Chandy-Lamport distributed snapshots",
+      "quote": "# Distributed snapshots (Chandy-Lamport)"
+    },
+    {
+      "evidence_id": "E004",
+      "document_id": "doc-374f344911",
+      "fragment_id": "doc-374f344911#f001",
+      "path": "data/checkpointing/agent_checkpointing_lecture.md",
+      "lines": "1-1",
+      "page": null,
+      "kind": "fact",
+      "claim": "Document title for agent checkpointing lecture",
+      "quote": "# Lecture: checkpointing long-running agents"
+    },
+    {
+      "evidence_id": "E005",
+      "document_id": "doc-09724d9b05",
+      "fragment_id": "doc-09724d9b05#f001",
+      "path": "data/checkpointing/checkpoint_troubleshooting.md",
+      "lines": "1-1",
+      "page": null,
+      "kind": "fact",
+      "claim": "Document title for checkpoint troubleshooting guide",
+      "quote": "# Checkpoint troubleshooting guide"
+    },
+    {
+      "evidence_id": "E006",
+      "document_id": "doc-fa60f02bad",
+      "fragment_id": "doc-fa60f02bad#f001",
+      "path": "data/checkpointing/checkpoint_postmortem_2026-11.md",
+      "lines": "1-1",
+      "page": null,
+      "kind": "fact",
+      "claim": "Document title for checkpoint postmortem",
+      "quote": "# Postmortem: checkpoint restore failure (November 2026)"
+    },
+    {
+      "evidence_id": "E007",
+      "document_id": "doc-3f5432d9e9",
+      "fragment_id": "doc-3f5432d9e9#f001",
+      "path": "data/projects/project_heron_overview.md",
+      "lines": "1-1",
+      "page": null,
+      "kind": "fact",
+      "claim": "Document title for Project Heron overview",
+      "quote": "# Project Heron overview"
+    },
+    {
+      "evidence_id": "E008",
+      "document_id": "doc-283b77b79a",
+      "fragment_id": "doc-283b77b79a#f001",
+      "path": "data/storage/marlin_log_store.md",
+      "lines": "1-1",
+      "page": null,
+      "kind": "fact",
+      "claim": "Document title for Marlin Log Store design",
+      "quote": "# Marlin Log Store design"
+    },
+    {
+      "evidence_id": "E009",
+      "document_id": "doc-a33c8e3e2d",
+      "fragment_id": "doc-a33c8e3e2d#f004",
+      "path": "data/checkpointing/stream_checkpoint_comparison.txt",
+      "lines": "17-17",
+      "page": null,
+      "kind": "fact",
+      "claim": "Stream checkpoint comparison: retention keeps last 8 checkpoints per thread; checkpoints capture enough state to restart without repeating completed work",
+      "quote": "Retention policies keep the last 8 checkpoints per thread and archive older ones. A checkpoint captures enough state to restart a computation without repeating completed work."
+    },
+    {
+      "evidence_id": "E010",
+      "document_id": "doc-f793542439",
+      "fragment_id": "doc-f793542439#f004",
+      "path": "data/checkpointing/tern_snapshot_library.md",
+      "lines": "19-20",
+      "page": null,
+      "kind": "fact",
+      "claim": "Tern snapshot library: incremental checkpoints store delta only; SQLite default, networked DB for multiple hosts; writes checkpoint after every completed step keyed by thread ID",
+      "quote": "Incremental checkpoints store only the delta since the previous snapshot, which keeps them small. Tern stores checkpoints in SQLite by default and can switch to a networked database for multiple hosts. Tern writes a checkpoint after every completed step and keys it by thread identifier."
+    },
+    {
+      "evidence_id": "E011",
+      "document_id": "doc-a8a6750dab",
+      "fragment_id": "doc-a8a6750dab#f004",
+      "path": "data/checkpointing/distributed_snapshots_chandy_lamport.md",
+      "lines": "23-23",
+      "page": null,
+      "kind": "fact",
+      "claim": "Chandy-Lamport distributed snapshots: retention keeps last 32 checkpoints per thread; checkpoints capture enough state to restart without repeating completed work",
+      "quote": "Retention policies keep the last 32 checkpoints per thread and archive older ones. A checkpoint captures enough state to restart a computation without repeating completed work."
+    },
+    {
+      "evidence_id": "E012",
+      "document_id": "doc-09724d9b05",
+      "fragment_id": "doc-09724d9b05#f004",
+      "path": "data/checkpointing/checkpoint_troubleshooting.md",
+      "lines": "21-21",
+      "page": null,
+      "kind": "fact",
+      "claim": "Checkpoint troubleshooting guide: coordinated checkpoints pause all workers at a barrier; uncoordinated risk inconsistent cuts; durable queues remember sent external requests",
+      "quote": "Coordinated checkpoints pause all workers at a barrier, while uncoordinated ones risk inconsistent cuts. Durable queues complement checkpoints by remembering which external requests were already sent."
+    },
+    {
+      "evidence_id": "E013",
+      "document_id": "doc-fa60f02bad",
+      "fragment_id": "doc-fa60f02bad#f004",
+      "path": "data/checkpointing/checkpoint_postmortem_2026-11.md",
+      "lines": "22-23",
+      "page": null,
+      "kind": "fact",
+      "claim": "Checkpoint postmortem Nov 2026: retention keeps last 4 checkpoints per thread; SQLite default, networked DB for multiple hosts",
+      "quote": "Retention policies keep the last 4 checkpoints per thread and archive older ones. The runtime stores checkpoints in SQLite by default and can switch to a networked database for multiple hosts."
+    },
+    {
+      "evidence_id": "E014",
+      "document_id": "doc-283b77b79a",
+      "fragment_id": "doc-283b77b79a#f004",
+      "path": "data/storage/marlin_log_store.md",
+      "lines": "24-24",
+      "page": null,
+      "kind": "fact",
+      "claim": "Marlin Log Store: copy-on-write trees make snapshots cheap but increase fragmentation",
+      "quote": "Copy-on-write trees never update a page in place, which makes snapshots cheap but increases fragmentation."
+    },
+    {
+      "evidence_id": "E015",
+      "document_id": "doc-374f344911",
+      "fragment_id": "doc-374f344911#f004",
+      "path": "data/checkpointing/agent_checkpointing_lecture.md",
+      "lines": "20-20",
+      "page": null,
+      "kind": "fact",
+      "claim": "Agent checkpointing lecture: retention keeps last 4 checkpoints per thread",
+      "quote": "Retention policies keep the last 4 checkpoints per thread and archive older ones."
+    },
+    {
+      "evidence_id": "E016",
+      "document_id": "doc-3f5432d9e9",
+      "fragment_id": "doc-3f5432d9e9#f004",
+      "path": "data/projects/project_heron_overview.md",
+      "lines": "23-23",
+      "page": null,
+      "kind": "fact",
+      "claim": "Project Heron overview: retention keeps last 16 checkpoints per thread",
+      "quote": "Retention policies keep the last 16 checkpoints per thread and archive older ones."
+    },
+    {
+      "evidence_id": "E017",
+      "document_id": "doc-a33c8e3e2d",
+      "fragment_id": "doc-a33c8e3e2d#f006",
+      "path": "data/checkpointing/stream_checkpoint_comparison.txt",
+      "lines": "28-28",
+      "page": null,
+      "kind": "fact",
+      "claim": "Stream checkpoint comparison: retention keeps last 16 checkpoints per thread",
+      "quote": "Retention policies keep the last 16 checkpoints per thread and archive older ones."
+    },
+    {
+      "evidence_id": "E018",
+      "document_id": "doc-a33c8e3e2d",
+      "fragment_id": "doc-a33c8e3e2d#f009",
+      "path": "data/checkpointing/stream_checkpoint_comparison.txt",
+      "lines": "48-48",
+      "page": null,
+      "kind": "fact",
+      "claim": "Stream checkpoint comparison: coordinated checkpoints pause all workers at a barrier; uncoordinated risk inconsistent cuts",
+      "quote": "Coordinated checkpoints pause all workers at a barrier, while uncoordinated ones risk inconsistent cuts."
+    },
+    {
+      "evidence_id": "E019",
+      "document_id": "doc-f793542439",
+      "fragment_id": "doc-f793542439#f006",
+      "path": "data/checkpointing/tern_snapshot_library.md",
+      "lines": "29-29",
+      "page": null,
+      "kind": "fact",
+      "claim": "Tern snapshot library: coordinated checkpoints pause all workers at a barrier; uncoordinated risk inconsistent cuts; schema version recorded for migration",
+      "quote": "Coordinated checkpoints pause all workers at a barrier, while uncoordinated ones risk inconsistent cuts. Each saved snapshot records the schema version so that old checkpoints can be migrated."
+    },
+    {
+      "evidence_id": "E020",
+      "document_id": "doc-a8a6750dab",
+      "fragment_id": "doc-a8a6750dab#f006",
+      "path": "data/checkpointing/distributed_snapshots_chandy_lamport.md",
+      "lines": "32-32",
+      "page": null,
+      "kind": "fact",
+      "claim": "Chandy-Lamport distributed snapshots: markers sent on every channel guarantee a consistent cut without stopping the system",
+      "quote": "Markers sent on every channel guarantee a consistent cut without stopping the system."
+    },
+    {
+      "evidence_id": "E021",
+      "document_id": "doc-a8a6750dab",
+      "fragment_id": "doc-a8a6750dab#f006",
+      "path": "data/checkpointing/distributed_snapshots_chandy_lamport.md",
+      "lines": "38-38",
+      "page": null,
+      "kind": "fact",
+      "claim": "Chandy-Lamport distributed snapshots: retention keeps last 8 checkpoints per thread",
+      "quote": "Retention policies keep the last 8 checkpoints per thread and archive older ones."
+    },
+    {
+      "evidence_id": "E022",
+      "document_id": "doc-374f344911",
+      "fragment_id": "doc-374f344911#f006",
+      "path": "data/checkpointing/agent_checkpointing_lecture.md",
+      "lines": "36-36",
+      "page": null,
+      "kind": "fact",
+      "claim": "Agent checkpointing lecture: retention keeps last 64 checkpoints per thread",
+      "quote": "Retention policies keep the last 64 checkpoints per thread and archive older ones."
+    },
+    {
+      "evidence_id": "E023",
+      "document_id": "doc-09724d9b05",
+      "fragment_id": "doc-09724d9b05#f006",
+      "path": "data/checkpointing/checkpoint_troubleshooting.md",
+      "lines": "32-32",
+      "page": null,
+      "kind": "fact",
+      "claim": "Checkpoint troubleshooting guide: coordinated checkpoints pause all workers at a barrier; uncoordinated risk inconsistent cuts",
+      "quote": "Coordinated checkpoints pause all workers at a barrier, while uncoordinated ones risk inconsistent cuts."
+    },
+    {
+      "evidence_id": "E024",
+      "document_id": "doc-fa60f02bad",
+      "fragment_id": "doc-fa60f02bad#f006",
+      "path": "data/checkpointing/checkpoint_postmortem_2026-11.md",
+      "lines": "34-34",
+      "page": null,
+      "kind": "fact",
+      "claim": "Checkpoint postmortem Nov 2026: retention keeps last 32 checkpoints per thread",
+      "quote": "Retention policies keep the last 32 checkpoints per thread and archive older ones."
+    },
+    {
+      "evidence_id": "E025",
+      "document_id": "doc-3f5432d9e9",
+      "fragment_id": "doc-3f5432d9e9#f006",
+      "path": "data/projects/project_heron_overview.md",
+      "lines": "36-36",
+      "page": null,
+      "kind": "fact",
+      "claim": "Project Heron overview: retention keeps last 4 checkpoints per thread",
+      "quote": "Retention policies keep the last 4 checkpoints per thread and archive older ones."
+    },
+    {
+      "evidence_id": "E026",
+      "document_id": "doc-283b77b79a",
+      "fragment_id": "doc-283b77b79a#f009",
+      "path": "data/storage/marlin_log_store.md",
+      "lines": "61-61",
+      "page": null,
+      "kind": "fact",
+      "claim": "Marlin Log Store: known limitation LIM-04 - segment files larger than 2 GiB rejected on 32-bit builds",
+      "quote": "Known limitation (LIM-04): segment files larger than 2 GiB are rejected on 32-bit builds."
+    },
+    {
+      "evidence_id": "E027",
+      "document_id": "doc-a33c8e3e2d",
+      "fragment_id": "doc-a33c8e3e2d#f005",
+      "path": "data/checkpointing/stream_checkpoint_comparison.txt",
+      "lines": "25-25",
+      "page": null,
+      "kind": "fact",
+      "claim": "Stream checkpoint comparison: retention keeps last 4 checkpoints per thread; durable queues remember sent external requests",
+      "quote": "Retention policies keep the last 4 checkpoints per thread and archive older ones. Durable queues complement checkpoints by remembering which external requests were already sent."
+    },
+    {
+      "evidence_id": "E028",
+      "document_id": "doc-a33c8e3e2d",
+      "fragment_id": "doc-a33c8e3e2d#f004",
+      "path": "data/checkpointing/stream_checkpoint_comparison.txt",
+      "lines": "15-16",
+      "page": null,
+      "kind": "fact",
+      "claim": "Stream checkpoint comparison: atomic writes, idempotent side effects, recovery compares step number with work queue",
+      "quote": "A checkpoint must be written atomically: readers either see the previous version or the new one. Idempotent side effects allow a restarted worker to repeat the last action safely. The recovery procedure compares the stored step number with the work queue before continuing."
+    },
+    {
+      "evidence_id": "E029",
+      "document_id": "doc-a33c8e3e2d",
+      "fragment_id": "doc-a33c8e3e2d#f004",
+      "path": "data/checkpointing/stream_checkpoint_comparison.txt",
+      "lines": "18-18",
+      "page": null,
+      "kind": "fact",
+      "claim": "Stream checkpoint comparison: SQLite default storage, networked DB for multiple hosts",
+      "quote": "Each framework stores checkpoints in SQLite by default and can switch to a networked database for multiple hosts."
+    },
+    {
+      "evidence_id": "E030",
+      "document_id": "doc-f793542439",
+      "fragment_id": "doc-f793542439#f005",
+      "path": "data/checkpointing/tern_snapshot_library.md",
+      "lines": "26-26",
+      "page": null,
+      "kind": "limitation",
+      "claim": "Tern snapshot library limitation: snapshots only at step boundaries; partial step lost on mid-step crash",
+      "quote": "Tern snapshots are taken only at step boundaries; if a worker crashes in the middle of a step, the partial step is lost and must be recomputed."
+    },
+    {
+      "evidence_id": "E031",
+      "document_id": "doc-a8a6750dab",
+      "fragment_id": "doc-a8a6750dab#f002",
+      "path": "data/checkpointing/distributed_snapshots_chandy_lamport.md",
+      "lines": "9-9",
+      "page": null,
+      "kind": "fact",
+      "claim": "Chandy-Lamport distributed snapshots: coordinated vs uncoordinated; schema version recorded for migration",
+      "quote": "Coordinated checkpoints pause all workers at a barrier, while uncoordinated ones risk inconsistent cuts. Each saved snapshot records the schema version so that old checkpoints can be migrated."
+    },
+    {
+      "evidence_id": "E032",
+      "document_id": "doc-a8a6750dab",
+      "fragment_id": "doc-a8a6750dab#f004",
+      "path": "data/checkpointing/distributed_snapshots_chandy_lamport.md",
+      "lines": "23-23",
+      "page": null,
+      "kind": "fact",
+      "claim": "Chandy-Lamport distributed snapshots: retention keeps last 32 checkpoints per thread",
+      "quote": "Retention policies keep the last 32 checkpoints per thread and archive older ones."
+    },
+    {
+      "evidence_id": "E033",
+      "document_id": "doc-a8a6750dab",
+      "fragment_id": "doc-a8a6750dab#f003",
+      "path": "data/checkpointing/distributed_snapshots_chandy_lamport.md",
+      "lines": "16-16",
+      "page": null,
+      "kind": "fact",
+      "claim": "Chandy-Lamport distributed snapshots: incremental checkpoints store delta only",
+      "quote": "Incremental checkpoints store only the delta since the previous snapshot, which keeps them small."
+    },
+    {
+      "evidence_id": "E034",
+      "document_id": "doc-374f344911",
+      "fragment_id": "doc-374f344911#f002",
+      "path": "data/checkpointing/agent_checkpointing_lecture.md",
+      "lines": "6-6",
+      "page": null,
+      "kind": "fact",
+      "claim": "Agent checkpointing lecture: schema version recorded; incremental checkpoints store delta only",
+      "quote": "Each saved snapshot records the schema version so that old checkpoints can be migrated. Incremental checkpoints store only the delta since the previous snapshot, which keeps them small."
+    },
+    {
+      "evidence_id": "E035",
+      "document_id": "doc-374f344911",
+      "fragment_id": "doc-374f344911#f005",
+      "path": "data/checkpointing/agent_checkpointing_lecture.md",
+      "lines": "27-27",
+      "page": null,
+      "kind": "fact",
+      "claim": "Agent checkpointing lecture: retention keeps last 16 checkpoints per thread (contradicts f004 which says 4)",
+      "quote": "Retention policies keep the last 16 checkpoints per thread and archive older ones."
+    },
+    {
+      "evidence_id": "E036",
+      "document_id": "doc-374f344911",
+      "fragment_id": "doc-374f344911#f004",
+      "path": "data/checkpointing/agent_checkpointing_lecture.md",
+      "lines": "23-23",
+      "page": null,
+      "kind": "fact",
+      "claim": "Agent checkpointing lecture: interrupted tool call handling - mark as interrupted and re-check external state",
+      "quote": "When a resumed agent finds a tool call without a result, it should mark the call as interrupted and re-check external state."
+    },
+    {
+      "evidence_id": "E037",
+      "document_id": "doc-09724d9b05",
+      "fragment_id": "doc-09724d9b05#f002",
+      "path": "data/checkpointing/checkpoint_troubleshooting.md",
+      "lines": "7-7",
+      "page": null,
+      "kind": "fact",
+      "claim": "Checkpoint troubleshooting guide: coordinated vs uncoordinated; retention keeps last 32 checkpoints per thread",
+      "quote": "Coordinated checkpoints pause all workers at a barrier, while uncoordinated ones risk inconsistent cuts. Retention policies keep the last 32 checkpoints per thread and archive older ones."
+    },
+    {
+      "evidence_id": "E038",
+      "document_id": "doc-09724d9b05",
+      "fragment_id": "doc-09724d9b05#f004",
+      "path": "data/checkpointing/checkpoint_troubleshooting.md",
+      "lines": "22-22",
+      "page": null,
+      "kind": "fact",
+      "claim": "Checkpoint troubleshooting guide: frequency trade-off; write after every completed step keyed by thread ID",
+      "quote": "Checkpoint frequency is a trade-off between lost work after a crash and the overhead of saving. The runtime writes a checkpoint after every completed step and keys it by thread identifier."
+    },
+    {
+      "evidence_id": "E039",
+      "document_id": "doc-a33c8e3e2d",
+      "fragment_id": "doc-a33c8e3e2d#f005",
+      "path": "data/checkpointing/stream_checkpoint_comparison.txt",
+      "lines": "21-21",
+      "page": null,
+      "kind": "fact",
+      "claim": "Stream checkpoint comparison: incremental checkpoints store delta only",
+      "quote": "Incremental checkpoints store only the delta since the previous snapshot, which keeps them small."
+    },
+    {
+      "evidence_id": "E040",
+      "document_id": "doc-a33c8e3e2d",
+      "fragment_id": "doc-a33c8e3e2d#f005",
+      "path": "data/checkpointing/stream_checkpoint_comparison.txt",
+      "lines": "22-22",
+      "page": null,
+      "kind": "fact",
+      "claim": "Stream checkpoint comparison: write after every completed step keyed by thread ID",
+      "quote": "Each framework writes a checkpoint after every completed step and keys it by thread identifier."
+    },
+    {
+      "evidence_id": "E041",
+      "document_id": "doc-a33c8e3e2d",
+      "fragment_id": "doc-a33c8e3e2d#f005",
+      "path": "data/checkpointing/stream_checkpoint_comparison.txt",
+      "lines": "25-25",
+      "page": null,
+      "kind": "fact",
+      "claim": "Stream checkpoint comparison: retention keeps last 4 checkpoints per thread",
+      "quote": "Retention policies keep the last 4 checkpoints per thread and archive older ones."
+    },
+    {
+      "evidence_id": "E042",
+      "document_id": "doc-f793542439",
+      "fragment_id": "doc-f793542439#f002",
+      "path": "data/checkpointing/tern_snapshot_library.md",
+      "lines": "6-6",
+      "page": null,
+      "kind": "fact",
+      "claim": "Tern snapshot library: retention keeps last 64 checkpoints per thread; checkpoints capture enough state to restart without repeating completed work",
+      "quote": "A checkpoint captures enough state to restart a computation without repeating completed work. Retention policies keep the last 64 checkpoints per thread and archive older ones."
+    },
+    {
+      "evidence_id": "E043",
+      "document_id": "doc-f793542439",
+      "fragment_id": "doc-f793542439#f002",
+      "path": "data/checkpointing/tern_snapshot_library.md",
+      "lines": "8-8",
+      "page": null,
+      "kind": "fact",
+      "claim": "Tern snapshot library: coordinated vs uncoordinated checkpoint distinction",
+      "quote": "Coordinated checkpoints pause all workers at a barrier, while uncoordinated ones risk inconsistent cuts."
+    },
+    {
+      "evidence_id": "E044",
+      "document_id": "doc-a8a6750dab",
+      "fragment_id": "doc-a8a6750dab#f003",
+      "path": "data/checkpointing/distributed_snapshots_chandy_lamport.md",
+      "lines": "13-13",
+      "page": null,
+      "kind": "fact",
+      "claim": "Chandy-Lamport distributed snapshots: SQLite default storage, networked DB for multiple hosts",
+      "quote": "The snapshot algorithm stores checkpoints in SQLite by default and can switch to a networked database for multiple hosts."
+    },
+    {
+      "evidence_id": "E045",
+      "document_id": "doc-a8a6750dab",
+      "fragment_id": "doc-a8a6750dab#f003",
+      "path": "data/checkpointing/distributed_snapshots_chandy_lamport.md",
+      "lines": "14-14",
+      "page": null,
+      "kind": "fact",
+      "claim": "Chandy-Lamport distributed snapshots: write after every completed step keyed by thread ID",
+      "quote": "The snapshot algorithm writes a checkpoint after every completed step and keys it by thread identifier."
+    },
+    {
+      "evidence_id": "E046",
+      "document_id": "doc-283b77b79a",
+      "fragment_id": "doc-283b77b79a#f006",
+      "path": "data/storage/marlin_log_store.md",
+      "lines": "34-34",
+      "page": null,
+      "kind": "fact",
+      "claim": "Marlin Log Store: copy-on-write trees make snapshots cheap but increase fragmentation",
+      "quote": "Copy-on-write trees never update a page in place, which makes snapshots cheap but increases fragmentation."
+    }
+  ],
+  "task_id": "main-deep01",
+  "kind": "deep",
+  "parent_task_id": "main",
+  "usage": {
+    "model_calls": 29,
+    "tool_calls": 140,
+    "tokens": 549914,
+    "compactions": 3,
+    "search_rounds": 2,
+    "embed_calls": 1,
+    "runs": 2
+  }
+}

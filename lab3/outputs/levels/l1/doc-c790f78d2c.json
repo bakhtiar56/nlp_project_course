@@ -1,0 +1,120 @@
+{
+  "document_id": "doc-c790f78d2c",
+  "path": "data/ml/finetuning_lab_notes.txt",
+  "folder": "ml",
+  "title": "Fine-Tuning Lab Notes",
+  "description": "Study notes on fine-tuning lab notes covering prompt templates, agents, embeddings, beam search, evaluation, tokenizers, transformers, RAG, learning-rate warmup, context windows, and self-attention.",
+  "summary": "These lab notes introduce fine-tuning concepts: prompt templates make model outputs easier to parse, agents alternate reasoning and tool calls, embeddings map text to dense vectors, beam search keeps multiple candidate sequences while greedy decoding keeps one, evaluation on held-out splits estimates generalization, tokenizers split text into subword units, fine-tuning adapts pretrained models to smaller labelled datasets, transformer blocks combine multi-head attention with feed-forward layers and residual connections, RAG supplies retrieved passages as context, and learning-rate warmup avoids unstable updates at training start.",
+  "keywords": [
+    "fine-tuning",
+    "prompt templates",
+    "agents",
+    "embeddings",
+    "beam search",
+    "evaluation",
+    "tokenizers",
+    "transformer",
+    "RAG",
+    "learning-rate warmup",
+    "context window",
+    "self-attention"
+  ],
+  "content_hash": "sha256:c790f78d2c64b34099feb8c032d5fbe50fb260455ecbde2433070844e69eb47c",
+  "n_lines": 43,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-c790f78d2c#s01",
+      "title": "Title and description",
+      "start_line": 1,
+      "end_line": 4,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title and one-line description of the fine-tuning lab notes.",
+      "fragment_ids": [
+        "doc-c790f78d2c#f001"
+      ]
+    },
+    {
+      "section_id": "doc-c790f78d2c#s02",
+      "title": "Introduction",
+      "start_line": 5,
+      "end_line": 11,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Overview of fine-tuning concepts including prompt templates, agents, embeddings, beam search, evaluation, tokenizers, transformers, RAG, learning-rate warmup, and context windows.",
+      "fragment_ids": [
+        "doc-c790f78d2c#f002"
+      ]
+    },
+    {
+      "section_id": "doc-c790f78d2c#s03",
+      "title": "Architecture",
+      "start_line": 12,
+      "end_line": 20,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Transformer block architecture, RAG, self-attention, prompt templates, learning-rate warmup, agents, beam search, tokenizers, fine-tuning, evaluation, and context window limits.",
+      "fragment_ids": [
+        "doc-c790f78d2c#f003"
+      ]
+    },
+    {
+      "section_id": "doc-c790f78d2c#s04",
+      "title": "Training",
+      "start_line": 21,
+      "end_line": 27,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Beam search, embeddings, learning-rate warmup, context window, RAG, fine-tuning, evaluation, tokenizers, self-attention, and agents in the training context.",
+      "fragment_ids": [
+        "doc-c790f78d2c#f004"
+      ]
+    },
+    {
+      "section_id": "doc-c790f78d2c#s05",
+      "title": "Inference",
+      "start_line": 28,
+      "end_line": 34,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Agents, embeddings, RAG, learning-rate warmup, fine-tuning, context window, self-attention, tokenizers, transformer block, and beam search during inference.",
+      "fragment_ids": [
+        "doc-c790f78d2c#f005"
+      ]
+    },
+    {
+      "section_id": "doc-c790f78d2c#s06",
+      "title": "Evaluation",
+      "start_line": 35,
+      "end_line": 39,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Evaluation on held-out splits, beam search, transformer block, prompt templates, agents, and self-attention for assessing model performance.",
+      "fragment_ids": [
+        "doc-c790f78d2c#f006"
+      ]
+    },
+    {
+      "section_id": "doc-c790f78d2c#s07",
+      "title": "Exercises",
+      "start_line": 40,
+      "end_line": 43,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Practice exercises covering embeddings, agents, context window, evaluation, learning-rate warmup, prompt templates, beam search, and tokenizers.",
+      "fragment_ids": [
+        "doc-c790f78d2c#f007"
+      ]
+    }
+  ],
+  "n_fragments": 7,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 7,
+    "sections_chosen": 7
+  },
+  "built_at": "2026-12-02T15:13:34+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

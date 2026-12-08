@@ -1,0 +1,14 @@
+langchain>=1.0
+langgraph>=1.0
+langchain-openai>=1.0
+langchain-mcp-adapters
+mcp
+elasticsearch>=8.15,<9
+python-dotenv
+httpx
+pyyaml
+pytest
+langgraph-checkpoint-sqlite
+aiosqlite
+beautifulsoup4
+temporalio

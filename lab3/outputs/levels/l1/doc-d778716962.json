@@ -1,0 +1,129 @@
+{
+  "document_id": "doc-d778716962",
+  "path": "data/search/hybrid_search_design_rfc.md",
+  "folder": "search",
+  "title": "RFC-0042: hybrid search for the course portal",
+  "description": "RFC proposing hybrid search for the course portal, combining keyword and vector retrieval with reciprocal rank fusion.",
+  "summary": "This document is RFC-0042, proposing hybrid search for the course portal. It covers motivation (analyzers, BM25, inverted indexes, phrase queries, keyword fields, pagination, HNSW, dense retrieval, evaluation, navigational indexes, reciprocal rank fusion), indexing (dense retrieval, inverted indexes, evaluation, hybrid retrieval, BM25, query expansion), query processing (phrase queries, keyword fields, dense retrieval, query expansion, chunking, HNSW), scoring (phrase queries, BM25, highlighting, hybrid retrieval, analyzers, dense retrieval), vector retrieval (highlighting, navigational indexes, phrase queries, chunking, keyword fields, HNSW, query expansion, hybrid retrieval, evaluation, dense retrieval, pagination, inverted indexes), evaluation (keyword fields, query expansion, judged queries, analyzers, HNSW, pagination, dense retrieval, inverted indexes), and practical advice (dense retrieval, BM25, navigational indexes, phrase queries, pagination, keyword fields, highlighting, inverted indexes, analyzers, hybrid retrieval, HNSW, query expansion).",
+  "keywords": [
+    "hybrid search",
+    "reciprocal rank fusion",
+    "BM25",
+    "dense retrieval",
+    "inverted index",
+    "HNSW",
+    "query expansion",
+    "Elasticsearch",
+    "course portal"
+  ],
+  "content_hash": "sha256:d778716962b7c6d196d49e5e02fdf585acfb9592b491698490e8c9179f7261cd",
+  "n_lines": 48,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-d778716962#s01",
+      "title": "Title and overview",
+      "start_line": 1,
+      "end_line": 4,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title and brief description of RFC-0042 for hybrid search.",
+      "fragment_ids": [
+        "doc-d778716962#f001"
+      ]
+    },
+    {
+      "section_id": "doc-d778716962#s02",
+      "title": "Motivation",
+      "start_line": 5,
+      "end_line": 12,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Motivation for hybrid search: analyzers, BM25, inverted indexes, phrase queries, keyword fields, pagination, HNSW, dense retrieval, evaluation, navigational indexes, and reciprocal rank fusion with k=60.",
+      "fragment_ids": [
+        "doc-d778716962#f002"
+      ]
+    },
+    {
+      "section_id": "doc-d778716962#s03",
+      "title": "Indexing",
+      "start_line": 13,
+      "end_line": 17,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Indexing: dense retrieval, inverted indexes, evaluation, hybrid retrieval, BM25, and query expansion.",
+      "fragment_ids": [
+        "doc-d778716962#f003"
+      ]
+    },
+    {
+      "section_id": "doc-d778716962#s04",
+      "title": "Query processing",
+      "start_line": 18,
+      "end_line": 22,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Query processing: phrase queries, keyword fields, dense retrieval, query expansion, chunking, and HNSW.",
+      "fragment_ids": [
+        "doc-d778716962#f004"
+      ]
+    },
+    {
+      "section_id": "doc-d778716962#s05",
+      "title": "Scoring",
+      "start_line": 23,
+      "end_line": 27,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Scoring: phrase queries, BM25, highlighting, hybrid retrieval, analyzers, and dense retrieval.",
+      "fragment_ids": [
+        "doc-d778716962#f005"
+      ]
+    },
+    {
+      "section_id": "doc-d778716962#s06",
+      "title": "Vector retrieval",
+      "start_line": 28,
+      "end_line": 35,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Vector retrieval: highlighting, navigational indexes, phrase queries, chunking, keyword fields, HNSW, query expansion, hybrid retrieval, evaluation, dense retrieval, pagination, and inverted indexes.",
+      "fragment_ids": [
+        "doc-d778716962#f006"
+      ]
+    },
+    {
+      "section_id": "doc-d778716962#s07",
+      "title": "Evaluation",
+      "start_line": 36,
+      "end_line": 41,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Evaluation: keyword fields, query expansion, judged queries, analyzers, HNSW, pagination, dense retrieval, and inverted indexes.",
+      "fragment_ids": [
+        "doc-d778716962#f007"
+      ]
+    },
+    {
+      "section_id": "doc-d778716962#s08",
+      "title": "Practical advice",
+      "start_line": 42,
+      "end_line": 48,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Practical advice: dense retrieval, BM25, navigational indexes, phrase queries, pagination, keyword fields, highlighting, inverted indexes, analyzers, hybrid retrieval, HNSW, and query expansion.",
+      "fragment_ids": [
+        "doc-d778716962#f008"
+      ]
+    }
+  ],
+  "n_fragments": 8,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 8,
+    "sections_chosen": 8
+  },
+  "built_at": "2026-12-02T15:06:53+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

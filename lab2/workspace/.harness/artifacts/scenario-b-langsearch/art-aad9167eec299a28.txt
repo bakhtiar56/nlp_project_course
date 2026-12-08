@@ -1,0 +1,84 @@
+{
+  ok: true
+  tool: web_fetch
+  url_id: u-30e7492a
+  cached: false
+  final_url: https://dev.to/muzammil_endevsols/beyond-chatbot-wrappers-designing-velocity-architecture-for-production-multi-agent-systems-22dp
+  http_status: 200
+  redirects: 0
+  network_requests: 1
+  retries: 0
+  bytes: 81924
+  truncated_body: false
+  title: Beyond Chatbot Wrappers: Designing ‘Velocity Architecture’ for Production Multi-Agent Systems - DEV Community
+  document_path: data/web/dev.to/beyond-chatbot-wrappers-designing-velocity-archite-u-30e7492a.md
+  document_id: 7f8deaeb-1967-4881-9e3b-2a5b60cffb61
+  line_count: 201
+  excerpt: |
+    # Beyond Chatbot Wrappers: Designing ‘Velocity Architecture’ for Production Multi-Agent Systems - DEV Community
+    
+    Source-URL: https://dev.to/muzammil_endevsols/beyond-chatbot-wrappers-designing-velocity-architecture-for-production-multi-agent-systems-22dp
+    Final-URL: https://dev.to/muzammil_endevsols/beyond-chatbot-wrappers-designing-velocity-architecture-for-production-multi-agent-systems-22dp
+    HTTP-Status: 200
+    Raw-Artifact: art-a1fb2ae456f6c179
+    Raw-SHA256: sha256:47793ab5b0fc04dbf6bde7379642ad5c8236f64d8123ebe6ab223b3f71aed6ff
+    Truncated: false
+    
+    ---
+    
+    Beyond Chatbot Wrappers: Designing ‘Velocity Architecture’ for Production Multi-Agent Systems - DEV Community
+    
+    Skip to content
+    
+    Log in
+    
+    Create account
+    
+    ## DEV Community
+    
+    Add reaction
+    
+    Like
+    
+    Unicorn
+    
+    Exploding Head
+    
+    Raised Hands
+    
+    Fire
+    
+    Jump to Comments
+    
+    Save
+    
+    Boost
+    
+    Pick as gem
+    
+    Copy link
+    
+    Copied to Clipboard
+    
+    Share to X
+    
+    Share to LinkedIn
+    
+    Sha
+  excerpt_is_partial: true
+  links: [8 items]
+    - {"url": "https://www.algolia.com/developers/?utm_source=devto&utm_medium=referral", "text": "Powered by Algolia Search", "queue": null}
+    - {"url": "https://dev.to/enter?signup_subforem=1", "text": "Log in", "queue": null}
+    - {"url": "https://dev.to/enter?signup_subforem=1&state=new-user", "text": "Create account", "queue": null}
+    [3]:
+      url: https://twitter.com/intent/tweet?text=%22Beyond%20Chatbot%20Wrappers%3A%20Designing%20%E2%80%98Velocity%20Architecture%E2%80%99%20for%20Production%20Multi-Agent%20Systems%22%20by%20Muhammad%20Muzammil%20%23DEVCommunity%20https%3A%2F%2Fdev.to%2Fmuzammil_endevsols%2Fbeyond-chatbot-wrappers-designing-velocity-architecture-for-production-multi-agent-systems-22dp
+      text: Share to X
+      queue: null
+    [4]:
+      url: https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fdev.to%2Fmuzammil_endevsols%2Fbeyond-chatbot-wrappers-designing-velocity-architecture-for-production-multi-agent-systems-22dp&title=Beyond%20Chatbot%20Wrappers%3A%20Designing%20%E2%80%98Velocity%20Architecture%E2%80%99%20for%20Production%20Multi-Agent%20Systems&summary=The%20tech%20landscape%20is%20currently%20flooded%20with%20%E2%80%9CAI%20fatigue.%E2%80%9D%20Every%20day%2C%20another%20startup%20launches%20a%20thin...&source=DEV%20Community
+      text: Share to LinkedIn
+      queue: null
+    - {"url": "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fdev.to%2Fmuzammil_endevsols%2Fbeyond-chatbot-wrappers-designing-velocity-architecture-for-production-multi-agent-systems-22dp", "text": "Share to Facebook", "queue": null}
+    - {"url": "https://s2f.kytta.dev/?text=https%3A%2F%2Fdev.to%2Fmuzammil_endevsols%2Fbeyond-chatbot-wrappers-designing-velocity-architecture-for-production-multi-agent-systems-22dp", "text": "Share to Mastodon", "queue": null}
+    - {"url": "https://dev.to/report-abuse", "text": "Report Abuse", "queue": null}
+  read_more: read_lines('data/web/dev.to/beyond-chatbot-wrappers-designing-velocity-archite-u-30e7492a.md', 1, 150) / search_document(query, path='data/web/dev.to/beyond-chatbot-wrappers-designing-velocity-archite-u-30e7492a.md')

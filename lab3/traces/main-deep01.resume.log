@@ -1,0 +1,14 @@
+[main-deep01] run 2: resumed with 24 checkpointed messages
+  → finish_investigation
+  agent: The investigation is complete. All 8 checkpoint-related documents were read, 46 evidence records were recorded with exact L2 quotes and line numbers, and the final comparison has been saved to artifact `art-48420ea303f43768`.
+
+**Summary of findings:**
+
+- **8 approaches covered:** Stream checkpoint c…[+1168 chars]
+  → finish_investigation
+  agent: The investigation is complete. All 8 checkpoint-related documents were read, 46 evidence records were recorded with exact L2 quotes and line numbers, and the final comparison has been saved via `finish_investigation`.
+
+**Summary of findings:**
+
+- **8 approaches covered:** Stream checkpoint compariso…[+1126 chars]
+[main-deep01] COMPLETED. final report: reports/main-deep01/final_report.md

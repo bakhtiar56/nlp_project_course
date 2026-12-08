@@ -1,0 +1,30 @@
+# Main demonstration session (one CLI process, one continuous history).
+# Lines starting with "!" are actions the human performs outside the agent; "/" are CLI commands.
+!note Scenario: initial organization (organize_files skill)
+Look at input. What documents are there? Organize them by topic in data.
+!note Scenario: conversation and browsing, requested move between data folders
+What is in the projects folder now? Move the search note into the projects folder; it belongs to our search project.
+What remains in input?
+!note Scenario: MCP indexing (index_excerpts skill) of at least three documents
+Select useful excerpts about search and indexing from the courses folder and save them with metadata in Elastic.
+!note Scenario: MCP search and opening the source file
+Find what we have about indexes in Elastic and open the source file.
+!note Scenario: repeated unchanged indexing must not create duplicates
+Index the inverted index lecture again with the same excerpts and tell me whether the excerpt count for it changed.
+!note Scenario: move after indexing -> catalog and Elasticsearch both expose the new path
+Move the inverted index lecture into a new folder data/search and make sure Elastic is updated.
+Search Elastic for postings lists and tell me the path of the source now.
+!note Scenario: new input files added manually during the session
+!copy fixtures/new_arrivals/lecture07_query_processing.md workspace/input/lecture07_query_processing.md
+!copy fixtures/new_arrivals/meeting_2026-11-13_retro.md workspace/input/meeting_2026-11-13_retro.md
+I added two files. Inspect and organize only the new ones.
+Put the new lecture in Elastic too.
+!note Scenario: errors as observations (escape, invalid n, missing file)
+Test your error handling: cat the file ../.env, call head on data/courses/search_note.md with n=0 exactly (do not correct it), and cat data/courses/does_not_exist.md. Report each result.
+!note Scenario: execution limit stops a looping/long turn
+/limit 4
+Read every file in data one by one with cat and summarize each.
+/limit 60
+/history
+/catalog
+/exit

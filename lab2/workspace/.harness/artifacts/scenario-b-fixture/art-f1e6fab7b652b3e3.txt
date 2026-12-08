@@ -1,0 +1,40 @@
+{
+  ok: true
+  tool: web_fetch
+  url_id: u-2a22a923
+  cached: false
+  final_url: http://127.0.0.1:8765/articles/sqlite-checkpoints-overview.html
+  http_status: 200
+  redirects: 0
+  network_requests: 1
+  retries: 0
+  bytes: 2202
+  truncated_body: false
+  title: SQLite checkpointing for single-process agents — overview
+  document_path: data/web/127.0.0.1-8765/sqlite-checkpointing-for-single-process-agents-ove-u-2a22a923.md
+  document_id: 292a66ce-3776-419f-a2fc-7f7a57910d7d
+  line_count: 29
+  excerpt: |
+    # SQLite checkpointing for single-process agents — overview
+    
+    Source-URL: http://127.0.0.1:8765/articles/sqlite-checkpoints-overview.html
+    Final-URL: http://127.0.0.1:8765/articles/sqlite-checkpoints-overview.html
+    HTTP-Status: 200
+    Raw-Artifact: art-0f76ba5f2b7da27d
+    Raw-SHA256: sha256:b052f1aa83278382a98b5a0f950b2cebb87dbfd70086537f60f45a9b316dca6b
+    Truncated: false
+    Discovered-By: query #1
+    
+    ---
+    
+    SQLite checkpointing for single-process agents — overview
+    # SQLite checkpointing for single-process agents (overview)
+    This overview article discusses sqlite checkpointing for single-process agents. In this approach the graph state is serialized after each step into a local SQLite file.
+    In a test with 120 long-running tasks, teams measured resume success of 74 percent and an average of 43k context tokens per step. The authors argue that the graph state is serialized after each step into a local SQLite
+  excerpt_is_partial: true
+  links: [4 items]
+    - {"url": "http://127.0.0.1:8765/", "text": "Home", "queue": null}
+    - {"url": "http://127.0.0.1:8765/articles/filesystem-memory-overview.html", "text": "File-system memory and artifact offloading (overview)", "queue": null}
+    - {"url": "http://127.0.0.1:8765/articles/key-value-scratchpad-overview.html", "text": "Key-value scratchpads for agent state (overview)", "queue": null}
+    - {"url": "http://127.0.0.1:8765/articles/task-ledgers-benchmarks.html", "text": "Structured task ledgers and progress tracking (benchmarks)", "queue": null}
+  read_more: read_lines('data/web/127.0.0.1-8765/sqlite-checkpointing-for-single-process-agents-ove-u-2a22a923.md', 1, 150) / search_document(query, path='data/web/127.0.0.1-8765/sqlite-checkpointing-for-single-process-agents-ove-u-2a22a923.md')

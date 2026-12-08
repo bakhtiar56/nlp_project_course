@@ -1,0 +1,5 @@
+[detector] watching D:\fall26\nlp\lab4\workspace\input every 5.0s (stable after 2 scans)
+[detector] batch b7a42113dd6: ['agent_checkpointing_lecture.md', 'checkpoint_troubleshooting.md', 'es_mapping_cheatsheet.md', 'hybrid_search_design_rfc.md', 'kestrel_kv_architecture.md', 'lecture03_inverted_index.md', 'lecture05_bm25_deep_dive.md', 'lecture09_tokenization.md', 'lsm_tuning_guide.txt', 'marlin_log_store.md', 'quorum_replication_notes.md', 'raft_consensus_lecture.md', 'tern_snapshot_library.md', 'transformers_attention.md'] -> inbox/b7a42113dd6
+[detector] started ingest-b7a42113dd6 (new files)
+[detector] batch b0e7bd1276f: ['checkpoint_postmortem_2026-11.md', 'lecture07_query_processing.md'] -> inbox/b0e7bd1276f
+[detector] started ingest-b0e7bd1276f (new files)

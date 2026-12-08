@@ -1,0 +1,73 @@
+{
+  ok: true
+  tool: doc_outline
+  path: data/search/search_systems_handbook.md
+  document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+  content_hash: sha256:4dba6fe136c923eca8b2fb5088871e4becc31ed868f69d4970455b3617b4489c
+  size_bytes: 889787
+  line_count: 9251
+  page_count: 540
+  has_page_markers: true
+  headings_total: 559
+  headings: [60 items]
+    - {"line": 971, "page": 58, "heading": "2.27 Tokenization and analysis — synonym graphs applied at query time"}
+    - {"line": 988, "page": 59, "heading": "2.28 Tokenization and analysis — Unicode normalization before tokenization"}
+    - {"line": 1003, "page": 60, "heading": "2.29 Tokenization and analysis — Unicode normalization before tokenization"}
+    - {"line": 1022, "page": 61, "heading": "2.30 Tokenization and analysis — synonym graphs applied at query time"}
+    - {"line": 1039, "page": 62, "heading": "2.31 Tokenization and analysis — synonym graphs applied at query time"}
+    - {"line": 1059, "page": 63, "heading": "Chapter 3: BM25 ranking"}
+    - {"line": 1061, "page": 63, "heading": "3.1 BM25 ranking — field-weighted BM25F for structured documents"}
+    - {"line": 1080, "page": 64, "heading": "3.2 BM25 ranking — per-field tuning on judged queries"}
+    - {"line": 1095, "page": 65, "heading": "3.3 BM25 ranking — length normalization controlled by b"}
+    - {"line": 1114, "page": 66, "heading": "3.4 BM25 ranking — length normalization controlled by b"}
+    - {"line": 1129, "page": 67, "heading": "3.5 BM25 ranking — length normalization controlled by b"}
+    - {"line": 1144, "page": 68, "heading": "3.6 BM25 ranking — saturation of term frequency with parameter k1"}
+    - {"line": 1163, "page": 69, "heading": "3.7 BM25 ranking — length normalization controlled by b"}
+    - {"line": 1182, "page": 70, "heading": "3.8 BM25 ranking — length normalization controlled by b"}
+    - {"line": 1199, "page": 71, "heading": "3.9 BM25 ranking — saturation of term frequency with parameter k1"}
+    - {"line": 1216, "page": 72, "heading": "3.10 BM25 ranking — saturation of term frequency with parameter k1"}
+    - {"line": 1233, "page": 73, "heading": "3.11 BM25 ranking — length normalization controlled by b"}
+    - {"line": 1252, "page": 74, "heading": "3.12 BM25 ranking — length normalization controlled by b"}
+    - {"line": 1267, "page": 75, "heading": "3.13 BM25 ranking — saturation of term frequency with parameter k1"}
+    - {"line": 1286, "page": 76, "heading": "3.14 BM25 ranking — field-weighted BM25F for structured documents"}
+    - {"line": 1303, "page": 77, "heading": "3.15 BM25 ranking — length normalization controlled by b"}
+    - {"line": 1320, "page": 78, "heading": "3.16 BM25 ranking — field-weighted BM25F for structured documents"}
+    - {"line": 1337, "page": 79, "heading": "3.17 BM25 ranking — field-weighted BM25F for structured documents"}
+    - {"line": 1356, "page": 80, "heading": "3.18 BM25 ranking — field-weighted BM25F for structured documents"}
+    - {"line": 1375, "page": 81, "heading": "3.19 BM25 ranking — length normalization controlled by b"}
+    - {"line": 1392, "page": 82, "heading": "3.20 BM25 ranking — field-weighted BM25F for structured documents"}
+    - {"line": 1409, "page": 83, "heading": "3.21 BM25 ranking — length normalization controlled by b"}
+    - {"line": 1426, "page": 84, "heading": "3.22 BM25 ranking — field-weighted BM25F for structured documents"}
+    - {"line": 1443, "page": 85, "heading": "3.23 BM25 ranking — length normalization controlled by b"}
+    - {"line": 1460, "page": 86, "heading": "3.24 BM25 ranking — per-field tuning on judged queries"}
+    - {"line": 1477, "page": 87, "heading": "3.25 BM25 ranking — field-weighted BM25F for structured documents"}
+    - {"line": 1494, "page": 88, "heading": "3.26 BM25 ranking — field-weighted BM25F for structured documents"}
+    - {"line": 1509, "page": 89, "heading": "3.27 BM25 ranking — per-field tuning on judged queries"}
+    - {"line": 1528, "page": 90, "heading": "3.28 BM25 ranking — saturation of term frequency with parameter k1"}
+    - {"line": 1545, "page": 91, "heading": "3.29 BM25 ranking — saturation of term frequency with parameter k1"}
+    - {"line": 1562, "page": 92, "heading": "3.30 BM25 ranking — per-field tuning on judged queries"}
+    - {"line": 1581, "page": 93, "heading": "3.31 BM25 ranking — saturation of term frequency with parameter k1"}
+    - {"line": 1601, "page": 94, "heading": "Chapter 4: Learned sparse retrieval"}
+    - {"line": 1603, "page": 94, "heading": "4.1 Learned sparse retrieval — pruning of low-weight expansion terms"}
+    - {"line": 1620, "page": 95, "heading": "4.2 Learned sparse retrieval — term weights predicted by a transformer encoder"}
+    - {"line": 1637, "page": 96, "heading": "4.3 Learned sparse retrieval — term weights predicted by a transformer encoder"}
+    - {"line": 1656, "page": 97, "heading": "4.4 Learned sparse retrieval — document expansion with predicted terms"}
+    - {"line": 1673, "page": 98, "heading": "4.5 Learned sparse retrieval — document expansion with predicted terms"}
+    - {"line": 1690, "page": 99, "heading": "4.6 Learned sparse retrieval — pruning of low-weight expansion terms"}
+    - {"line": 1707, "page": 100, "heading": "4.7 Learned sparse retrieval — document expansion with predicted terms"}
+    - {"line": 1724, "page": 101, "heading": "4.8 Learned sparse retrieval — inverted-index serving of neural weights"}
+    - {"line": 1741, "page": 102, "heading": "4.9 Learned sparse retrieval — document expansion with predicted terms"}
+    - {"line": 1756, "page": 103, "heading": "4.10 Learned sparse retrieval — term weights predicted by a transformer encoder"}
+    - {"line": 1771, "page": 104, "heading": "4.11 Learned sparse retrieval — term weights predicted by a transformer encoder"}
+    - {"line": 1790, "page": 105, "heading": "4.12 Learned sparse retrieval — inverted-index serving of neural weights"}
+    - {"line": 1809, "page": 106, "heading": "4.13 Learned sparse retrieval — term weights predicted by a transformer encoder"}
+    - {"line": 1824, "page": 107, "heading": "4.14 Learned sparse retrieval — pruning of low-weight expansion terms"}
+    - {"line": 1841, "page": 108, "heading": "4.15 Learned sparse retrieval — inverted-index serving of neural weights"}
+    - {"line": 1860, "page": 109, "heading": "4.16 Learned sparse retrieval — inverted-index serving of neural weights"}
+    - {"line": 1875, "page": 110, "heading": "4.17 Learned sparse retrieval — document expansion with predicted terms"}
+    - {"line": 1890, "page": 111, "heading": "4.18 Learned sparse retrieval — pruning of low-weight expansion terms"}
+    - {"line": 1907, "page": 112, "heading": "4.19 Learned sparse retrieval — inverted-index serving of neural weights"}
+    - {"line": 1924, "page": 113, "heading": "4.20 Learned sparse retrieval — pruning of low-weight expansion terms"}
+    - {"line": 1941, "page": 114, "heading": "4.21 Learned sparse retrieval — pruning of low-weight expansion terms"}
+    - {"line": 1960, "page": 115, "heading": "4.22 Learned sparse retrieval — term weights predicted by a transformer encoder"}
+  more_headings: 439

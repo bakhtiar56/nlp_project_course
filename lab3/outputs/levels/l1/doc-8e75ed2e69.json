@@ -1,0 +1,70 @@
+{
+  "document_id": "doc-8e75ed2e69",
+  "path": "data/instructions/setup_python_env.md",
+  "folder": "instructions",
+  "title": "How to set up the Python environment for the labs",
+  "description": "Step-by-step guide to setting up the Python environment for the labs: install Python, create and activate a venv, install dependencies, configure environment variables, and run tests.",
+  "summary": "A how-to guide for setting up the Python lab environment: install Python 3.11, create a virtual environment with python -m venv, activate it on Windows or macOS/Linux, install pinned dependencies with pip, copy .env.example to .env with an API key (never commit .env), and run tests with pytest -q. Includes troubleshooting for pip not being recognized and SSL errors behind a university proxy.",
+  "keywords": [
+    "Python",
+    "venv",
+    "virtual environment",
+    "pip",
+    "requirements.txt",
+    "pytest",
+    "environment variables",
+    "API key",
+    "troubleshooting",
+    "SSL proxy"
+  ],
+  "content_hash": "sha256:8e75ed2e6977bbdab8b8ab20ac2761ce9b203a62981f49cdc04dea2a1a1ee33d",
+  "n_lines": 15,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-8e75ed2e69#s01",
+      "title": "Title",
+      "start_line": 1,
+      "end_line": 1,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title: How to set up the Python environment for the labs.",
+      "fragment_ids": [
+        "doc-8e75ed2e69#f001"
+      ]
+    },
+    {
+      "section_id": "doc-8e75ed2e69#s02",
+      "title": "Setup steps",
+      "start_line": 3,
+      "end_line": 11,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Install Python 3.11, create a virtual environment, activate it (Windows or macOS/Linux), install pinned dependencies, copy .env.example to .env with an API key, and run tests with pytest -q.",
+      "fragment_ids": [
+        "doc-8e75ed2e69#f002"
+      ]
+    },
+    {
+      "section_id": "doc-8e75ed2e69#s03",
+      "title": "Troubleshooting",
+      "start_line": 13,
+      "end_line": 15,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Troubleshooting for 'pip is not recognized' (reopen terminal) and SSL errors behind the university proxy (set HTTPS_PROXY).",
+      "fragment_ids": [
+        "doc-8e75ed2e69#f003"
+      ]
+    }
+  ],
+  "n_fragments": 3,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 1,
+    "sections_chosen": 3
+  },
+  "built_at": "2026-12-02T15:17:54+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

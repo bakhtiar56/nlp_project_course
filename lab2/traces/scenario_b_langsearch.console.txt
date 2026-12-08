@@ -1,0 +1,48 @@
+created scenario-b-langsearch (status queued, thread thread-scenario-b-langsearch)
+== B2 run (real web search)
+[mcp_es] index=lab2-excerpts es=http://localhost:9200 workspace=D:\fall26\nlp\lab2\workspace
+[scenario-b-langsearch] run 1: started
+  → load_skill, task_status
+  → web_search, web_search, web_search, web_search
+  → select_sources
+  → web_fetch, web_fetch, web_fetch, web_fetch, web_fetch, web_fetch, web_fetch
+  → read_lines, read_lines, read_lines, read_lines, read_lines
+  → read_lines, read_lines, read_lines, read_lines, read_lines
+  → read_lines, read_lines, read_lines, read_lines, read_lines
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines, read_lines
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence, record_evidence
+  → read_lines, read_lines, read_lines, read_lines, read_lines
+  → read_lines, read_lines, read_lines, read_lines, read_lines
+  → read_lines, read_lines, read_lines, read_lines, read_lines
+  → read_lines, read_lines, read_lines, read_lines, read_lines
+  → record_evidence, record_evidence
+  → record_evidence
+  → record_evidence, record_evidence
+  → record_evidence
+  → read_lines
+  → record_evidence
+  → record_evidence
+  → record_evidence
+  → write_section, write_section, write_section, write_section
+  → update_progress
+  → complete_task
+  agent: Task complete. Here's a summary of what was done:
+
+## Research Summary: State-Storage Approaches for LLM Agents
+
+**Overview written** at `reports/scenario-b-langsearch/overview.md` with 4 sections:
+
+1. **Introduction** — Establishes that LLMs are stateless by design (zero carry-forward between infer…[+1037 chars]
+[scenario-b-langsearch] COMPLETED. final report: reports/scenario-b-langsearch/final_report.md
+scenario-b-langsearch [web] status=completed (completion criteria met) runs=1
+  goal: Research state-storage approaches for LLM agents. Find sources yourself, study them, compare limitations and write an evidence-backed overview. Stay within budg
+  evidence=12 sections=['introduction', 'state-storage-approaches', 'limitations-comparison', 'unverified'] compactions=4 queue={'discovered': 24, 'done': 5, 'error': 2}
+  coverage data/web/leapnonprofit.org/building-persistent-llm-agents-a-practical-guide-t-u-6dfc1923.md: 0 pages / 154 lines
+  coverage data/web/tianpan.co/stateful-vs-stateless-ai-features-the-architectura-u-982df1b1.md: 0 pages / 91 lines
+  coverage data/web/dreaming.press/langgraph-checkpointer-postgres-vs-redis-backend-c-u-af8f2a01.md: 0 pages / 113 lines
+  coverage data/web/fast.io/best-database-solutions-for-ai-agents-2026-beyond--u-0d2be0d6.md: 0 pages / 142 lines
+  coverage data/web/dev.to/beyond-chatbot-wrappers-designing-velocity-archite-u-30e7492a.md: 0 pages / 169 lines
+  budget: tokens=368996/2500000, model_calls=22/70, tool_calls=67/400, search_calls=4/8, http_requests=9/35, download_bytes=1014053/10000000, wall_seconds=229/5400.0
+  plan: [done] Fetch and read 5 web pages on LLM agent state storage; [done] Record evidence from all 5 sources; [done] Write overview sections (introduction, approaches, limitations comparison, unverified); [doing] Complete task

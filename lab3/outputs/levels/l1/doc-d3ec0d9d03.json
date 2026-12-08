@@ -1,0 +1,107 @@
+{
+  "document_id": "doc-d3ec0d9d03",
+  "path": "data/meetings/sprint_review_2026-10-16.txt",
+  "folder": "meetings",
+  "title": "Sprint review - 16 Oct 2026",
+  "description": "Sprint review meeting notes from 16 Oct 2026 covering done items, not done items, discussion, and action items.",
+  "summary": "Sprint review notes from 16 Oct 2026. Done: ingestion script reads markdown and txt, Elasticsearch index created with english analyzer, 23 evaluation queries drafted (target 20). Not done: agent cannot yet move files, duplicate notes files from two teams overwrite each other. Discussion: BM25 alone misses synonyms; keep lexical search for Lab 1 and add embeddings later. Action items: fix filename collisions with team prefix, add a catalog file with stable ids.",
+  "keywords": [
+    "sprint review",
+    "ingestion script",
+    "Elasticsearch",
+    "english analyzer",
+    "evaluation queries",
+    "BM25",
+    "lexical search",
+    "embeddings",
+    "filename collisions",
+    "catalog",
+    "stable ids"
+  ],
+  "content_hash": "sha256:d3ec0d9d0324a43d6c363f8eea4733eb7d5cedc75e9fe5adfa65c0fe2f04c278",
+  "n_lines": 20,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-d3ec0d9d03#s01",
+      "title": "Title",
+      "start_line": 1,
+      "end_line": 1,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title: Sprint review - 16 Oct 2026.",
+      "fragment_ids": [
+        "doc-d3ec0d9d03#f001"
+      ]
+    },
+    {
+      "section_id": "doc-d3ec0d9d03#s02",
+      "title": "Present",
+      "start_line": 3,
+      "end_line": 3,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Attendees: whole team.",
+      "fragment_ids": [
+        "doc-d3ec0d9d03#f002"
+      ]
+    },
+    {
+      "section_id": "doc-d3ec0d9d03#s03",
+      "title": "Done",
+      "start_line": 5,
+      "end_line": 8,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Ingestion script reads markdown and txt notes; Elasticsearch index created with english analyzer; 23 evaluation queries drafted (target was 20).",
+      "fragment_ids": [
+        "doc-d3ec0d9d03#f003"
+      ]
+    },
+    {
+      "section_id": "doc-d3ec0d9d03#s04",
+      "title": "Not done",
+      "start_line": 10,
+      "end_line": 12,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Agent cannot yet move files between folders; duplicate notes files from two teams have the same name and overwrite each other.",
+      "fragment_ids": [
+        "doc-d3ec0d9d03#f004"
+      ]
+    },
+    {
+      "section_id": "doc-d3ec0d9d03#s05",
+      "title": "Discussion",
+      "start_line": 14,
+      "end_line": 16,
+      "page_start": null,
+      "page_end": null,
+      "summary": "BM25 alone misses synonyms like 'index' vs 'catalog'; agreed to keep lexical search for Lab 1 and add embeddings later.",
+      "fragment_ids": [
+        "doc-d3ec0d9d03#f005"
+      ]
+    },
+    {
+      "section_id": "doc-d3ec0d9d03#s06",
+      "title": "Action items",
+      "start_line": 18,
+      "end_line": 20,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Fix filename collisions: never overwrite, rename with team prefix; add a catalog file with stable ids.",
+      "fragment_ids": [
+        "doc-d3ec0d9d03#f006"
+      ]
+    }
+  ],
+  "n_fragments": 6,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 0,
+    "sections_chosen": 6
+  },
+  "built_at": "2026-12-02T15:17:54+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

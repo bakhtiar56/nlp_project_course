@@ -1,0 +1,104 @@
+{
+  "document_id": "doc-3a82fc9deb",
+  "path": "data/projects/proj_semantic_search_proposal.md",
+  "folder": "projects",
+  "title": "Project proposal: Semantic search for course materials",
+  "description": "A project proposal for building a semantic search service over course materials, including goals, scope, deliverables, team and timeline, and risks.",
+  "summary": "This project proposal outlines building a search service that answers student questions over lecture notes, slides, and assignments, returning exact passages with source files. The scope covers three phases: lexical search with Elasticsearch (BM25), dense embeddings and hybrid ranking, and navigational search. Deliverables include an ingestion pipeline, search API and CLI, and an evaluation set of 50 queries. The team is four students over eight weeks with a week 4 demo.",
+  "keywords": [
+    "semantic search",
+    "project proposal",
+    "elasticsearch",
+    "bm25",
+    "embeddings",
+    "hybrid ranking",
+    "navigational search",
+    "ingestion pipeline"
+  ],
+  "content_hash": "sha256:3a82fc9deb037c9ca568769853c8700f4f76d62f748338a670bb7d40fa377983",
+  "n_lines": 21,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-3a82fc9deb#s01",
+      "title": "Project proposal: Semantic search for course materials",
+      "start_line": 1,
+      "end_line": 2,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Title of the project proposal for semantic search over course materials.",
+      "fragment_ids": [
+        "doc-3a82fc9deb#f001"
+      ]
+    },
+    {
+      "section_id": "doc-3a82fc9deb#s02",
+      "title": "Goal",
+      "start_line": 3,
+      "end_line": 6,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Build a search service that answers student questions over lecture notes, slides and assignments, returning the exact passage and its source file.",
+      "fragment_ids": [
+        "doc-3a82fc9deb#f002"
+      ]
+    },
+    {
+      "section_id": "doc-3a82fc9deb#s03",
+      "title": "Scope",
+      "start_line": 7,
+      "end_line": 11,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Three phases: Phase 1 lexical search with Elasticsearch (BM25) over curated excerpts, Phase 2 dense embeddings and hybrid ranking, Phase 3 navigational search to jump from a hit to the folder and neighbouring lines.",
+      "fragment_ids": [
+        "doc-3a82fc9deb#f003"
+      ]
+    },
+    {
+      "section_id": "doc-3a82fc9deb#s04",
+      "title": "Deliverables",
+      "start_line": 12,
+      "end_line": 15,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Ingestion pipeline with document catalog (stable document ids), search API and CLI client, and evaluation set of 50 queries with relevance judgments.",
+      "fragment_ids": [
+        "doc-3a82fc9deb#f004"
+      ]
+    },
+    {
+      "section_id": "doc-3a82fc9deb#s05",
+      "title": "Team and timeline",
+      "start_line": 16,
+      "end_line": 19,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Four students, eight weeks, with a milestone demo in week 4.",
+      "fragment_ids": [
+        "doc-3a82fc9deb#f005"
+      ]
+    },
+    {
+      "section_id": "doc-3a82fc9deb#s06",
+      "title": "Risks",
+      "start_line": 20,
+      "end_line": 21,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Notes are inconsistent in format; some files are empty or duplicated.",
+      "fragment_ids": [
+        "doc-3a82fc9deb#f006"
+      ]
+    }
+  ],
+  "n_fragments": 6,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 6,
+    "sections_chosen": 6
+  },
+  "built_at": "2026-12-02T15:15:26+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

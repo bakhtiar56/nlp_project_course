@@ -1,0 +1,106 @@
+{
+  "document_id": "doc-5e531cfb51",
+  "path": "data/distributed/raft_consensus_lecture.md",
+  "folder": "distributed",
+  "title": "Lecture: Raft consensus",
+  "description": "Study notes on the Raft consensus algorithm, covering the replication model, elections, partitions, client semantics, and operations.",
+  "summary": "These study notes cover Raft consensus: linearizable reads through the leader or leases, quorum reads/writes with R+W>N, two-phase commit, membership changes in two phases, heartbeats, hinted handoff, log compaction with snapshots, vector clocks, idempotency keys, and RPC retries with exponential backoff. It also covers elections (successor selection within two heartbeat intervals), network partitions, client semantics, and operational considerations.",
+  "keywords": [
+    "Raft",
+    "consensus",
+    "quorum",
+    "linearizable reads",
+    "two-phase commit",
+    "log compaction",
+    "heartbeats",
+    "elections",
+    "network partitions",
+    "idempotency keys"
+  ],
+  "content_hash": "sha256:5e531cfb51e50cb8a562b246e89e6c2ef0ad1e1c8fc7317e679de6594d481171",
+  "n_lines": 42,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-5e531cfb51#s01",
+      "title": "Title, intro and Model",
+      "start_line": 1,
+      "end_line": 11,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title and study notes intro, plus the Raft model: linearizable reads via leader or leases, quorum reads/writes (R+W>N), two-phase commit, membership changes in two phases, heartbeats, hinted handoff, log compaction, vector clocks, idempotency keys, and majority agreement on the replicated log.",
+      "fragment_ids": [
+        "doc-5e531cfb51#f001"
+      ]
+    },
+    {
+      "section_id": "doc-5e531cfb51#s02",
+      "title": "Replication",
+      "start_line": 12,
+      "end_line": 17,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Vector clocks, two-phase membership changes, majority agreement on the replicated log, RPC retries with exponential backoff and jitter, idempotency keys, two-phase commit, quorum overlap, and network partitions.",
+      "fragment_ids": [
+        "doc-5e531cfb51#f002"
+      ]
+    },
+    {
+      "section_id": "doc-5e531cfb51#s03",
+      "title": "Elections",
+      "start_line": 18,
+      "end_line": 25,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Network partitions, log compaction, RPC retries, quorum overlap, hinted handoff, linearizable reads, two-phase membership changes, heartbeats, two-phase commit, and successor election within two heartbeat intervals.",
+      "fragment_ids": [
+        "doc-5e531cfb51#f003"
+      ]
+    },
+    {
+      "section_id": "doc-5e531cfb51#s04",
+      "title": "Partitions",
+      "start_line": 26,
+      "end_line": 32,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Idempotency keys, RPC retries, majority agreement on the replicated log, log compaction, network partitions, heartbeats, quorum overlap, two-phase commit, linearizable reads, and hinted handoff.",
+      "fragment_ids": [
+        "doc-5e531cfb51#f004"
+      ]
+    },
+    {
+      "section_id": "doc-5e531cfb51#s05",
+      "title": "Client semantics",
+      "start_line": 33,
+      "end_line": 38,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Majority agreement on the replicated log, linearizable reads, two-phase commit, idempotency keys, vector clocks, log compaction, heartbeats, and two-phase membership changes.",
+      "fragment_ids": [
+        "doc-5e531cfb51#f005"
+      ]
+    },
+    {
+      "section_id": "doc-5e531cfb51#s06",
+      "title": "Operations",
+      "start_line": 39,
+      "end_line": 42,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Heartbeats, network partitions, linearizable reads, log compaction, two-phase commit, and majority agreement on the replicated log.",
+      "fragment_ids": [
+        "doc-5e531cfb51#f006"
+      ]
+    }
+  ],
+  "n_fragments": 6,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 7,
+    "sections_chosen": 6
+  },
+  "built_at": "2026-12-02T15:02:26+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

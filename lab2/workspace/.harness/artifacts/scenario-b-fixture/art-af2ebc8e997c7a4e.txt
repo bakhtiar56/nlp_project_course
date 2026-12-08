@@ -1,0 +1,40 @@
+{
+  ok: true
+  tool: web_fetch
+  url_id: u-8c91a383
+  cached: false
+  final_url: http://127.0.0.1:8765/articles/vector-memory-limitations.html
+  http_status: 200
+  redirects: 0
+  network_requests: 1
+  retries: 0
+  bytes: 2156
+  truncated_body: false
+  title: Vector stores as long-term agent memory — limitations
+  document_path: data/web/127.0.0.1-8765/vector-stores-as-long-term-agent-memory-limitation-u-8c91a383.md
+  document_id: 58a5605b-bdb7-4052-b73d-f3686d49dc2e
+  line_count: 29
+  excerpt: |
+    # Vector stores as long-term agent memory — limitations
+    
+    Source-URL: http://127.0.0.1:8765/articles/vector-memory-limitations.html
+    Final-URL: http://127.0.0.1:8765/articles/vector-memory-limitations.html
+    HTTP-Status: 200
+    Raw-Artifact: art-bbe13049b3349854
+    Raw-SHA256: sha256:cdf700214e83764c4dd950a41b9ef54b54323d2141677cf26b037c7f56243dda
+    Truncated: false
+    Discovered-By: query #2
+    
+    ---
+    
+    Vector stores as long-term agent memory — limitations
+    # Vector stores as long-term agent memory (limitations)
+    This limitations article discusses vector stores as long-term agent memory. In this approach past observations are embedded and retrieved by similarity.
+    In a test with 3 long-running tasks, teams measured resume success of 66 percent and an average of 11k context tokens per step. The authors argue that past observations are embedded and retrieved by similarity works best when combined with key-value 
+  excerpt_is_partial: true
+  links: [4 items]
+    - {"url": "http://127.0.0.1:8765/", "text": "Home", "queue": null}
+    - {"url": "http://127.0.0.1:8765/articles/object-storage-artifacts-benchmarks.html", "text": "Object storage for large agent artifacts (benchmarks)", "queue": null}
+    - {"url": "http://127.0.0.1:8765/articles/filesystem-memory-limitations.html", "text": "File-system memory and artifact offloading (limitations)", "queue": null}
+    - {"url": "http://127.0.0.1:8765/articles/postgres-checkpoints-overview.html", "text": "PostgreSQL checkpointers for production agents (overview)", "queue": "u-d6dd7eed:running"}
+  read_more: read_lines('data/web/127.0.0.1-8765/vector-stores-as-long-term-agent-memory-limitation-u-8c91a383.md', 1, 150) / search_document(query, path='data/web/127.0.0.1-8765/vector-stores-as-long-term-agent-memory-limitation-u-8c91a383.md')

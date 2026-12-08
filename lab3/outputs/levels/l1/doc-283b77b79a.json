@@ -1,0 +1,143 @@
+{
+  "document_id": "doc-283b77b79a",
+  "path": "data/storage/marlin_log_store.md",
+  "folder": "storage",
+  "title": "Marlin Log Store design",
+  "description": "Design notes for Marlin, a log-structured storage engine, covering write path, read path, compaction, configuration, monitoring, failure handling, and operational notes.",
+  "summary": "This document describes Marlin, a log-structured storage engine. It covers the write path (journal, memory table, fsync, tombstones), read path (read amplification, range scans, level size multiplier, write amplification, manifest), compaction (sparse indexes, bloom filters, B-tree splits, checksums), configuration (flush thresholds, level size multipliers), monitoring (counters for stalled writes, pending compaction, cache hit ratio), failure handling (checksums, known limitations LIM-03 and LIM-04), and operational notes (flush sizes, bulk loading, page caches).",
+  "keywords": [
+    "Marlin",
+    "log-structured storage",
+    "LSM tree",
+    "compaction",
+    "write path",
+    "read path",
+    "tombstone",
+    "bloom filter",
+    "checksum",
+    "fsync",
+    "manifest"
+  ],
+  "content_hash": "sha256:283b77b79a97201c497eb39dc3aff27089f3c07d5dc8a3a42db7dfd11e87b540",
+  "n_lines": 61,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-283b77b79a#s01",
+      "title": "Title and overview",
+      "start_line": 1,
+      "end_line": 4,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title and brief description of Marlin Log Store design notes.",
+      "fragment_ids": [
+        "doc-283b77b79a#f001"
+      ]
+    },
+    {
+      "section_id": "doc-283b77b79a#s02",
+      "title": "Overview",
+      "start_line": 5,
+      "end_line": 11,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Overview: write path appends mutations to a log before applying to memory table, level size multiplier, B-tree nodes, manifest file, background compaction, copy-on-write trees, page caches, bulk loading, and tombstones.",
+      "fragment_ids": [
+        "doc-283b77b79a#f002"
+      ]
+    },
+    {
+      "section_id": "doc-283b77b79a#s03",
+      "title": "Write path",
+      "start_line": 12,
+      "end_line": 18,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Write path: range scans, copy-on-write trees, page caches, journal flush to stable media, fsync cadence, tombstones, and background compaction.",
+      "fragment_ids": [
+        "doc-283b77b79a#f003"
+      ]
+    },
+    {
+      "section_id": "doc-283b77b79a#s04",
+      "title": "Read path",
+      "start_line": 19,
+      "end_line": 25,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Read path: read amplification, range scans, level size multiplier, tombstones, write amplification, counters, manifest, bulk loading, and copy-on-write trees.",
+      "fragment_ids": [
+        "doc-283b77b79a#f004"
+      ]
+    },
+    {
+      "section_id": "doc-283b77b79a#s05",
+      "title": "Compaction",
+      "start_line": 26,
+      "end_line": 32,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Compaction: write amplification, sparse indexes, bloom filters, B-tree splits, checksums, range scans, page caches, tombstones, write path, manifest, and level size multiplier.",
+      "fragment_ids": [
+        "doc-283b77b79a#f005"
+      ]
+    },
+    {
+      "section_id": "doc-283b77b79a#s06",
+      "title": "Configuration",
+      "start_line": 33,
+      "end_line": 39,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Configuration: copy-on-write trees, background compaction, range scans, tombstones, sparse indexes, bloom filters, memory table flush at 16 MB, write amplification, manifest, B-tree splits, and bulk loading.",
+      "fragment_ids": [
+        "doc-283b77b79a#f006"
+      ]
+    },
+    {
+      "section_id": "doc-283b77b79a#s07",
+      "title": "Monitoring",
+      "start_line": 40,
+      "end_line": 47,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Monitoring: tombstones, copy-on-write trees, sparse indexes, bloom filters, counters for stalled writes, pending compaction bytes, cache hit ratio, read amplification, page caches, range scans, write amplification, and B-tree splits.",
+      "fragment_ids": [
+        "doc-283b77b79a#f007"
+      ]
+    },
+    {
+      "section_id": "doc-283b77b79a#s08",
+      "title": "Failure handling",
+      "start_line": 48,
+      "end_line": 54,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Failure handling: checksums per block, B-tree splits, copy-on-write trees, tombstones, range scans, memory table flush at 4 MB, write amplification, background compaction, and known limitation LIM-03 (corrupted segment header checksum).",
+      "fragment_ids": [
+        "doc-283b77b79a#f008"
+      ]
+    },
+    {
+      "section_id": "doc-283b77b79a#s09",
+      "title": "Operational notes",
+      "start_line": 55,
+      "end_line": 61,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Operational notes: range scans, write path, memory table flush at 8 MB, tombstones, bulk loading, page caches, level size multiplier default of 12, write amplification, checksums, background compaction, and known limitation LIM-04 (segment files larger than 2 GiB rejected on 32-bit builds).",
+      "fragment_ids": [
+        "doc-283b77b79a#f009"
+      ]
+    }
+  ],
+  "n_fragments": 9,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 9,
+    "sections_chosen": 9
+  },
+  "built_at": "2026-12-02T15:06:53+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

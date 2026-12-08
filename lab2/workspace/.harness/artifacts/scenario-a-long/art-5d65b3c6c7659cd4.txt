@@ -1,0 +1,23 @@
+{
+  ok: true
+  tool: read_lines
+  path: data/search/search_systems_handbook.md
+  document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+  content_hash: sha256:4dba6fe136c923eca8b2fb5088871e4becc31ed868f69d4970455b3617b4489c
+  lines: [2 items]
+    [0]: 2135
+    [1]: 2142
+  pages: [2 items]
+    [0]: 125
+    [1]: 125
+  line_count: 9251
+  text: |
+    2135| ## Chapter 5: Dense retrieval
+    2136| 
+    2137| ### 5.1 Dense retrieval — domain adaptation with synthetic queries
+    2138| 
+    2139| This section examines how the dual encoder handles contrastive training with in-batch negatives. In the Heron deployment the team documented the approach in design note DN-125-1, which describes the trade-off between recall@100 and embedding latency and records the decision taken after review.
+    2140| 
+    2141| Experiment E-125-21 measured storage per million documents on Basalt-Web. The baseline reached 0.637 and the variant using domain adaptation with synthetic queries reached 0.697 (+0.06), averaged over 7 runs with 1000 judged queries. The authors note that the difference was statistically significant at p < 0.05.
+    2142| 
+  more: true

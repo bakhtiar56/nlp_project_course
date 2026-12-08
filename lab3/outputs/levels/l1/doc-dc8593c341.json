@@ -1,0 +1,147 @@
+{
+  "document_id": "doc-dc8593c341",
+  "path": "data/search/search_eval_lab_handout.txt",
+  "folder": "search",
+  "title": "Search evaluation lab handout",
+  "description": "Lab handout on search evaluation covering motivation, indexing, query processing, scoring, vector retrieval, evaluation, and practical advice.",
+  "summary": "The handout covers search and information retrieval concepts: chunking, phrase queries with positional postings, navigational index, dense retrieval with cosine similarity, HNSW approximate nearest neighbours, search-after cursor pagination, BM25 scoring, hybrid retrieval with RRF, keyword fields for exact match, inverted index, highlighting, query expansion, judged queries and precision at k, analyzers, and practical advice on combining lexical and vector search.",
+  "keywords": [
+    "search",
+    "information retrieval",
+    "BM25",
+    "dense retrieval",
+    "HNSW",
+    "inverted index",
+    "hybrid retrieval",
+    "RRF",
+    "query expansion",
+    "precision at k",
+    "analyzers",
+    "search-after cursor",
+    "navigational index",
+    "chunking",
+    "phrase queries"
+  ],
+  "content_hash": "sha256:dc8593c341d3c3fd77d9c7e947c2bd5634e5fb0277d5816757bb3c7e18d0b3bf",
+  "n_lines": 46,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-dc8593c341#s01",
+      "title": "Title",
+      "start_line": 1,
+      "end_line": 1,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title: SEARCH EVALUATION LAB HANDOUT.",
+      "fragment_ids": [
+        "doc-dc8593c341#f001"
+      ]
+    },
+    {
+      "section_id": "doc-dc8593c341#s02",
+      "title": "Introduction",
+      "start_line": 3,
+      "end_line": 3,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Introductory line describing the document as study notes on search evaluation lab handout.",
+      "fragment_ids": [
+        "doc-dc8593c341#f002"
+      ]
+    },
+    {
+      "section_id": "doc-dc8593c341#s03",
+      "title": "Motivation",
+      "start_line": 5,
+      "end_line": 10,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Chunking, phrase queries with positional postings, navigational index, dense retrieval with cosine similarity, HNSW approximate nearest neighbours, search-after cursor pagination, BM25 scoring, hybrid retrieval with RRF.",
+      "fragment_ids": [
+        "doc-dc8593c341#f003"
+      ]
+    },
+    {
+      "section_id": "doc-dc8593c341#s04",
+      "title": "Indexing",
+      "start_line": 11,
+      "end_line": 15,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Keyword fields for exact match, dense retrieval, inverted index, highlighting, query expansion, judged queries and precision at k.",
+      "fragment_ids": [
+        "doc-dc8593c341#f004"
+      ]
+    },
+    {
+      "section_id": "doc-dc8593c341#s05",
+      "title": "Query processing",
+      "start_line": 16,
+      "end_line": 20,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Analyzers, BM25 scoring, search-after cursor pagination, hybrid retrieval with RRF, inverted index, navigational index.",
+      "fragment_ids": [
+        "doc-dc8593c341#f005"
+      ]
+    },
+    {
+      "section_id": "doc-dc8593c341#s06",
+      "title": "Scoring",
+      "start_line": 21,
+      "end_line": 27,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Chunking, keyword fields, inverted index, judged queries and precision at k, hybrid retrieval with RRF, navigational index, query expansion, dense retrieval, highlighting, analyzers.",
+      "fragment_ids": [
+        "doc-dc8593c341#f006"
+      ]
+    },
+    {
+      "section_id": "doc-dc8593c341#s07",
+      "title": "Vector retrieval",
+      "start_line": 28,
+      "end_line": 34,
+      "page_start": null,
+      "page_end": null,
+      "summary": "BM25 scoring, keyword fields, HNSW approximate nearest neighbours, inverted index, navigational index, chunking, search-after cursor pagination, highlighting, judged queries and precision at k, phrase queries with positional postings.",
+      "fragment_ids": [
+        "doc-dc8593c341#f007"
+      ]
+    },
+    {
+      "section_id": "doc-dc8593c341#s08",
+      "title": "Evaluation",
+      "start_line": 35,
+      "end_line": 39,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Dense retrieval, keyword fields, analyzers, query expansion, BM25 scoring, navigational index.",
+      "fragment_ids": [
+        "doc-dc8593c341#f008"
+      ]
+    },
+    {
+      "section_id": "doc-dc8593c341#s09",
+      "title": "Practical advice",
+      "start_line": 40,
+      "end_line": 46,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Highlighting, hybrid retrieval with RRF, keyword fields, phrase queries with positional postings, chunking, query expansion, HNSW, BM25 scoring, inverted index, analyzers, navigational index, judged queries and precision at k.",
+      "fragment_ids": [
+        "doc-dc8593c341#f009"
+      ]
+    }
+  ],
+  "n_fragments": 9,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 8,
+    "sections_chosen": 9
+  },
+  "built_at": "2026-12-02T15:17:54+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

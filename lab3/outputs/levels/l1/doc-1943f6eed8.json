@@ -1,0 +1,147 @@
+{
+  "document_id": "doc-1943f6eed8",
+  "path": "data/storage/lsm_tuning_guide.txt",
+  "folder": "storage",
+  "title": "LSM Tuning Guide",
+  "description": "Notes on an LSM storage engine and how it stores data on disk, covering overview, write path, read path, compaction, configuration, monitoring, failure handling, and operational notes.",
+  "summary": "The LSM Tuning Guide describes an LSM storage engine: recent writes are kept in an in-memory table and flushed to immutable sorted files at size thresholds (32 MB, 64 MB, 16 MB mentioned across sections). Range scans merge iterators from the memory table and overlapping levels. Page caches hold hot blocks with checksums verified per block on every read. Background compaction merges overlapping files, discards shadowed versions, and drops tombstones older than the grace period. Read amplification grows with levels consulted; write amplification measures byte rewrites. The write path appends mutations to a log before applying to the memory table. Sorted files carry sparse indexes and bloom filters. Bulk loading bypasses the memory table. The manifest lists live sorted files atomically after compaction. Known limitations include LIM-06 (memtable beyond 256 MB lengthens recovery) and LIM-07 (write stalls reported only after 5 seconds).",
+  "keywords": [
+    "LSM",
+    "storage engine",
+    "memtable",
+    "sorted file",
+    "compaction",
+    "read amplification",
+    "write amplification",
+    "bloom filter",
+    "sparse index",
+    "manifest",
+    "tombstone",
+    "page cache",
+    "checksum",
+    "bulk loading",
+    "write-ahead log"
+  ],
+  "content_hash": "sha256:1943f6eed8d346ef34db2727502802e99ef478ede835860fe75c383eec27de6d",
+  "n_lines": 57,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-1943f6eed8#s01",
+      "title": "Title and description",
+      "start_line": 1,
+      "end_line": 4,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title and one-line description of the LSM tuning guide.",
+      "fragment_ids": [
+        "doc-1943f6eed8#f001"
+      ]
+    },
+    {
+      "section_id": "doc-1943f6eed8#s02",
+      "title": "Overview",
+      "start_line": 5,
+      "end_line": 10,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Engine overview: in-memory table flushed to immutable sorted files, range scans merging iterators, page caches, checksums, counters for stalled writes and compaction bytes, read and write amplification.",
+      "fragment_ids": [
+        "doc-1943f6eed8#f002"
+      ]
+    },
+    {
+      "section_id": "doc-1943f6eed8#s03",
+      "title": "Write path",
+      "start_line": 11,
+      "end_line": 17,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Write path: compaction, page caches, checksums, write-ahead log, memtable flush thresholds (32 MB, 64 MB), sorted file indexes and bloom filters, bulk loading, B-tree node splits, read amplification.",
+      "fragment_ids": [
+        "doc-1943f6eed8#f003"
+      ]
+    },
+    {
+      "section_id": "doc-1943f6eed8#s04",
+      "title": "Read path",
+      "start_line": 18,
+      "end_line": 23,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Read path: level size multiplier, counters, bulk loading, copy-on-write trees, manifest file, read amplification, checksums, B-tree node splits.",
+      "fragment_ids": [
+        "doc-1943f6eed8#f004"
+      ]
+    },
+    {
+      "section_id": "doc-1943f6eed8#s05",
+      "title": "Compaction",
+      "start_line": 24,
+      "end_line": 30,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Compaction: page caches, bulk loading, tombstones, checksums, write amplification, range scans, write-ahead log, memtable flush thresholds (16 MB), manifest, level size multiplier (default 8).",
+      "fragment_ids": [
+        "doc-1943f6eed8#f005"
+      ]
+    },
+    {
+      "section_id": "doc-1943f6eed8#s06",
+      "title": "Configuration",
+      "start_line": 31,
+      "end_line": 37,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Configuration: page caches, tombstones, bulk loading, counters, write amplification, copy-on-write trees, sparse indexes, bloom filters, write-ahead log, known limitation LIM-06 (memtable beyond 256 MB lengthens recovery).",
+      "fragment_ids": [
+        "doc-1943f6eed8#f006"
+      ]
+    },
+    {
+      "section_id": "doc-1943f6eed8#s07",
+      "title": "Monitoring",
+      "start_line": 38,
+      "end_line": 45,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Monitoring: checksums, copy-on-write trees, write amplification, page caches, B-tree node splits, manifest, write-ahead log, compaction, counters, read amplification, known limitation LIM-07 (write stalls reported only after 5 seconds).",
+      "fragment_ids": [
+        "doc-1943f6eed8#f007"
+      ]
+    },
+    {
+      "section_id": "doc-1943f6eed8#s08",
+      "title": "Failure handling",
+      "start_line": 46,
+      "end_line": 51,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Failure handling: tombstones, copy-on-write trees, B-tree node splits, level size multiplier, page caches, memtable flush thresholds (64 MB), range scans, write-ahead log.",
+      "fragment_ids": [
+        "doc-1943f6eed8#f008"
+      ]
+    },
+    {
+      "section_id": "doc-1943f6eed8#s09",
+      "title": "Operational notes",
+      "start_line": 52,
+      "end_line": 57,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Operational notes: page caches, read amplification, manifest, memtable flush thresholds (32 MB), compaction, bulk loading, write-ahead log, sparse indexes, bloom filters, write amplification, counters.",
+      "fragment_ids": [
+        "doc-1943f6eed8#f009"
+      ]
+    }
+  ],
+  "n_fragments": 9,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 9,
+    "sections_chosen": 9
+  },
+  "built_at": "2026-12-02T15:13:34+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

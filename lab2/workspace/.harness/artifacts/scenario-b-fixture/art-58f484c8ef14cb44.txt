@@ -1,0 +1,40 @@
+{
+  ok: true
+  tool: web_fetch
+  url_id: u-e67e983d
+  cached: false
+  final_url: http://127.0.0.1:8765/articles/vector-memory-overview.html
+  http_status: 200
+  redirects: 0
+  network_requests: 1
+  retries: 0
+  bytes: 2116
+  truncated_body: false
+  title: Vector stores as long-term agent memory — overview
+  document_path: data/web/127.0.0.1-8765/vector-stores-as-long-term-agent-memory-overview-u-e67e983d.md
+  document_id: 2830173b-476d-46cc-ae6e-61ef18d1a6cf
+  line_count: 29
+  excerpt: |
+    # Vector stores as long-term agent memory — overview
+    
+    Source-URL: http://127.0.0.1:8765/articles/vector-memory-overview.html
+    Final-URL: http://127.0.0.1:8765/articles/vector-memory-overview.html
+    HTTP-Status: 200
+    Raw-Artifact: art-33c53e6549ce51d6
+    Raw-SHA256: sha256:14484d653678994f5e2d19ac2c1067ea2b892cae7ab9ac638714c6e4c19c6a8b
+    Truncated: false
+    Discovered-By: query #2
+    
+    ---
+    
+    Vector stores as long-term agent memory — overview
+    # Vector stores as long-term agent memory (overview)
+    This overview article discusses vector stores as long-term agent memory. In this approach past observations are embedded and retrieved by similarity.
+    In a test with 5 long-running tasks, teams measured resume success of 83 percent and an average of 27k context tokens per step. The authors argue that past observations are embedded and retrieved by similarity works best when combined with file-system memory and artif
+  excerpt_is_partial: true
+  links: [4 items]
+    - {"url": "http://127.0.0.1:8765/", "text": "Home", "queue": null}
+    - {"url": "http://127.0.0.1:8765/articles/postgres-checkpoints-limitations.html", "text": "PostgreSQL checkpointers for production agents (limitations)", "queue": "u-f85e33be:done"}
+    - {"url": "http://127.0.0.1:8765/articles/filesystem-memory-benchmarks.html", "text": "File-system memory and artifact offloading (benchmarks)", "queue": null}
+    - {"url": "http://127.0.0.1:8765/articles/episodic-memory-benchmarks.html", "text": "Episodic memory of past tasks (benchmarks)", "queue": null}
+  read_more: read_lines('data/web/127.0.0.1-8765/vector-stores-as-long-term-agent-memory-overview-u-e67e983d.md', 1, 150) / search_document(query, path='data/web/127.0.0.1-8765/vector-stores-as-long-term-agent-memory-overview-u-e67e983d.md')

@@ -1,0 +1,39 @@
+{
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "CHARS_PER_TOKEN": 3.0,
+  "template_overhead_tokens": 16,
+  "rows": [
+    {
+      "sample": "handbook_prose",
+      "chars": 12000,
+      "provider_tokens": 2888,
+      "estimate": 3138,
+      "chars_per_token": 4.16,
+      "estimate_over_actual": 1.087
+    },
+    {
+      "sample": "tool_result_json",
+      "chars": 6145,
+      "provider_tokens": 1550,
+      "estimate": 1707,
+      "chars_per_token": 3.96,
+      "estimate_over_actual": 1.101
+    },
+    {
+      "sample": "web_page_text",
+      "chars": 7571,
+      "provider_tokens": 1499,
+      "estimate": 1684,
+      "chars_per_token": 5.05,
+      "estimate_over_actual": 1.123
+    },
+    {
+      "sample": "mixed_symbols",
+      "chars": 10594,
+      "provider_tokens": 6395,
+      "estimate": 7445,
+      "chars_per_token": 1.66,
+      "estimate_over_actual": 1.164
+    }
+  ]
+}

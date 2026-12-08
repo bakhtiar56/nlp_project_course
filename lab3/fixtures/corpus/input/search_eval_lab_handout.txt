@@ -1,0 +1,46 @@
+SEARCH EVALUATION LAB HANDOUT
+
+Study notes on search evaluation lab handout.
+
+Motivation:
+Chunking long documents into passages improves vector search but loses some document-level context. Phrase queries need positional postings so that adjacent terms can be verified.
+A navigational index stores document summaries and tables of contents next to the passages. Dense retrieval embeds queries and passages into the same vector space and compares them by cosine similarity.
+Approximate nearest neighbour graphs such as HNSW trade a little recall for much lower latency. Pagination with a stable sort and a search-after cursor avoids skipping or repeating results.
+BM25 scores a document by term frequency, inverse document frequency and a length normalization factor. Hybrid retrieval combines lexical and vector scores, for example with reciprocal rank fusion.
+
+Indexing:
+Exact-match search for identifiers and error codes is better served by keyword fields than by embeddings. Dense retrieval embeds queries and passages into the same vector space and compares them by cosine similarity.
+An inverted index maps each term to the documents that contain it. Highlighting returns the matching fragment so the reader can verify why a result was returned.
+Query expansion adds related terms, which can improve recall but may hurt precision. Evaluation uses judged queries; precision at k only looks at the first k results.
+
+Query processing:
+Analyzers lowercase, tokenize and optionally stem terms before they are written to the index. BM25 scores a document by term frequency, inverse document frequency and a length normalization factor.
+Pagination with a stable sort and a search-after cursor avoids skipping or repeating results. Hybrid retrieval combines lexical and vector scores, for example with reciprocal rank fusion.
+An inverted index maps each term to the documents that contain it. A navigational index stores document summaries and tables of contents next to the passages.
+
+Scoring:
+Chunking long documents into passages improves vector search but loses some document-level context. Exact-match search for identifiers and error codes is better served by keyword fields than by embeddings.
+An inverted index maps each term to the documents that contain it. Evaluation uses judged queries; precision at k only looks at the first k results.
+Hybrid retrieval combines lexical and vector scores, for example with reciprocal rank fusion. A navigational index stores document summaries and tables of contents next to the passages.
+Query expansion adds related terms, which can improve recall but may hurt precision. Dense retrieval embeds queries and passages into the same vector space and compares them by cosine similarity.
+Highlighting returns the matching fragment so the reader can verify why a result was returned. Analyzers lowercase, tokenize and optionally stem terms before they are written to the index.
+
+Vector retrieval:
+BM25 scores a document by term frequency, inverse document frequency and a length normalization factor. Exact-match search for identifiers and error codes is better served by keyword fields than by embeddings.
+Approximate nearest neighbour graphs such as HNSW trade a little recall for much lower latency. An inverted index maps each term to the documents that contain it.
+A navigational index stores document summaries and tables of contents next to the passages. Chunking long documents into passages improves vector search but loses some document-level context.
+Pagination with a stable sort and a search-after cursor avoids skipping or repeating results. Highlighting returns the matching fragment so the reader can verify why a result was returned.
+Evaluation uses judged queries; precision at k only looks at the first k results. Phrase queries need positional postings so that adjacent terms can be verified.
+
+Evaluation:
+Dense retrieval embeds queries and passages into the same vector space and compares them by cosine similarity. Exact-match search for identifiers and error codes is better served by keyword fields than by embeddings.
+Analyzers lowercase, tokenize and optionally stem terms before they are written to the index. Query expansion adds related terms, which can improve recall but may hurt precision.
+BM25 scores a document by term frequency, inverse document frequency and a length normalization factor. A navigational index stores document summaries and tables of contents next to the passages.
+
+Practical advice:
+Highlighting returns the matching fragment so the reader can verify why a result was returned. Hybrid retrieval combines lexical and vector scores, for example with reciprocal rank fusion.
+Exact-match search for identifiers and error codes is better served by keyword fields than by embeddings. Phrase queries need positional postings so that adjacent terms can be verified.
+Chunking long documents into passages improves vector search but loses some document-level context. Query expansion adds related terms, which can improve recall but may hurt precision.
+Approximate nearest neighbour graphs such as HNSW trade a little recall for much lower latency. BM25 scores a document by term frequency, inverse document frequency and a length normalization factor.
+An inverted index maps each term to the documents that contain it. Analyzers lowercase, tokenize and optionally stem terms before they are written to the index.
+A navigational index stores document summaries and tables of contents next to the passages. Evaluation uses judged queries; precision at k only looks at the first k results.

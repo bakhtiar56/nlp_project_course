@@ -1,0 +1,108 @@
+{
+  ok: true
+  tool: search_document
+  query: vendor claim V-
+  scope: data/search
+  total_hits: 20
+  offset: 0
+  hits: [20 items]
+    - {"path": "data/search/retrieval_claims_memo.md", "document_id": "04467d63-fc16-4c06-90f0-13fd6da5c6e1", "page": null, "line": 1, "snippet": "# Retrieval Claims Replication Memo"}
+    [1]:
+      path: data/search/retrieval_claims_memo.md
+      document_id: 04467d63-fc16-4c06-90f0-13fd6da5c6e1
+      page: 9
+      line: 173
+      snippet: Dispute of H-17: our replication found that linear interpolation (alpha = 0.3) beat reciprocal rank fusion on 3 of 7 collections, so the handbook claim that RRF wins on every collection is not supported.
+    [2]:
+      path: data/search/retrieval_claims_memo.md
+      document_id: 04467d63-fc16-4c06-90f0-13fd6da5c6e1
+      page: 21
+      line: 385
+      snippet: Dispute of H-29: on Tundra-Legal, adding query-time expansion to the learned sparse model improved nDCG@10 from 0.412 to 0.447, contradicting the claim that no query-time expansion is needed.
+    - {"path": "data/search/search_systems_handbook.md", "document_id": "e12d6066-2aa2-484b-a1ee-1d0d38929e78", "page": 141, "line": 2427, "snippet": "Claim H-17: Reciprocal rank fusion outperforms linear score interpolation on every evaluated collection. The handbook states this as settled guidance."}
+    [4]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 322
+      line: 5534
+      snippet: Claim H-29: Learned sparse retrieval needs no query-time expansion because documents are expanded at indexing time. The handbook states this as settled guidance.
+    [5]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 404
+      line: 6921
+      snippet: Limitation: Models cite passages that do not support the claim. Operators reported this in incident review IR-814 and the mitigation adopted was to add a regression test.
+    [6]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 405
+      line: 6940
+      snippet: Limitation: Models cite passages that do not support the claim. Operators reported this in incident review IR-277 and the mitigation adopted was to document the behaviour in the runbook.
+    [7]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 407
+      line: 6974
+      snippet: Limitation: Models cite passages that do not support the claim. Operators reported this in incident review IR-397 and the mitigation adopted was to schedule periodic rebuilds.
+    [8]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 409
+      line: 7010
+      snippet: Limitation: Models cite passages that do not support the claim. Operators reported this in incident review IR-410 and the mitigation adopted was to schedule periodic rebuilds.
+    - {"path": "data/search/search_systems_handbook.md", "document_id": "e12d6066-2aa2-484b-a1ee-1d0d38929e78", "page": 410, "line": 7033, "snippet": "Claim H-41: Doubling the HNSW parameter M from 16 to 32 roughly doubles index memory. The handbook states this as settled guidance."}
+    [10]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 411
+      line: 7046
+      snippet: Limitation: Models cite passages that do not support the claim. Operators reported this in incident review IR-242 and the mitigation adopted was to schedule periodic rebuilds.
+    [11]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 416
+      line: 7129
+      snippet: Limitation: Models cite passages that do not support the claim. Operators reported this in incident review IR-225 and the mitigation adopted was to cap the configuration.
+    [12]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 419
+      line: 7180
+      snippet: Limitation: Models cite passages that do not support the claim. Operators reported this in incident review IR-909 and the mitigation adopted was to document the behaviour in the runbook.
+    [13]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 422
+      line: 7231
+      snippet: Limitation: Models cite passages that do not support the claim. Operators reported this in incident review IR-833 and the mitigation adopted was to document the behaviour in the runbook.
+    [14]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 424
+      line: 7265
+      snippet: Limitation: Models cite passages that do not support the claim. Operators reported this in incident review IR-730 and the mitigation adopted was to schedule periodic rebuilds.
+    [15]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 429
+      line: 7346
+      snippet: Limitation: Models cite passages that do not support the claim. Operators reported this in incident review IR-953 and the mitigation adopted was to add a regression test.
+    [16]:
+      path: data/search/search_systems_handbook.md
+      document_id: e12d6066-2aa2-484b-a1ee-1d0d38929e78
+      page: 466
+      line: 7975
+      snippet: Claim H-52: A semantic cache with a similarity threshold of 0.92 never returns an answer to a different question. The handbook states this as settled guidance.
+    - {"path": "data/search/vendor_benchmark_notes.md", "document_id": "0a084635-7429-477b-9d3a-c2f4b2df9eb4", "page": null, "line": 1, "snippet": "# Vendor Benchmark Notes: managed vector search offerings"}
+    [18]:
+      path: data/search/vendor_benchmark_notes.md
+      document_id: 0a084635-7429-477b-9d3a-c2f4b2df9eb4
+      page: 5
+      line: 95
+      snippet: Vendor claim V-3: p99 query latency is 12 ms at 10 million vectors. Our own load test on the same tier measured a p99 of 31 ms, so the vendor figure is disputed.
+    - {"path": "data/search/vendor_benchmark_notes.md", "document_id": "0a084635-7429-477b-9d3a-c2f4b2df9eb4", "page": 18, "line": 333, "snippet": "> KEY FACT K8: The vendor quote is valid until 30 June 2027 and licensing is per 1 million stored documents."}
+  more: 0
+  hits_per_document:
+    data/search/retrieval_claims_memo.md: 3
+    data/search/search_systems_handbook.md: 14
+    data/search/vendor_benchmark_notes.md: 3

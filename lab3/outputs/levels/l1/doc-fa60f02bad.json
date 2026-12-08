@@ -1,0 +1,130 @@
+{
+  "document_id": "doc-fa60f02bad",
+  "path": "data/checkpointing/checkpoint_postmortem_2026-11.md",
+  "folder": "checkpointing",
+  "title": "Postmortem: checkpoint restore failure (November 2026)",
+  "description": "Study notes on checkpoint restore failure, covering checkpoint mechanics, restore procedures, consistency models, storage backends, operations, and troubleshooting.",
+  "summary": "This document is a set of study notes on checkpoint restore failure from November 2026. It explains how incremental checkpoints store deltas since previous snapshots, how durable queues complement checkpoints by tracking sent external requests, and how the recovery procedure compares stored step numbers with the work queue. It covers checkpoint frequency trade-offs, retention policies (last 8/16/32 checkpoints per thread), atomic writes, idempotent side effects, coordinated vs uncoordinated checkpoints, SQLite and networked database backends, and the specific outage caused by ERR-CKPT-5120 where a parent pointer referenced a pruned snapshot.",
+  "keywords": [
+    "checkpoint",
+    "incremental checkpoint",
+    "durable queue",
+    "restore procedure",
+    "ERR-CKPT-5120",
+    "SQLite",
+    "atomic write",
+    "idempotent side effects",
+    "coordinated checkpoint",
+    "retention policy"
+  ],
+  "content_hash": "sha256:fa60f02badb71c4d2be8ca9cbde3c3e4e85a4eb4f16464a5d8f498821bce0874",
+  "n_lines": 52,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-fa60f02bad#s01",
+      "title": "Title and introduction",
+      "start_line": 1,
+      "end_line": 4,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title and one-line description of the study notes on checkpoint restore failure.",
+      "fragment_ids": [
+        "doc-fa60f02bad#f001"
+      ]
+    },
+    {
+      "section_id": "doc-fa60f02bad#s02",
+      "title": "Overview",
+      "start_line": 5,
+      "end_line": 12,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Incremental checkpoints store deltas, snapshots record schema versions, durable queues track sent requests, checkpoint frequency trade-offs, retention policies, SQLite default storage with networked database option, atomic writes, and idempotent side effects.",
+      "fragment_ids": [
+        "doc-fa60f02bad#f002"
+      ]
+    },
+    {
+      "section_id": "doc-fa60f02bad#s03",
+      "title": "What is saved",
+      "start_line": 13,
+      "end_line": 17,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Durable queues remember sent external requests, checkpoints are written after every completed step keyed by thread identifier, schema versions enable migration of old checkpoints, and checkpoints capture enough state to restart without repeating completed work.",
+      "fragment_ids": [
+        "doc-fa60f02bad#f003"
+      ]
+    },
+    {
+      "section_id": "doc-fa60f02bad#s04",
+      "title": "Restore procedure",
+      "start_line": 18,
+      "end_line": 24,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Checkpoint frequency as a trade-off between lost work and saving overhead, recovery compares stored step number with the work queue, retention keeps last 4 checkpoints per thread, and the runtime stores checkpoints in SQLite by default.",
+      "fragment_ids": [
+        "doc-fa60f02bad#f004"
+      ]
+    },
+    {
+      "section_id": "doc-fa60f02bad#s05",
+      "title": "Consistency",
+      "start_line": 25,
+      "end_line": 32,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Restoring replays saved message history and reattaches pending tool calls; coordinated checkpoints pause all workers at a barrier while uncoordinated ones risk inconsistent cuts; atomic writes ensure readers see either the previous or new version.",
+      "fragment_ids": [
+        "doc-fa60f02bad#f005"
+      ]
+    },
+    {
+      "section_id": "doc-fa60f02bad#s06",
+      "title": "Storage backends",
+      "start_line": 33,
+      "end_line": 39,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Retention policies keep the last 32 checkpoints per thread, idempotent side effects allow safe repetition, incremental checkpoints store deltas, and the runtime writes checkpoints after every completed step keyed by thread identifier.",
+      "fragment_ids": [
+        "doc-fa60f02bad#f006"
+      ]
+    },
+    {
+      "section_id": "doc-fa60f02bad#s07",
+      "title": "Operations",
+      "start_line": 40,
+      "end_line": 44,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Idempotent side effects for safe restarts, checkpoint frequency trade-offs, restoring replays message history and reattaches pending tool calls, and durable queues track sent external requests.",
+      "fragment_ids": [
+        "doc-fa60f02bad#f007"
+      ]
+    },
+    {
+      "section_id": "doc-fa60f02bad#s08",
+      "title": "Troubleshooting",
+      "start_line": 45,
+      "end_line": 52,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Atomic writes ensure readers see either previous or new version, retention keeps last 8 checkpoints per thread, operators can list/inspect/delete checkpoints via CLI, coordinated vs uncoordinated checkpoints, the outage was caused by ERR-CKPT-5120 where a parent pointer referenced a pruned snapshot, and restores now verify the parent chain before loading.",
+      "fragment_ids": [
+        "doc-fa60f02bad#f008"
+      ]
+    }
+  ],
+  "n_fragments": 8,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 8,
+    "sections_chosen": 8
+  },
+  "built_at": "2026-12-02T15:24:22+00:00",
+  "built_by_task": "ingest-new-files",
+  "version": 1
+}

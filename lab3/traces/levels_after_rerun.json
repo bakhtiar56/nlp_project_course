@@ -1,0 +1,26 @@
+{
+  "documents": 44,
+  "fragments": 316,
+  "folders": {
+    "checkpointing": 5,
+    "distributed": 5,
+    "instructions": 1,
+    "meetings": 4,
+    "ml": 5,
+    "projects": 5,
+    "search": 11,
+    "storage": 7,
+    "unsorted": 1
+  },
+  "es": {
+    "l0": 43,
+    "l1": 43,
+    "l2": 316
+  },
+  "status": {
+    "built": 43,
+    "not_built": 0,
+    "stale": 0,
+    "empty": 1
+  }
+}

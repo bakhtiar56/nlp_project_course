@@ -1,0 +1,18 @@
+Information Retrieval - study notes on ranking (week 5)
+
+TF-IDF recap
+- term frequency (tf): how often a term appears in a document
+- inverse document frequency (idf): log(N / df), rare terms weigh more
+
+BM25
+BM25 is the default similarity in Lucene and Elasticsearch.
+score(D, Q) = sum over query terms of idf(q) * tf * (k1 + 1) / (tf + k1 * (1 - b + b * |D| / avgdl))
+- k1 (about 1.2) controls term-frequency saturation
+- b (about 0.75) controls document-length normalization
+
+Practical notes
+- Long documents are penalized by the length normalization.
+- Field boosts (title^2) are applied on top of BM25 in Elasticsearch multi_match.
+- Lexical search fails on synonyms; that is where embeddings help.
+
+Exam tip: be able to explain why tf saturation is useful against keyword stuffing.

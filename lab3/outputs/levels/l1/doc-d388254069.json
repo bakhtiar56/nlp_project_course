@@ -1,0 +1,172 @@
+{
+  "document_id": "doc-d388254069",
+  "path": "data/storage/kestrel_ops_manual.md",
+  "folder": "storage",
+  "title": "Kestrel KV Operations Manual",
+  "description": "A comprehensive operations manual for the Kestrel KV storage engine, covering installation, configuration, storage layout, compaction, monitoring, backup and restore, repair, and security.",
+  "summary": "The Kestrel KV Operations Manual is an 8-chapter guide to operating a Kestrel KV storage engine. It covers installation of the LSM-tree-based storage system, configuration of write paths and page caches, storage layout with sorted files and bloom filters, background compaction and tombstone management, monitoring counters for stalled writes and cache hit ratio, backup and restore procedures with snapshot limitations, repair operations for corrupted data, and security including encryption at rest. The manual emphasizes operational concerns like write amplification, read amplification, compaction tuning, and known limitations such as snapshot export throughput caps and WAL encryption gaps.",
+  "keywords": [
+    "kestrel",
+    "kv",
+    "storage engine",
+    "lsm tree",
+    "compaction",
+    "backup",
+    "restore",
+    "repair",
+    "security",
+    "monitoring",
+    "write amplification",
+    "read amplification",
+    "bloom filter",
+    "tombstone",
+    "manifest",
+    "checksum"
+  ],
+  "content_hash": "sha256:d3882540693ddb90ed805c9014d9c6f2f0ef19a4e30a857fb2eb1b469018fefa",
+  "n_lines": 537,
+  "pages": 64,
+  "sections": [
+    {
+      "section_id": "doc-d388254069#s01",
+      "title": "Kestrel KV Operations Manual",
+      "start_line": 1,
+      "end_line": 5,
+      "page_start": null,
+      "page_end": 1,
+      "summary": "Document title and opening page marker.",
+      "fragment_ids": [
+        "doc-d388254069#f001"
+      ]
+    },
+    {
+      "section_id": "doc-d388254069#s02",
+      "title": "Chapter 1: Installation",
+      "start_line": 6,
+      "end_line": 72,
+      "page_start": 1,
+      "page_end": 9,
+      "summary": "Installation procedures for Kestrel KV, covering write-ahead logging, memory table flushes, manifest management, and page cache behavior.",
+      "fragment_ids": [
+        "doc-d388254069#f002",
+        "doc-d388254069#f003",
+        "doc-d388254069#f004",
+        "doc-d388254069#f005"
+      ]
+    },
+    {
+      "section_id": "doc-d388254069#s03",
+      "title": "Chapter 2: Configuration",
+      "start_line": 73,
+      "end_line": 138,
+      "page_start": 9,
+      "page_end": 17,
+      "summary": "Configuration options including level size multiplier tuning, flush thresholds, and copy-on-write tree behavior.",
+      "fragment_ids": [
+        "doc-d388254069#f006",
+        "doc-d388254069#f007",
+        "doc-d388254069#f008",
+        "doc-d388254069#f009"
+      ]
+    },
+    {
+      "section_id": "doc-d388254069#s04",
+      "title": "Chapter 3: Storage layout",
+      "start_line": 139,
+      "end_line": 205,
+      "page_start": 17,
+      "page_end": 25,
+      "summary": "On-disk storage layout with sorted files, sparse indexes, bloom filters, checksums, tombstones, and bulk loading.",
+      "fragment_ids": [
+        "doc-d388254069#f010",
+        "doc-d388254069#f011",
+        "doc-d388254069#f012",
+        "doc-d388254069#f013"
+      ]
+    },
+    {
+      "section_id": "doc-d388254069#s05",
+      "title": "Chapter 4: Compaction",
+      "start_line": 206,
+      "end_line": 271,
+      "page_start": 25,
+      "page_end": 33,
+      "summary": "Background compaction that merges overlapping files, discards shadowed versions, and drops old tombstones, with write and read amplification trade-offs.",
+      "fragment_ids": [
+        "doc-d388254069#f014",
+        "doc-d388254069#f015",
+        "doc-d388254069#f016",
+        "doc-d388254069#f017"
+      ]
+    },
+    {
+      "section_id": "doc-d388254069#s06",
+      "title": "Chapter 5: Monitoring",
+      "start_line": 272,
+      "end_line": 337,
+      "page_start": 33,
+      "page_end": 41,
+      "summary": "Operational counters for stalled writes, pending compaction bytes, cache hit ratio, and other observability metrics.",
+      "fragment_ids": [
+        "doc-d388254069#f018",
+        "doc-d388254069#f019",
+        "doc-d388254069#f020",
+        "doc-d388254069#f021"
+      ]
+    },
+    {
+      "section_id": "doc-d388254069#s07",
+      "title": "Chapter 6: Backup and restore",
+      "start_line": 338,
+      "end_line": 404,
+      "page_start": 41,
+      "page_end": 49,
+      "summary": "Backup and restore procedures including snapshot export limitations and known limitation LIM-14 on snapshot export throughput.",
+      "fragment_ids": [
+        "doc-d388254069#f022",
+        "doc-d388254069#f023",
+        "doc-d388254069#f024",
+        "doc-d388254069#f025"
+      ]
+    },
+    {
+      "section_id": "doc-d388254069#s08",
+      "title": "Chapter 7: Repair",
+      "start_line": 405,
+      "end_line": 471,
+      "page_start": 49,
+      "page_end": 57,
+      "summary": "Repair operations for corrupted storage, including cache warmer behavior and known limitations.",
+      "fragment_ids": [
+        "doc-d388254069#f026",
+        "doc-d388254069#f027",
+        "doc-d388254069#f028",
+        "doc-d388254069#f029"
+      ]
+    },
+    {
+      "section_id": "doc-d388254069#s09",
+      "title": "Chapter 8: Security",
+      "start_line": 472,
+      "end_line": 537,
+      "page_start": 57,
+      "page_end": 64,
+      "summary": "Security considerations including encryption at rest and known limitation LIM-16 that encryption does not cover the write-ahead log.",
+      "fragment_ids": [
+        "doc-d388254069#f030",
+        "doc-d388254069#f031",
+        "doc-d388254069#f032",
+        "doc-d388254069#f033"
+      ]
+    }
+  ],
+  "n_fragments": 33,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 73,
+    "sections_chosen": 9
+  },
+  "built_at": "2026-12-02T15:20:49+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}

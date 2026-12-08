@@ -1,0 +1,7 @@
+random stuff - sort later
+
+- ask TA whether the lab 2 deadline moved
+- attention is O(n^2) - why do long contexts still work? read about RoPE scaling
+- buy HDMI adapter for the demo
+- project: maybe add a "recent files" view to the search UI
+- meeting with Omar thursday about ingestion bugs

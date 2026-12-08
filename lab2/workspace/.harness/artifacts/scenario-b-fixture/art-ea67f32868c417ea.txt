@@ -1,0 +1,40 @@
+{
+  ok: true
+  tool: web_fetch
+  url_id: u-af043afd
+  cached: false
+  final_url: http://127.0.0.1:8765/articles/redis-state-limitations.html
+  http_status: 200
+  redirects: 0
+  network_requests: 1
+  retries: 0
+  bytes: 2137
+  truncated_body: false
+  title: Redis for fast ephemeral agent state — limitations
+  document_path: data/web/127.0.0.1-8765/redis-for-fast-ephemeral-agent-state-limitations-u-af043afd.md
+  document_id: 838fa48a-5715-4a7f-91c2-877a7637990a
+  line_count: 29
+  excerpt: |
+    # Redis for fast ephemeral agent state — limitations
+    
+    Source-URL: http://127.0.0.1:8765/articles/redis-state-limitations.html
+    Final-URL: http://127.0.0.1:8765/articles/redis-state-limitations.html
+    HTTP-Status: 200
+    Raw-Artifact: art-0ec1bd84020120a0
+    Raw-SHA256: sha256:def0de504c526095bdbd8dcec924ebd6014f97e8967ddaa878346822832d80a1
+    Truncated: false
+    Discovered-By: query #2
+    
+    ---
+    
+    Redis for fast ephemeral agent state — limitations
+    # Redis for fast ephemeral agent state (limitations)
+    This limitations article discusses redis for fast ephemeral agent state. In this approach in-memory keys hold the working state with optional persistence.
+    In a test with 5 long-running tasks, teams measured resume success of 67 percent and an average of 19k context tokens per step. The authors argue that in-memory keys hold the working state with optional persistence works best when combined with keeping the full
+  excerpt_is_partial: true
+  links: [4 items]
+    - {"url": "http://127.0.0.1:8765/", "text": "Home", "queue": null}
+    - {"url": "http://127.0.0.1:8765/articles/episodic-memory-limitations.html", "text": "Episodic memory of past tasks (limitations)", "queue": null}
+    - {"url": "http://127.0.0.1:8765/articles/vector-memory-overview.html", "text": "Vector stores as long-term agent memory (overview)", "queue": "u-e67e983d:running"}
+    - {"url": "http://127.0.0.1:8765/articles/durable-execution-overview.html", "text": "Durable execution engines for agent workflows (overview)", "queue": null}
+  read_more: read_lines('data/web/127.0.0.1-8765/redis-for-fast-ephemeral-agent-state-limitations-u-af043afd.md', 1, 150) / search_document(query, path='data/web/127.0.0.1-8765/redis-for-fast-ephemeral-agent-state-limitations-u-af043afd.md')

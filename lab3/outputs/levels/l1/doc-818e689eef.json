@@ -1,0 +1,142 @@
+{
+  "document_id": "doc-818e689eef",
+  "path": "data/storage/kestrel_kv_architecture.md",
+  "folder": "storage",
+  "title": "Kestrel KV: architecture notes",
+  "description": "Architecture notes for Kestrel KV storage engine, covering write path, read path, compaction, configuration, monitoring, failure handling, and operational notes with WAL, sorted files, bloom filters, B-trees, and size-tiered compaction.",
+  "summary": "This document describes Kestrel KV's storage architecture. It covers copy-on-write trees, page caches, bulk loading, sorted files with sparse indexes and bloom filters, WAL write path, range scans, tombstones, level size multiplier default of 12, 64 MB and 4 MB flush thresholds, manifest file, write amplification, checksums, B-tree node splits, size-tiered compaction with LIM-01 (temporary double disk space) and LIM-02 (range scans over 10,000 keys), and operational counters for stalled writes, pending compaction bytes, and cache hit ratio.",
+  "keywords": [
+    "Kestrel KV",
+    "storage engine",
+    "copy-on-write",
+    "bloom filter",
+    "compaction",
+    "size-tiered compaction",
+    "WAL",
+    "tombstone",
+    "sparse index",
+    "B-tree"
+  ],
+  "content_hash": "sha256:818e689eeff117b67d2343fd926872519ef80fe1931008464e8f78e30eabb08c",
+  "n_lines": 55,
+  "pages": 0,
+  "sections": [
+    {
+      "section_id": "doc-818e689eef#s01",
+      "title": "Title and introduction",
+      "start_line": 1,
+      "end_line": 3,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Document title and brief description of Kestrel KV architecture notes.",
+      "fragment_ids": [
+        "doc-818e689eef#f001"
+      ]
+    },
+    {
+      "section_id": "doc-818e689eef#s02",
+      "title": "Overview",
+      "start_line": 5,
+      "end_line": 9,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Copy-on-write trees, page caches, counters for stalled writes and cache hit ratio, bulk loading, sorted files with sparse indexes and bloom filters, WAL write path.",
+      "fragment_ids": [
+        "doc-818e689eef#f002"
+      ]
+    },
+    {
+      "section_id": "doc-818e689eef#s03",
+      "title": "Write path",
+      "start_line": 10,
+      "end_line": 14,
+      "page_start": null,
+      "page_end": null,
+      "summary": "WAL write path, range scans, tombstones, sparse indexes and bloom filters, level size multiplier default of 12, 64 MB flush threshold.",
+      "fragment_ids": [
+        "doc-818e689eef#f003"
+      ]
+    },
+    {
+      "section_id": "doc-818e689eef#s04",
+      "title": "Read path",
+      "start_line": 15,
+      "end_line": 20,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Copy-on-write trees, sparse indexes and bloom filters, page caches, tombstones, range scans, checksums per block, limitation LIM-02 for range scans over 10,000 keys.",
+      "fragment_ids": [
+        "doc-818e689eef#f004"
+      ]
+    },
+    {
+      "section_id": "doc-818e689eef#s05",
+      "title": "Compaction",
+      "start_line": 21,
+      "end_line": 30,
+      "page_start": null,
+      "page_end": null,
+      "summary": "WAL write path, write amplification, page caches, manifest file, B-tree node splits, level size multiplier default of 12, counters, tombstones, range scans, checksums, bulk loading, copy-on-write trees, limitation LIM-01 for size-tiered compaction disk space, size-tiered compaction for all column families.",
+      "fragment_ids": [
+        "doc-818e689eef#f005"
+      ]
+    },
+    {
+      "section_id": "doc-818e689eef#s06",
+      "title": "Configuration",
+      "start_line": 31,
+      "end_line": 37,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Manifest file, copy-on-write trees, range scans, page caches, counters, bulk loading, level size multiplier default of 12, write amplification, checksums, sparse indexes and bloom filters.",
+      "fragment_ids": [
+        "doc-818e689eef#f006"
+      ]
+    },
+    {
+      "section_id": "doc-818e689eef#s07",
+      "title": "Monitoring",
+      "start_line": 38,
+      "end_line": 42,
+      "page_start": null,
+      "page_end": null,
+      "summary": "B-tree node splits, read amplification, level size multiplier default of 12, manifest file, sparse indexes and bloom filters, tombstones.",
+      "fragment_ids": [
+        "doc-818e689eef#f007"
+      ]
+    },
+    {
+      "section_id": "doc-818e689eef#s08",
+      "title": "Failure handling",
+      "start_line": 43,
+      "end_line": 48,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Tombstones, background compaction, level size multiplier default of 12, 4 MB flush threshold, sparse indexes and bloom filters, manifest file, bulk loading, page caches.",
+      "fragment_ids": [
+        "doc-818e689eef#f008"
+      ]
+    },
+    {
+      "section_id": "doc-818e689eef#s09",
+      "title": "Operational notes",
+      "start_line": 49,
+      "end_line": 55,
+      "page_start": null,
+      "page_end": null,
+      "summary": "Range scans, page caches, WAL write path, level size multiplier default of 12, B-tree node splits, background compaction, checksums, counters, bulk loading, 4 MB flush threshold, tombstones, sparse indexes and bloom filters.",
+      "fragment_ids": [
+        "doc-818e689eef#f009"
+      ]
+    }
+  ],
+  "n_fragments": 9,
+  "structure": {
+    "source": "agent",
+    "detected_headings": 9,
+    "sections_chosen": 9
+  },
+  "built_at": "2026-12-02T15:03:56+00:00",
+  "built_by_task": "ingest-initial",
+  "version": 1
+}
