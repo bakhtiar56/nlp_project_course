@@ -1,4 +1,4 @@
-claude auth login# NLP & IR Course - Lecture 3: The Inverted Index
+# NLP & IR Course - Lecture 3: The Inverted Index
 
 ## Why an index?
 Scanning every document for every query is linear in the size of the collection.

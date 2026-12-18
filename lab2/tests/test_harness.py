@@ -235,6 +235,17 @@ def test_large_output_offloaded_and_tail_reachable(root):
     assert ctx2.artifacts.grep(body["artifact_id"], "ZX-9")["total_hits"] == 1
 
 
+def test_offload_message_fits_a_small_cap(root):
+    # many parallel calls can leave a per-call cap of a few hundred tokens; the pointer message must still fit
+    guard = ToolGuard(make_ctx(root, new_task(root)))
+    content = json.dumps({"ok": True, "tool": "scope_next", "text": "fragment text line\n" * 400})
+    from harness.tokens import estimate_text
+    for cap in (296, 220, 180):
+        out, info = guard.bound({"name": "scope_next", "id": f"c{cap}", "args": {}}, content, cap)
+        assert info["offloaded"] and estimate_text(out) <= cap, (cap, estimate_text(out))
+        assert json.loads(out)["artifact_id"]
+
+
 def test_parallel_results_share_the_step_budget(root):
     tid = new_task(root, max_step_tool_tokens=3000, max_tool_result_tokens=2500, min_evidence=1)
     res = run(root, tid, steps=8, parallel_reads=3)

@@ -55,7 +55,7 @@ curl http://localhost:9200/_cluster/health               # wait until it answers
 python fixtures/gen_corpus.py                            # 540-page handbook + 3 documents (deterministic)
 python fixtures/gen_web_fixtures.py                      # 45 fixture pages + 55-entry search index
 python scripts/prepare_workspace.py                      # task root: Lab 1 layout + corpus in data/search
-python -m pytest tests -q                                # 62 passed, 1 skipped (no LLM needed)
+python -m pytest tests -q                                # 63 passed, 1 skipped (no LLM needed)
 ```
 
 Key pins: `langchain==1.4.10`, `langgraph==1.2.20`, `langgraph-checkpoint-sqlite==3.1.3`,

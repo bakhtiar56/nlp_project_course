@@ -234,9 +234,10 @@ class ToolGuard(AgentMiddleware):
                                                    "tool_call_id": call["id"]})
         self.ctx.store.add_usage(self.ctx.task_id, offloaded_outputs=1)
         n_lines = rendered.count("\n") + 1
-        budget = max(100, cap_tokens - 260)
+        # the preview shrinks (down to nothing) until the pointer message fits the cap
+        budget = max(0, cap_tokens - 260)
         while True:
-            shown = truncate_to_tokens(rendered, budget)
+            shown = truncate_to_tokens(rendered, budget) if budget > 0 else ""
             body = {"ok": True, "tool": call["name"], "offloaded": True, "artifact_id": art_id,
                     "full_size_chars": len(content), "approx_tokens": tokens, "artifact_lines": n_lines,
                     "shown": f"first {len(shown)} of {len(rendered)} chars of the line-rendered result",
@@ -244,9 +245,12 @@ class ToolGuard(AgentMiddleware):
                     "read_more": (f"The full result is saved. Use read_artifact('{art_id}', start_line, end_line) "
                                   f"(lines 1-{n_lines}) or grep_artifact('{art_id}', pattern). Nothing was discarded.")}
             out = json.dumps(body, ensure_ascii=False)
-            if estimate_text(out) <= cap_tokens or budget <= 100:
+            if estimate_text(out) <= cap_tokens or budget == 0:
                 break
-            budget = int(budget * 0.85)
+            budget = int(budget * 0.85) if budget > 40 else 0
+        if estimate_text(out) > cap_tokens:  # very small cap: pointer only
+            out = json.dumps({"ok": True, "offloaded": True, "artifact_id": art_id, "lines": n_lines,
+                              "read_more": "read_artifact(id, start_line, end_line) or grep_artifact(id, pattern)"})
         info.update(offloaded=True, artifact_id=art_id, artifact_created=created, returned_tokens=estimate_text(out))
         return out, info
 
